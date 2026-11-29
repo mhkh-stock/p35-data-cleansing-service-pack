@@ -1,0 +1,2363 @@
+{
+  "seed": 35,
+  "scenario": "Indus Traders \u2014 fictional general store, Multan (SAMPLE)",
+  "service": "P35 Data Cleansing Service Pack \u2014 the repeatable service (P2 cleaned a file once, P13 audited one).",
+  "planted_defects": {
+    "exact_duplicate": [
+      {
+        "sale_id": "S-0590",
+        "month": "2026-05",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0016",
+        "month": "2026-01",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0196",
+        "month": "2026-02",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0092",
+        "month": "2026-01",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0630",
+        "month": "2026-05",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0661",
+        "month": "2026-05",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0692",
+        "month": "2026-06",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0707",
+        "month": "2026-06",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0131",
+        "month": "2026-01",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0410",
+        "month": "2026-04",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0087",
+        "month": "2026-01",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0602",
+        "month": "2026-05",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0578",
+        "month": "2026-05",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0539",
+        "month": "2026-05",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0382",
+        "month": "2026-03",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0210",
+        "month": "2026-02",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0774",
+        "month": "2026-06",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0727",
+        "month": "2026-06",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0411",
+        "month": "2026-04",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0260",
+        "month": "2026-02",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0070",
+        "month": "2026-01",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0307",
+        "month": "2026-03",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0521",
+        "month": "2026-04",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0103",
+        "month": "2026-01",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      },
+      {
+        "sale_id": "S-0089",
+        "month": "2026-01",
+        "field": "(whole row)",
+        "raw_value": "identical copy of the same sale_id",
+        "action": "removed \u2014 first occurrence kept"
+      }
+    ],
+    "fuzzy_duplicate": [
+      {
+        "sale_id": "S-0801",
+        "month": "2026-01",
+        "field": "(whole row)",
+        "raw_value": "same sale as S-0125 (order ORD-202601-0067), different casing/spacing",
+        "action": "removed \u2014 first occurrence kept",
+        "original_sale_id": "S-0125"
+      },
+      {
+        "sale_id": "S-0802",
+        "month": "2026-01",
+        "field": "(whole row)",
+        "raw_value": "same sale as S-0025 (order ORD-202601-0044), different casing/spacing",
+        "action": "removed \u2014 first occurrence kept",
+        "original_sale_id": "S-0025"
+      },
+      {
+        "sale_id": "S-0803",
+        "month": "2026-03",
+        "field": "(whole row)",
+        "raw_value": "same sale as S-0315 (order ORD-202603-0243), different casing/spacing",
+        "action": "removed \u2014 first occurrence kept",
+        "original_sale_id": "S-0315"
+      },
+      {
+        "sale_id": "S-0804",
+        "month": "2026-03",
+        "field": "(whole row)",
+        "raw_value": "same sale as S-0380 (order ORD-202603-0162), different casing/spacing",
+        "action": "removed \u2014 first occurrence kept",
+        "original_sale_id": "S-0380"
+      },
+      {
+        "sale_id": "S-0805",
+        "month": "2026-06",
+        "field": "(whole row)",
+        "raw_value": "same sale as S-0748 (order ORD-202606-0439), different casing/spacing",
+        "action": "removed \u2014 first occurrence kept",
+        "original_sale_id": "S-0748"
+      },
+      {
+        "sale_id": "S-0806",
+        "month": "2026-02",
+        "field": "(whole row)",
+        "raw_value": "same sale as S-0228 (order ORD-202602-0136), different casing/spacing",
+        "action": "removed \u2014 first occurrence kept",
+        "original_sale_id": "S-0228"
+      },
+      {
+        "sale_id": "S-0807",
+        "month": "2026-03",
+        "field": "(whole row)",
+        "raw_value": "same sale as S-0357 (order ORD-202603-0187), different casing/spacing",
+        "action": "removed \u2014 first occurrence kept",
+        "original_sale_id": "S-0357"
+      },
+      {
+        "sale_id": "S-0808",
+        "month": "2026-04",
+        "field": "(whole row)",
+        "raw_value": "same sale as S-0489 (order ORD-202604-0295), different casing/spacing",
+        "action": "removed \u2014 first occurrence kept",
+        "original_sale_id": "S-0489"
+      },
+      {
+        "sale_id": "S-0809",
+        "month": "2026-04",
+        "field": "(whole row)",
+        "raw_value": "same sale as S-0502 (order ORD-202604-0266), different casing/spacing",
+        "action": "removed \u2014 first occurrence kept",
+        "original_sale_id": "S-0502"
+      },
+      {
+        "sale_id": "S-0810",
+        "month": "2026-02",
+        "field": "(whole row)",
+        "raw_value": "same sale as S-0237 (order ORD-202602-0153), different casing/spacing",
+        "action": "removed \u2014 first occurrence kept",
+        "original_sale_id": "S-0237"
+      }
+    ],
+    "product_variant": [
+      {
+        "sale_id": "S-0582",
+        "month": "2026-05",
+        "field": "product",
+        "raw_value": "Microwave  Oven",
+        "canonical_value": "Microwave Oven"
+      },
+      {
+        "sale_id": "S-0405",
+        "month": "2026-04",
+        "field": "product",
+        "raw_value": "MICROWAVE OVEN",
+        "canonical_value": "Microwave Oven"
+      },
+      {
+        "sale_id": "S-0130",
+        "month": "2026-01",
+        "field": "product",
+        "raw_value": "Ghee 5 KG",
+        "canonical_value": "Ghee 5kg"
+      },
+      {
+        "sale_id": "S-0686",
+        "month": "2026-06",
+        "field": "product",
+        "raw_value": "Ghee 5 KG",
+        "canonical_value": "Ghee 5kg"
+      },
+      {
+        "sale_id": "S-0556",
+        "month": "2026-05",
+        "field": "product",
+        "raw_value": "Pressure  Cooker",
+        "canonical_value": "Pressure Cooker"
+      },
+      {
+        "sale_id": "S-0295",
+        "month": "2026-03",
+        "field": "product",
+        "raw_value": "Shampoo  1L",
+        "canonical_value": "Shampoo 1L"
+      },
+      {
+        "sale_id": "S-0634",
+        "month": "2026-05",
+        "field": "product",
+        "raw_value": "AIR COOLER",
+        "canonical_value": "Air Cooler"
+      },
+      {
+        "sale_id": "S-0725",
+        "month": "2026-06",
+        "field": "product",
+        "raw_value": "PRESSURE COOKER",
+        "canonical_value": "Pressure Cooker"
+      },
+      {
+        "sale_id": "S-0284",
+        "month": "2026-03",
+        "field": "product",
+        "raw_value": "Ghee 5 KG",
+        "canonical_value": "Ghee 5kg"
+      },
+      {
+        "sale_id": "S-0227",
+        "month": "2026-02",
+        "field": "product",
+        "raw_value": "Ghee  5kg",
+        "canonical_value": "Ghee 5kg"
+      },
+      {
+        "sale_id": "S-0386",
+        "month": "2026-03",
+        "field": "product",
+        "raw_value": "men kurta",
+        "canonical_value": "Men Kurta"
+      },
+      {
+        "sale_id": "S-0240",
+        "month": "2026-02",
+        "field": "product",
+        "raw_value": "smartphone 5g",
+        "canonical_value": "Smartphone 5G"
+      },
+      {
+        "sale_id": "S-0514",
+        "month": "2026-04",
+        "field": "product",
+        "raw_value": "Men  Kurta",
+        "canonical_value": "Men Kurta"
+      },
+      {
+        "sale_id": "S-0759",
+        "month": "2026-06",
+        "field": "product",
+        "raw_value": "LED TV 43 IN",
+        "canonical_value": "LED TV 43in"
+      },
+      {
+        "sale_id": "S-0553",
+        "month": "2026-05",
+        "field": "product",
+        "raw_value": "face cream",
+        "canonical_value": "Face Cream"
+      },
+      {
+        "sale_id": "S-0172",
+        "month": "2026-02",
+        "field": "product",
+        "raw_value": "atta 10kg",
+        "canonical_value": "Atta 10kg"
+      },
+      {
+        "sale_id": "S-0592",
+        "month": "2026-05",
+        "field": "product",
+        "raw_value": "PRESSURE COOKER",
+        "canonical_value": "Pressure Cooker"
+      },
+      {
+        "sale_id": "S-0790",
+        "month": "2026-06",
+        "field": "product",
+        "raw_value": "Sofa  Cover  Set",
+        "canonical_value": "Sofa Cover Set"
+      },
+      {
+        "sale_id": "S-0047",
+        "month": "2026-01",
+        "field": "product",
+        "raw_value": "Face  Cream",
+        "canonical_value": "Face Cream"
+      },
+      {
+        "sale_id": "S-0074",
+        "month": "2026-01",
+        "field": "product",
+        "raw_value": "smartphone 5g",
+        "canonical_value": "Smartphone 5G"
+      },
+      {
+        "sale_id": "S-0007",
+        "month": "2026-01",
+        "field": "product",
+        "raw_value": "FORMAL SHIRT",
+        "canonical_value": "Formal Shirt"
+      },
+      {
+        "sale_id": "S-0523",
+        "month": "2026-04",
+        "field": "product",
+        "raw_value": "Face  Cream",
+        "canonical_value": "Face Cream"
+      },
+      {
+        "sale_id": "S-0785",
+        "month": "2026-06",
+        "field": "product",
+        "raw_value": "hair oil",
+        "canonical_value": "Hair Oil"
+      },
+      {
+        "sale_id": "S-0364",
+        "month": "2026-03",
+        "field": "product",
+        "raw_value": "AIR COOLER",
+        "canonical_value": "Air Cooler"
+      },
+      {
+        "sale_id": "S-0268",
+        "month": "2026-03",
+        "field": "product",
+        "raw_value": "Cooking Oil 5 L",
+        "canonical_value": "Cooking Oil 5L"
+      },
+      {
+        "sale_id": "S-0728",
+        "month": "2026-06",
+        "field": "product",
+        "raw_value": "Atta  10kg",
+        "canonical_value": "Atta 10kg"
+      },
+      {
+        "sale_id": "S-0536",
+        "month": "2026-05",
+        "field": "product",
+        "raw_value": "Atta  10kg",
+        "canonical_value": "Atta 10kg"
+      },
+      {
+        "sale_id": "S-0163",
+        "month": "2026-02",
+        "field": "product",
+        "raw_value": "non-stick cookware set",
+        "canonical_value": "Non-stick Cookware Set"
+      },
+      {
+        "sale_id": "S-0749",
+        "month": "2026-06",
+        "field": "product",
+        "raw_value": "LED  TV  43in",
+        "canonical_value": "LED TV 43in"
+      },
+      {
+        "sale_id": "S-0084",
+        "month": "2026-01",
+        "field": "product",
+        "raw_value": "Perfume  100ml",
+        "canonical_value": "Perfume 100ml"
+      },
+      {
+        "sale_id": "S-0468",
+        "month": "2026-04",
+        "field": "product",
+        "raw_value": "PRESSURE COOKER",
+        "canonical_value": "Pressure Cooker"
+      },
+      {
+        "sale_id": "S-0783",
+        "month": "2026-06",
+        "field": "product",
+        "raw_value": "GHEE 5KG",
+        "canonical_value": "Ghee 5kg"
+      },
+      {
+        "sale_id": "S-0513",
+        "month": "2026-04",
+        "field": "product",
+        "raw_value": "kids suit",
+        "canonical_value": "Kids Suit"
+      },
+      {
+        "sale_id": "S-0691",
+        "month": "2026-06",
+        "field": "product",
+        "raw_value": "Face  Cream",
+        "canonical_value": "Face Cream"
+      },
+      {
+        "sale_id": "S-0269",
+        "month": "2026-03",
+        "field": "product",
+        "raw_value": "Men  Kurta",
+        "canonical_value": "Men Kurta"
+      },
+      {
+        "sale_id": "S-0762",
+        "month": "2026-06",
+        "field": "product",
+        "raw_value": "FACE CREAM",
+        "canonical_value": "Face Cream"
+      },
+      {
+        "sale_id": "S-0337",
+        "month": "2026-03",
+        "field": "product",
+        "raw_value": "Hair  Oil",
+        "canonical_value": "Hair Oil"
+      },
+      {
+        "sale_id": "S-0723",
+        "month": "2026-06",
+        "field": "product",
+        "raw_value": "NON-STICK COOKWARE SET",
+        "canonical_value": "Non-stick Cookware Set"
+      },
+      {
+        "sale_id": "S-0219",
+        "month": "2026-02",
+        "field": "product",
+        "raw_value": "Tea 500 G",
+        "canonical_value": "Tea 500g"
+      },
+      {
+        "sale_id": "S-0404",
+        "month": "2026-04",
+        "field": "product",
+        "raw_value": "cooking oil 5l",
+        "canonical_value": "Cooking Oil 5L"
+      }
+    ],
+    "category_variant": [
+      {
+        "sale_id": "S-0758",
+        "month": "2026-06",
+        "field": "category",
+        "raw_value": "electronics",
+        "canonical_value": "Electronics"
+      },
+      {
+        "sale_id": "S-0075",
+        "month": "2026-01",
+        "field": "category",
+        "raw_value": "beauty & care",
+        "canonical_value": "Beauty & Care"
+      },
+      {
+        "sale_id": "S-0746",
+        "month": "2026-06",
+        "field": "category",
+        "raw_value": "groceries",
+        "canonical_value": "Groceries"
+      },
+      {
+        "sale_id": "S-0114",
+        "month": "2026-01",
+        "field": "category",
+        "raw_value": "ELECTRONICS",
+        "canonical_value": "Electronics"
+      },
+      {
+        "sale_id": "S-0298",
+        "month": "2026-03",
+        "field": "category",
+        "raw_value": "Electronics ",
+        "canonical_value": "Electronics"
+      },
+      {
+        "sale_id": "S-0346",
+        "month": "2026-03",
+        "field": "category",
+        "raw_value": "Home and Kitchen",
+        "canonical_value": "Home & Kitchen"
+      },
+      {
+        "sale_id": "S-0471",
+        "month": "2026-04",
+        "field": "category",
+        "raw_value": "CLOTHING",
+        "canonical_value": "Clothing"
+      },
+      {
+        "sale_id": "S-0797",
+        "month": "2026-06",
+        "field": "category",
+        "raw_value": "CLOTHING",
+        "canonical_value": "Clothing"
+      },
+      {
+        "sale_id": "S-0101",
+        "month": "2026-01",
+        "field": "category",
+        "raw_value": "clothing",
+        "canonical_value": "Clothing"
+      },
+      {
+        "sale_id": "S-0732",
+        "month": "2026-06",
+        "field": "category",
+        "raw_value": "home & kitchen",
+        "canonical_value": "Home & Kitchen"
+      },
+      {
+        "sale_id": "S-0080",
+        "month": "2026-01",
+        "field": "category",
+        "raw_value": "electronics",
+        "canonical_value": "Electronics"
+      },
+      {
+        "sale_id": "S-0652",
+        "month": "2026-05",
+        "field": "category",
+        "raw_value": "Home & Kitchen ",
+        "canonical_value": "Home & Kitchen"
+      },
+      {
+        "sale_id": "S-0682",
+        "month": "2026-06",
+        "field": "category",
+        "raw_value": "Home and Kitchen",
+        "canonical_value": "Home & Kitchen"
+      },
+      {
+        "sale_id": "S-0636",
+        "month": "2026-05",
+        "field": "category",
+        "raw_value": "Home & Kitchen ",
+        "canonical_value": "Home & Kitchen"
+      },
+      {
+        "sale_id": "S-0040",
+        "month": "2026-01",
+        "field": "category",
+        "raw_value": "GROCERIES",
+        "canonical_value": "Groceries"
+      },
+      {
+        "sale_id": "S-0791",
+        "month": "2026-06",
+        "field": "category",
+        "raw_value": "groceries",
+        "canonical_value": "Groceries"
+      },
+      {
+        "sale_id": "S-0617",
+        "month": "2026-05",
+        "field": "category",
+        "raw_value": "beauty & care",
+        "canonical_value": "Beauty & Care"
+      },
+      {
+        "sale_id": "S-0318",
+        "month": "2026-03",
+        "field": "category",
+        "raw_value": "clothing",
+        "canonical_value": "Clothing"
+      },
+      {
+        "sale_id": "S-0724",
+        "month": "2026-06",
+        "field": "category",
+        "raw_value": "Home & Kitchen ",
+        "canonical_value": "Home & Kitchen"
+      },
+      {
+        "sale_id": "S-0573",
+        "month": "2026-05",
+        "field": "category",
+        "raw_value": "beauty & care",
+        "canonical_value": "Beauty & Care"
+      },
+      {
+        "sale_id": "S-0077",
+        "month": "2026-01",
+        "field": "category",
+        "raw_value": "home & kitchen",
+        "canonical_value": "Home & Kitchen"
+      },
+      {
+        "sale_id": "S-0551",
+        "month": "2026-05",
+        "field": "category",
+        "raw_value": "CLOTHING",
+        "canonical_value": "Clothing"
+      },
+      {
+        "sale_id": "S-0577",
+        "month": "2026-05",
+        "field": "category",
+        "raw_value": "Home & Kitchen ",
+        "canonical_value": "Home & Kitchen"
+      },
+      {
+        "sale_id": "S-0695",
+        "month": "2026-06",
+        "field": "category",
+        "raw_value": "clothing",
+        "canonical_value": "Clothing"
+      },
+      {
+        "sale_id": "S-0236",
+        "month": "2026-02",
+        "field": "category",
+        "raw_value": "electronics",
+        "canonical_value": "Electronics"
+      },
+      {
+        "sale_id": "S-0180",
+        "month": "2026-02",
+        "field": "category",
+        "raw_value": "HOME & KITCHEN",
+        "canonical_value": "Home & Kitchen"
+      },
+      {
+        "sale_id": "S-0190",
+        "month": "2026-02",
+        "field": "category",
+        "raw_value": "Beauty and Care",
+        "canonical_value": "Beauty & Care"
+      },
+      {
+        "sale_id": "S-0124",
+        "month": "2026-01",
+        "field": "category",
+        "raw_value": "Beauty & Care ",
+        "canonical_value": "Beauty & Care"
+      },
+      {
+        "sale_id": "S-0508",
+        "month": "2026-04",
+        "field": "category",
+        "raw_value": "GROCERIES",
+        "canonical_value": "Groceries"
+      },
+      {
+        "sale_id": "S-0017",
+        "month": "2026-01",
+        "field": "category",
+        "raw_value": "CLOTHING",
+        "canonical_value": "Clothing"
+      }
+    ],
+    "city_variant": [
+      {
+        "sale_id": "S-0231",
+        "month": "2026-02",
+        "field": "city",
+        "raw_value": "Faisalabad ",
+        "canonical_value": "Faisalabad"
+      },
+      {
+        "sale_id": "S-0776",
+        "month": "2026-06",
+        "field": "city",
+        "raw_value": "FAISALABAD",
+        "canonical_value": "Faisalabad"
+      },
+      {
+        "sale_id": "S-0726",
+        "month": "2026-06",
+        "field": "city",
+        "raw_value": "Multan ",
+        "canonical_value": "Multan"
+      },
+      {
+        "sale_id": "S-0419",
+        "month": "2026-04",
+        "field": "city",
+        "raw_value": "lahore",
+        "canonical_value": "Lahore"
+      },
+      {
+        "sale_id": "S-0519",
+        "month": "2026-04",
+        "field": "city",
+        "raw_value": "lahore",
+        "canonical_value": "Lahore"
+      },
+      {
+        "sale_id": "S-0167",
+        "month": "2026-02",
+        "field": "city",
+        "raw_value": "multan",
+        "canonical_value": "Multan"
+      },
+      {
+        "sale_id": "S-0212",
+        "month": "2026-02",
+        "field": "city",
+        "raw_value": "Multan ",
+        "canonical_value": "Multan"
+      },
+      {
+        "sale_id": "S-0033",
+        "month": "2026-01",
+        "field": "city",
+        "raw_value": "multan",
+        "canonical_value": "Multan"
+      },
+      {
+        "sale_id": "S-0253",
+        "month": "2026-02",
+        "field": "city",
+        "raw_value": "LAHORE",
+        "canonical_value": "Lahore"
+      },
+      {
+        "sale_id": "S-0473",
+        "month": "2026-04",
+        "field": "city",
+        "raw_value": "MULTAN",
+        "canonical_value": "Multan"
+      },
+      {
+        "sale_id": "S-0208",
+        "month": "2026-02",
+        "field": "city",
+        "raw_value": "KARACHI",
+        "canonical_value": "Karachi"
+      },
+      {
+        "sale_id": "S-0565",
+        "month": "2026-05",
+        "field": "city",
+        "raw_value": "MULTAN",
+        "canonical_value": "Multan"
+      },
+      {
+        "sale_id": "S-0704",
+        "month": "2026-06",
+        "field": "city",
+        "raw_value": "RAWALPINDI",
+        "canonical_value": "Rawalpindi"
+      },
+      {
+        "sale_id": "S-0225",
+        "month": "2026-02",
+        "field": "city",
+        "raw_value": "multan",
+        "canonical_value": "Multan"
+      },
+      {
+        "sale_id": "S-0638",
+        "month": "2026-05",
+        "field": "city",
+        "raw_value": "FAISALABAD",
+        "canonical_value": "Faisalabad"
+      },
+      {
+        "sale_id": "S-0484",
+        "month": "2026-04",
+        "field": "city",
+        "raw_value": "MULTAN",
+        "canonical_value": "Multan"
+      },
+      {
+        "sale_id": "S-0241",
+        "month": "2026-02",
+        "field": "city",
+        "raw_value": "Lahore ",
+        "canonical_value": "Lahore"
+      },
+      {
+        "sale_id": "S-0603",
+        "month": "2026-05",
+        "field": "city",
+        "raw_value": "Multan ",
+        "canonical_value": "Multan"
+      },
+      {
+        "sale_id": "S-0221",
+        "month": "2026-02",
+        "field": "city",
+        "raw_value": "multan",
+        "canonical_value": "Multan"
+      },
+      {
+        "sale_id": "S-0607",
+        "month": "2026-05",
+        "field": "city",
+        "raw_value": "faisalabad",
+        "canonical_value": "Faisalabad"
+      },
+      {
+        "sale_id": "S-0136",
+        "month": "2026-02",
+        "field": "city",
+        "raw_value": "RAWALPINDI",
+        "canonical_value": "Rawalpindi"
+      },
+      {
+        "sale_id": "S-0242",
+        "month": "2026-02",
+        "field": "city",
+        "raw_value": "multan",
+        "canonical_value": "Multan"
+      },
+      {
+        "sale_id": "S-0254",
+        "month": "2026-02",
+        "field": "city",
+        "raw_value": "multan",
+        "canonical_value": "Multan"
+      },
+      {
+        "sale_id": "S-0362",
+        "month": "2026-03",
+        "field": "city",
+        "raw_value": "RAWALPINDI",
+        "canonical_value": "Rawalpindi"
+      },
+      {
+        "sale_id": "S-0445",
+        "month": "2026-04",
+        "field": "city",
+        "raw_value": "Multan ",
+        "canonical_value": "Multan"
+      }
+    ],
+    "date_format": [
+      {
+        "sale_id": "S-0115",
+        "month": "2026-01",
+        "field": "sale_date",
+        "raw_value": "27/01/2026",
+        "canonical_value": "2026-01-27",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0158",
+        "month": "2026-02",
+        "field": "sale_date",
+        "raw_value": "05 Feb 2026",
+        "canonical_value": "2026-02-05",
+        "format": "D Mon YYYY"
+      },
+      {
+        "sale_id": "S-0604",
+        "month": "2026-05",
+        "field": "sale_date",
+        "raw_value": "17/05/2026",
+        "canonical_value": "2026-05-17",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0185",
+        "month": "2026-02",
+        "field": "sale_date",
+        "raw_value": "11 Feb 2026",
+        "canonical_value": "2026-02-11",
+        "format": "D Mon YYYY"
+      },
+      {
+        "sale_id": "S-0567",
+        "month": "2026-05",
+        "field": "sale_date",
+        "raw_value": "09/05/2026",
+        "canonical_value": "2026-05-09",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0575",
+        "month": "2026-05",
+        "field": "sale_date",
+        "raw_value": "12 May 2026",
+        "canonical_value": "2026-05-12",
+        "format": "D Mon YYYY"
+      },
+      {
+        "sale_id": "S-0435",
+        "month": "2026-04",
+        "field": "sale_date",
+        "raw_value": "10/04/2026",
+        "canonical_value": "2026-04-10",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0274",
+        "month": "2026-03",
+        "field": "sale_date",
+        "raw_value": "02 Mar 2026",
+        "canonical_value": "2026-03-02",
+        "format": "D Mon YYYY"
+      },
+      {
+        "sale_id": "S-0716",
+        "month": "2026-06",
+        "field": "sale_date",
+        "raw_value": "10/06/2026",
+        "canonical_value": "2026-06-10",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0021",
+        "month": "2026-01",
+        "field": "sale_date",
+        "raw_value": "04 Jan 2026",
+        "canonical_value": "2026-01-04",
+        "format": "D Mon YYYY"
+      },
+      {
+        "sale_id": "S-0265",
+        "month": "2026-02",
+        "field": "sale_date",
+        "raw_value": "28/02/2026",
+        "canonical_value": "2026-02-28",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0008",
+        "month": "2026-01",
+        "field": "sale_date",
+        "raw_value": "02 Jan 2026",
+        "canonical_value": "2026-01-02",
+        "format": "D Mon YYYY"
+      },
+      {
+        "sale_id": "S-0192",
+        "month": "2026-02",
+        "field": "sale_date",
+        "raw_value": "13/02/2026",
+        "canonical_value": "2026-02-13",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0032",
+        "month": "2026-01",
+        "field": "sale_date",
+        "raw_value": "06 Jan 2026",
+        "canonical_value": "2026-01-06",
+        "format": "D Mon YYYY"
+      },
+      {
+        "sale_id": "S-0476",
+        "month": "2026-04",
+        "field": "sale_date",
+        "raw_value": "17/04/2026",
+        "canonical_value": "2026-04-17",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0222",
+        "month": "2026-02",
+        "field": "sale_date",
+        "raw_value": "20 Feb 2026",
+        "canonical_value": "2026-02-20",
+        "format": "D Mon YYYY"
+      },
+      {
+        "sale_id": "S-0535",
+        "month": "2026-05",
+        "field": "sale_date",
+        "raw_value": "01/05/2026",
+        "canonical_value": "2026-05-01",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0235",
+        "month": "2026-02",
+        "field": "sale_date",
+        "raw_value": "22 Feb 2026",
+        "canonical_value": "2026-02-22",
+        "format": "D Mon YYYY"
+      },
+      {
+        "sale_id": "S-0415",
+        "month": "2026-04",
+        "field": "sale_date",
+        "raw_value": "06/04/2026",
+        "canonical_value": "2026-04-06",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0135",
+        "month": "2026-02",
+        "field": "sale_date",
+        "raw_value": "01 Feb 2026",
+        "canonical_value": "2026-02-01",
+        "format": "D Mon YYYY"
+      },
+      {
+        "sale_id": "S-0376",
+        "month": "2026-03",
+        "field": "sale_date",
+        "raw_value": "26/03/2026",
+        "canonical_value": "2026-03-26",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0193",
+        "month": "2026-02",
+        "field": "sale_date",
+        "raw_value": "13 Feb 2026",
+        "canonical_value": "2026-02-13",
+        "format": "D Mon YYYY"
+      },
+      {
+        "sale_id": "S-0524",
+        "month": "2026-04",
+        "field": "sale_date",
+        "raw_value": "28/04/2026",
+        "canonical_value": "2026-04-28",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0649",
+        "month": "2026-05",
+        "field": "sale_date",
+        "raw_value": "26 May 2026",
+        "canonical_value": "2026-05-26",
+        "format": "D Mon YYYY"
+      },
+      {
+        "sale_id": "S-0469",
+        "month": "2026-04",
+        "field": "sale_date",
+        "raw_value": "15/04/2026",
+        "canonical_value": "2026-04-15",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0769",
+        "month": "2026-06",
+        "field": "sale_date",
+        "raw_value": "24 Jun 2026",
+        "canonical_value": "2026-06-24",
+        "format": "D Mon YYYY"
+      },
+      {
+        "sale_id": "S-0117",
+        "month": "2026-01",
+        "field": "sale_date",
+        "raw_value": "28/01/2026",
+        "canonical_value": "2026-01-28",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0708",
+        "month": "2026-06",
+        "field": "sale_date",
+        "raw_value": "09 Jun 2026",
+        "canonical_value": "2026-06-09",
+        "format": "D Mon YYYY"
+      },
+      {
+        "sale_id": "S-0300",
+        "month": "2026-03",
+        "field": "sale_date",
+        "raw_value": "09/03/2026",
+        "canonical_value": "2026-03-09",
+        "format": "DD/MM/YYYY"
+      },
+      {
+        "sale_id": "S-0647",
+        "month": "2026-05",
+        "field": "sale_date",
+        "raw_value": "26 May 2026",
+        "canonical_value": "2026-05-26",
+        "format": "D Mon YYYY"
+      }
+    ],
+    "amount_as_text": [
+      {
+        "sale_id": "S-0487",
+        "month": "2026-04",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 2,788",
+        "canonical_value": 2788
+      },
+      {
+        "sale_id": "S-0373",
+        "month": "2026-03",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 4,791",
+        "canonical_value": 4791
+      },
+      {
+        "sale_id": "S-0486",
+        "month": "2026-04",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 4,346",
+        "canonical_value": 4346
+      },
+      {
+        "sale_id": "S-0204",
+        "month": "2026-02",
+        "field": "line_amount_pkr",
+        "raw_value": "19,574",
+        "canonical_value": 19574
+      },
+      {
+        "sale_id": "S-0313",
+        "month": "2026-03",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 3,571",
+        "canonical_value": 3571
+      },
+      {
+        "sale_id": "S-0181",
+        "month": "2026-02",
+        "field": "line_amount_pkr",
+        "raw_value": "20,189",
+        "canonical_value": 20189
+      },
+      {
+        "sale_id": "S-0384",
+        "month": "2026-03",
+        "field": "line_amount_pkr",
+        "raw_value": "6,796",
+        "canonical_value": 6796
+      },
+      {
+        "sale_id": "S-0171",
+        "month": "2026-02",
+        "field": "line_amount_pkr",
+        "raw_value": "2,426",
+        "canonical_value": 2426
+      },
+      {
+        "sale_id": "S-0555",
+        "month": "2026-05",
+        "field": "line_amount_pkr",
+        "raw_value": "6,164",
+        "canonical_value": 6164
+      },
+      {
+        "sale_id": "S-0005",
+        "month": "2026-01",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 8,601",
+        "canonical_value": 8601
+      },
+      {
+        "sale_id": "S-0191",
+        "month": "2026-02",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 1,587",
+        "canonical_value": 1587
+      },
+      {
+        "sale_id": "S-0329",
+        "month": "2026-03",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 702",
+        "canonical_value": 702
+      },
+      {
+        "sale_id": "S-0530",
+        "month": "2026-04",
+        "field": "line_amount_pkr",
+        "raw_value": "25,693",
+        "canonical_value": 25693
+      },
+      {
+        "sale_id": "S-0195",
+        "month": "2026-02",
+        "field": "line_amount_pkr",
+        "raw_value": "12,886",
+        "canonical_value": 12886
+      },
+      {
+        "sale_id": "S-0412",
+        "month": "2026-04",
+        "field": "line_amount_pkr",
+        "raw_value": "4,177",
+        "canonical_value": 4177
+      },
+      {
+        "sale_id": "S-0358",
+        "month": "2026-03",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 702",
+        "canonical_value": 702
+      },
+      {
+        "sale_id": "S-0678",
+        "month": "2026-06",
+        "field": "line_amount_pkr",
+        "raw_value": "51,314",
+        "canonical_value": 51314
+      },
+      {
+        "sale_id": "S-0272",
+        "month": "2026-03",
+        "field": "line_amount_pkr",
+        "raw_value": "45,258",
+        "canonical_value": 45258
+      },
+      {
+        "sale_id": "S-0789",
+        "month": "2026-06",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 24,378",
+        "canonical_value": 24378
+      },
+      {
+        "sale_id": "S-0121",
+        "month": "2026-01",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 11,270",
+        "canonical_value": 11270
+      },
+      {
+        "sale_id": "S-0199",
+        "month": "2026-02",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 17,008",
+        "canonical_value": 17008
+      },
+      {
+        "sale_id": "S-0658",
+        "month": "2026-05",
+        "field": "line_amount_pkr",
+        "raw_value": "19,650",
+        "canonical_value": 19650
+      },
+      {
+        "sale_id": "S-0459",
+        "month": "2026-04",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 45,311",
+        "canonical_value": 45311
+      },
+      {
+        "sale_id": "S-0042",
+        "month": "2026-01",
+        "field": "line_amount_pkr",
+        "raw_value": "18,968",
+        "canonical_value": 18968
+      },
+      {
+        "sale_id": "S-0611",
+        "month": "2026-05",
+        "field": "line_amount_pkr",
+        "raw_value": "2,696",
+        "canonical_value": 2696
+      },
+      {
+        "sale_id": "S-0034",
+        "month": "2026-01",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 3,676",
+        "canonical_value": 3676
+      },
+      {
+        "sale_id": "S-0060",
+        "month": "2026-01",
+        "field": "line_amount_pkr",
+        "raw_value": "3,589",
+        "canonical_value": 3589
+      },
+      {
+        "sale_id": "S-0782",
+        "month": "2026-06",
+        "field": "line_amount_pkr",
+        "raw_value": "6,380",
+        "canonical_value": 6380
+      },
+      {
+        "sale_id": "S-0347",
+        "month": "2026-03",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 7,902",
+        "canonical_value": 7902
+      },
+      {
+        "sale_id": "S-0299",
+        "month": "2026-03",
+        "field": "line_amount_pkr",
+        "raw_value": "47,436",
+        "canonical_value": 47436
+      },
+      {
+        "sale_id": "S-0229",
+        "month": "2026-02",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 8,728",
+        "canonical_value": 8728
+      },
+      {
+        "sale_id": "S-0142",
+        "month": "2026-02",
+        "field": "line_amount_pkr",
+        "raw_value": "3,482",
+        "canonical_value": 3482
+      },
+      {
+        "sale_id": "S-0325",
+        "month": "2026-03",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 7,394",
+        "canonical_value": 7394
+      },
+      {
+        "sale_id": "S-0064",
+        "month": "2026-01",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 7,342",
+        "canonical_value": 7342
+      },
+      {
+        "sale_id": "S-0127",
+        "month": "2026-01",
+        "field": "line_amount_pkr",
+        "raw_value": "Rs. 49,217",
+        "canonical_value": 49217
+      }
+    ],
+    "qty_as_text": [
+      {
+        "sale_id": "S-0223",
+        "month": "2026-02",
+        "field": "qty",
+        "raw_value": "3 pcs",
+        "canonical_value": 3
+      },
+      {
+        "sale_id": "S-0054",
+        "month": "2026-01",
+        "field": "qty",
+        "raw_value": "2 pcs",
+        "canonical_value": 2
+      },
+      {
+        "sale_id": "S-0531",
+        "month": "2026-04",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0495",
+        "month": "2026-04",
+        "field": "qty",
+        "raw_value": "2 pcs",
+        "canonical_value": 2
+      },
+      {
+        "sale_id": "S-0663",
+        "month": "2026-05",
+        "field": "qty",
+        "raw_value": "2 pcs",
+        "canonical_value": 2
+      },
+      {
+        "sale_id": "S-0321",
+        "month": "2026-03",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0342",
+        "month": "2026-03",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0428",
+        "month": "2026-04",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0184",
+        "month": "2026-02",
+        "field": "qty",
+        "raw_value": "2 pcs",
+        "canonical_value": 2
+      },
+      {
+        "sale_id": "S-0421",
+        "month": "2026-04",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0454",
+        "month": "2026-04",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0202",
+        "month": "2026-02",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0674",
+        "month": "2026-06",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0402",
+        "month": "2026-04",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0756",
+        "month": "2026-06",
+        "field": "qty",
+        "raw_value": "3 pcs",
+        "canonical_value": 3
+      },
+      {
+        "sale_id": "S-0795",
+        "month": "2026-06",
+        "field": "qty",
+        "raw_value": "2 pcs",
+        "canonical_value": 2
+      },
+      {
+        "sale_id": "S-0014",
+        "month": "2026-01",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0651",
+        "month": "2026-05",
+        "field": "qty",
+        "raw_value": "3 pcs",
+        "canonical_value": 3
+      },
+      {
+        "sale_id": "S-0341",
+        "month": "2026-03",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0640",
+        "month": "2026-05",
+        "field": "qty",
+        "raw_value": "2 pcs",
+        "canonical_value": 2
+      },
+      {
+        "sale_id": "S-0157",
+        "month": "2026-02",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0285",
+        "month": "2026-03",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0120",
+        "month": "2026-01",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0162",
+        "month": "2026-02",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0334",
+        "month": "2026-03",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0214",
+        "month": "2026-02",
+        "field": "qty",
+        "raw_value": "3 pcs",
+        "canonical_value": 3
+      },
+      {
+        "sale_id": "S-0100",
+        "month": "2026-01",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0055",
+        "month": "2026-01",
+        "field": "qty",
+        "raw_value": "1 pcs",
+        "canonical_value": 1
+      },
+      {
+        "sale_id": "S-0566",
+        "month": "2026-05",
+        "field": "qty",
+        "raw_value": "2 pcs",
+        "canonical_value": 2
+      },
+      {
+        "sale_id": "S-0710",
+        "month": "2026-06",
+        "field": "qty",
+        "raw_value": "2 pcs",
+        "canonical_value": 2
+      }
+    ],
+    "phone_format": [
+      {
+        "sale_id": "S-0096",
+        "month": "2026-01",
+        "field": "phone",
+        "raw_value": "0311.8939070",
+        "canonical_value": "0311-8939070"
+      },
+      {
+        "sale_id": "S-0330",
+        "month": "2026-03",
+        "field": "phone",
+        "raw_value": "0319 1376164",
+        "canonical_value": "0319-1376164"
+      },
+      {
+        "sale_id": "S-0659",
+        "month": "2026-05",
+        "field": "phone",
+        "raw_value": "0383 2175942",
+        "canonical_value": "0383-2175942"
+      },
+      {
+        "sale_id": "S-0057",
+        "month": "2026-01",
+        "field": "phone",
+        "raw_value": "0348.9833187",
+        "canonical_value": "0348-9833187"
+      },
+      {
+        "sale_id": "S-0754",
+        "month": "2026-06",
+        "field": "phone",
+        "raw_value": "0363.5437774",
+        "canonical_value": "0363-5437774"
+      },
+      {
+        "sale_id": "S-0564",
+        "month": "2026-05",
+        "field": "phone",
+        "raw_value": "03504152136",
+        "canonical_value": "0350-4152136"
+      },
+      {
+        "sale_id": "S-0257",
+        "month": "2026-02",
+        "field": "phone",
+        "raw_value": "0357.7132690",
+        "canonical_value": "0357-7132690"
+      },
+      {
+        "sale_id": "S-0557",
+        "month": "2026-05",
+        "field": "phone",
+        "raw_value": "03321074696",
+        "canonical_value": "0332-1074696"
+      },
+      {
+        "sale_id": "S-0220",
+        "month": "2026-02",
+        "field": "phone",
+        "raw_value": "03604679489",
+        "canonical_value": "0360-4679489"
+      },
+      {
+        "sale_id": "S-0011",
+        "month": "2026-01",
+        "field": "phone",
+        "raw_value": "03269001800",
+        "canonical_value": "0326-9001800"
+      },
+      {
+        "sale_id": "S-0134",
+        "month": "2026-01",
+        "field": "phone",
+        "raw_value": "03848420157",
+        "canonical_value": "0384-8420157"
+      },
+      {
+        "sale_id": "S-0173",
+        "month": "2026-02",
+        "field": "phone",
+        "raw_value": "03604679489",
+        "canonical_value": "0360-4679489"
+      },
+      {
+        "sale_id": "S-0148",
+        "month": "2026-02",
+        "field": "phone",
+        "raw_value": "0338.4613819",
+        "canonical_value": "0338-4613819"
+      },
+      {
+        "sale_id": "S-0482",
+        "month": "2026-04",
+        "field": "phone",
+        "raw_value": "0350 4478158",
+        "canonical_value": "0350-4478158"
+      },
+      {
+        "sale_id": "S-0700",
+        "month": "2026-06",
+        "field": "phone",
+        "raw_value": "03521275477",
+        "canonical_value": "0352-1275477"
+      },
+      {
+        "sale_id": "S-0370",
+        "month": "2026-03",
+        "field": "phone",
+        "raw_value": "+92 373 4216695",
+        "canonical_value": "0373-4216695"
+      },
+      {
+        "sale_id": "S-0770",
+        "month": "2026-06",
+        "field": "phone",
+        "raw_value": "0335 3188907",
+        "canonical_value": "0335-3188907"
+      },
+      {
+        "sale_id": "S-0626",
+        "month": "2026-05",
+        "field": "phone",
+        "raw_value": "+92 350 4152136",
+        "canonical_value": "0350-4152136"
+      },
+      {
+        "sale_id": "S-0294",
+        "month": "2026-03",
+        "field": "phone",
+        "raw_value": "0332.9158575",
+        "canonical_value": "0332-9158575"
+      },
+      {
+        "sale_id": "S-0168",
+        "month": "2026-02",
+        "field": "phone",
+        "raw_value": "0372.6850074",
+        "canonical_value": "0372-6850074"
+      },
+      {
+        "sale_id": "S-0509",
+        "month": "2026-04",
+        "field": "phone",
+        "raw_value": "0324 1724901",
+        "canonical_value": "0324-1724901"
+      },
+      {
+        "sale_id": "S-0596",
+        "month": "2026-05",
+        "field": "phone",
+        "raw_value": "+92 393 5126318",
+        "canonical_value": "0393-5126318"
+      },
+      {
+        "sale_id": "S-0548",
+        "month": "2026-05",
+        "field": "phone",
+        "raw_value": "0334.4006170",
+        "canonical_value": "0334-4006170"
+      },
+      {
+        "sale_id": "S-0413",
+        "month": "2026-04",
+        "field": "phone",
+        "raw_value": "03687202961",
+        "canonical_value": "0368-7202961"
+      },
+      {
+        "sale_id": "S-0793",
+        "month": "2026-06",
+        "field": "phone",
+        "raw_value": "0379.8415013",
+        "canonical_value": "0379-8415013"
+      },
+      {
+        "sale_id": "S-0267",
+        "month": "2026-03",
+        "field": "phone",
+        "raw_value": "0339 9428470",
+        "canonical_value": "0339-9428470"
+      },
+      {
+        "sale_id": "S-0629",
+        "month": "2026-05",
+        "field": "phone",
+        "raw_value": "0379 2432728",
+        "canonical_value": "0379-2432728"
+      },
+      {
+        "sale_id": "S-0132",
+        "month": "2026-01",
+        "field": "phone",
+        "raw_value": "+92 398 9967345",
+        "canonical_value": "0398-9967345"
+      },
+      {
+        "sale_id": "S-0052",
+        "month": "2026-01",
+        "field": "phone",
+        "raw_value": "0327 8569459",
+        "canonical_value": "0327-8569459"
+      },
+      {
+        "sale_id": "S-0031",
+        "month": "2026-01",
+        "field": "phone",
+        "raw_value": "0319 1376164",
+        "canonical_value": "0319-1376164"
+      },
+      {
+        "sale_id": "S-0745",
+        "month": "2026-06",
+        "field": "phone",
+        "raw_value": "0327.8811021",
+        "canonical_value": "0327-8811021"
+      },
+      {
+        "sale_id": "S-0046",
+        "month": "2026-01",
+        "field": "phone",
+        "raw_value": "0396.7403522",
+        "canonical_value": "0396-7403522"
+      },
+      {
+        "sale_id": "S-0351",
+        "month": "2026-03",
+        "field": "phone",
+        "raw_value": "0358 6715129",
+        "canonical_value": "0358-6715129"
+      },
+      {
+        "sale_id": "S-0320",
+        "month": "2026-03",
+        "field": "phone",
+        "raw_value": "0368 4596811",
+        "canonical_value": "0368-4596811"
+      },
+      {
+        "sale_id": "S-0470",
+        "month": "2026-04",
+        "field": "phone",
+        "raw_value": "03674844794",
+        "canonical_value": "0367-4844794"
+      }
+    ],
+    "email_invalid": [
+      {
+        "sale_id": "S-0297",
+        "month": "2026-03",
+        "field": "email",
+        "raw_value": "(blank)",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      },
+      {
+        "sale_id": "S-0206",
+        "month": "2026-02",
+        "field": "email",
+        "raw_value": "(blank)",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      },
+      {
+        "sale_id": "S-0594",
+        "month": "2026-05",
+        "field": "email",
+        "raw_value": "(blank)",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      },
+      {
+        "sale_id": "S-0606",
+        "month": "2026-05",
+        "field": "email",
+        "raw_value": "(blank)",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      },
+      {
+        "sale_id": "S-0744",
+        "month": "2026-06",
+        "field": "email",
+        "raw_value": "(blank)",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      },
+      {
+        "sale_id": "S-0581",
+        "month": "2026-05",
+        "field": "email",
+        "raw_value": "ahmed@",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      },
+      {
+        "sale_id": "S-0012",
+        "month": "2026-01",
+        "field": "email",
+        "raw_value": "no-email",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      },
+      {
+        "sale_id": "S-0628",
+        "month": "2026-05",
+        "field": "email",
+        "raw_value": "ali.gmail.com",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      },
+      {
+        "sale_id": "S-0528",
+        "month": "2026-04",
+        "field": "email",
+        "raw_value": "sara@@mail.com",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      },
+      {
+        "sale_id": "S-0331",
+        "month": "2026-03",
+        "field": "email",
+        "raw_value": "usman#mail.com",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      },
+      {
+        "sale_id": "S-0082",
+        "month": "2026-01",
+        "field": "email",
+        "raw_value": "fatima mail.com",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      },
+      {
+        "sale_id": "S-0378",
+        "month": "2026-03",
+        "field": "email",
+        "raw_value": "hassan@.com",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      },
+      {
+        "sale_id": "S-0159",
+        "month": "2026-02",
+        "field": "email",
+        "raw_value": "@gmail.com",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      },
+      {
+        "sale_id": "S-0622",
+        "month": "2026-05",
+        "field": "email",
+        "raw_value": "ayesha@gmail",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      },
+      {
+        "sale_id": "S-0494",
+        "month": "2026-04",
+        "field": "email",
+        "raw_value": "bilal.khan@gmail,com",
+        "action": "blank in the clean file \u2014 an email is never invented"
+      }
+    ],
+    "whitespace": [
+      {
+        "sale_id": "S-0627",
+        "month": "2026-05",
+        "field": "customer_name",
+        "raw_value": "' Ahmed Ansari '",
+        "canonical_value": "Ahmed Ansari"
+      },
+      {
+        "sale_id": "S-0452",
+        "month": "2026-04",
+        "field": "customer_name",
+        "raw_value": "' Maryam Ahmed'",
+        "canonical_value": "Maryam Ahmed"
+      },
+      {
+        "sale_id": "S-0009",
+        "month": "2026-01",
+        "field": "customer_name",
+        "raw_value": "'Shahid Awan '",
+        "canonical_value": "Shahid Awan"
+      },
+      {
+        "sale_id": "S-0554",
+        "month": "2026-05",
+        "field": "customer_name",
+        "raw_value": "' Ahmed Malik '",
+        "canonical_value": "Ahmed Malik"
+      },
+      {
+        "sale_id": "S-0319",
+        "month": "2026-03",
+        "field": "customer_name",
+        "raw_value": "'Mehwish Butt '",
+        "canonical_value": "Mehwish Butt"
+      },
+      {
+        "sale_id": "S-0595",
+        "month": "2026-05",
+        "field": "customer_name",
+        "raw_value": "' Mehwish Ali '",
+        "canonical_value": "Mehwish Ali"
+      },
+      {
+        "sale_id": "S-0308",
+        "month": "2026-03",
+        "field": "customer_name",
+        "raw_value": "' Nadia Ali '",
+        "canonical_value": "Nadia Ali"
+      },
+      {
+        "sale_id": "S-0287",
+        "month": "2026-03",
+        "field": "customer_name",
+        "raw_value": "' Bilal Butt'",
+        "canonical_value": "Bilal Butt"
+      },
+      {
+        "sale_id": "S-0093",
+        "month": "2026-01",
+        "field": "customer_name",
+        "raw_value": "' Saad Malik '",
+        "canonical_value": "Saad Malik"
+      },
+      {
+        "sale_id": "S-0141",
+        "month": "2026-02",
+        "field": "customer_name",
+        "raw_value": "'Bilal Hussain '",
+        "canonical_value": "Bilal Hussain"
+      },
+      {
+        "sale_id": "S-0747",
+        "month": "2026-06",
+        "field": "customer_name",
+        "raw_value": "'Hamza Ahmed '",
+        "canonical_value": "Hamza Ahmed"
+      },
+      {
+        "sale_id": "S-0406",
+        "month": "2026-04",
+        "field": "customer_name",
+        "raw_value": "' Faisal Hussain '",
+        "canonical_value": "Faisal Hussain"
+      },
+      {
+        "sale_id": "S-0505",
+        "month": "2026-04",
+        "field": "customer_name",
+        "raw_value": "'Noor Sheikh '",
+        "canonical_value": "Noor Sheikh"
+      },
+      {
+        "sale_id": "S-0683",
+        "month": "2026-06",
+        "field": "customer_name",
+        "raw_value": "'Maryam Butt '",
+        "canonical_value": "Maryam Butt"
+      },
+      {
+        "sale_id": "S-0504",
+        "month": "2026-04",
+        "field": "customer_name",
+        "raw_value": "'Fatima Ali '",
+        "canonical_value": "Fatima Ali"
+      },
+      {
+        "sale_id": "S-0516",
+        "month": "2026-04",
+        "field": "customer_name",
+        "raw_value": "' Nadia Warraich'",
+        "canonical_value": "Nadia Warraich"
+      },
+      {
+        "sale_id": "S-0490",
+        "month": "2026-04",
+        "field": "customer_name",
+        "raw_value": "' Zainab Butt'",
+        "canonical_value": "Zainab Butt"
+      },
+      {
+        "sale_id": "S-0110",
+        "month": "2026-01",
+        "field": "customer_name",
+        "raw_value": "'Arslan Abbasi '",
+        "canonical_value": "Arslan Abbasi"
+      },
+      {
+        "sale_id": "S-0363",
+        "month": "2026-03",
+        "field": "customer_name",
+        "raw_value": "' Hamza Gill '",
+        "canonical_value": "Hamza Gill"
+      },
+      {
+        "sale_id": "S-0095",
+        "month": "2026-01",
+        "field": "customer_name",
+        "raw_value": "' Saad Malik '",
+        "canonical_value": "Saad Malik"
+      },
+      {
+        "sale_id": "S-0457",
+        "month": "2026-04",
+        "field": "customer_name",
+        "raw_value": "' Rizwan Malik'",
+        "canonical_value": "Rizwan Malik"
+      },
+      {
+        "sale_id": "S-0183",
+        "month": "2026-02",
+        "field": "customer_name",
+        "raw_value": "' Saad Butt'",
+        "canonical_value": "Saad Butt"
+      },
+      {
+        "sale_id": "S-0766",
+        "month": "2026-06",
+        "field": "customer_name",
+        "raw_value": "'Imran Siddiqui '",
+        "canonical_value": "Imran Siddiqui"
+      },
+      {
+        "sale_id": "S-0105",
+        "month": "2026-01",
+        "field": "customer_name",
+        "raw_value": "'Maryam Hussain '",
+        "canonical_value": "Maryam Hussain"
+      },
+      {
+        "sale_id": "S-0296",
+        "month": "2026-03",
+        "field": "customer_name",
+        "raw_value": "' Shahid Ansari'",
+        "canonical_value": "Shahid Ansari"
+      },
+      {
+        "sale_id": "S-0366",
+        "month": "2026-03",
+        "field": "customer_name",
+        "raw_value": "'Waqas Khan '",
+        "canonical_value": "Waqas Khan"
+      },
+      {
+        "sale_id": "S-0743",
+        "month": "2026-06",
+        "field": "customer_name",
+        "raw_value": "'Fatima Raza '",
+        "canonical_value": "Fatima Raza"
+      },
+      {
+        "sale_id": "S-0461",
+        "month": "2026-04",
+        "field": "customer_name",
+        "raw_value": "' Usman Raza'",
+        "canonical_value": "Usman Raza"
+      },
+      {
+        "sale_id": "S-0344",
+        "month": "2026-03",
+        "field": "customer_name",
+        "raw_value": "' Bilal Butt '",
+        "canonical_value": "Bilal Butt"
+      },
+      {
+        "sale_id": "S-0625",
+        "month": "2026-05",
+        "field": "customer_name",
+        "raw_value": "' Talha Butt'",
+        "canonical_value": "Talha Butt"
+      }
+    ],
+    "missing_qty_price": [
+      {
+        "sale_id": "S-0418",
+        "month": "2026-04",
+        "field": "qty / line_amount_pkr",
+        "raw_value": "qty blank; line_amount_pkr blank",
+        "action": "quarantined \u2014 never invented"
+      },
+      {
+        "sale_id": "S-0656",
+        "month": "2026-05",
+        "field": "qty / line_amount_pkr",
+        "raw_value": "qty blank; line_amount_pkr blank",
+        "action": "quarantined \u2014 never invented"
+      },
+      {
+        "sale_id": "S-0061",
+        "month": "2026-01",
+        "field": "qty / line_amount_pkr",
+        "raw_value": "qty blank; line_amount_pkr blank",
+        "action": "quarantined \u2014 never invented"
+      },
+      {
+        "sale_id": "S-0273",
+        "month": "2026-03",
+        "field": "qty / line_amount_pkr",
+        "raw_value": "qty blank; line_amount_pkr blank",
+        "action": "quarantined \u2014 never invented"
+      },
+      {
+        "sale_id": "S-0645",
+        "month": "2026-05",
+        "field": "qty / line_amount_pkr",
+        "raw_value": "qty blank; line_amount_pkr blank",
+        "action": "quarantined \u2014 never invented"
+      },
+      {
+        "sale_id": "S-0506",
+        "month": "2026-04",
+        "field": "qty / line_amount_pkr",
+        "raw_value": "qty blank; line_amount_pkr blank",
+        "action": "quarantined \u2014 never invented"
+      },
+      {
+        "sale_id": "S-0385",
+        "month": "2026-03",
+        "field": "qty / line_amount_pkr",
+        "raw_value": "qty blank; line_amount_pkr blank",
+        "action": "quarantined \u2014 never invented"
+      },
+      {
+        "sale_id": "S-0610",
+        "month": "2026-05",
+        "field": "qty / line_amount_pkr",
+        "raw_value": "qty blank; line_amount_pkr blank",
+        "action": "quarantined \u2014 never invented"
+      },
+      {
+        "sale_id": "S-0467",
+        "month": "2026-04",
+        "field": "qty / line_amount_pkr",
+        "raw_value": "qty blank; line_amount_pkr blank",
+        "action": "quarantined \u2014 never invented"
+      },
+      {
+        "sale_id": "S-0013",
+        "month": "2026-01",
+        "field": "qty / line_amount_pkr",
+        "raw_value": "qty blank; line_amount_pkr blank",
+        "action": "quarantined \u2014 never invented"
+      }
+    ],
+    "negative_qty_return": [
+      {
+        "sale_id": "S-0188",
+        "month": "2026-02",
+        "field": "qty",
+        "raw_value": "qty -2",
+        "action": "kept as a return, flagged return_flag=1"
+      },
+      {
+        "sale_id": "S-0735",
+        "month": "2026-06",
+        "field": "qty",
+        "raw_value": "qty -1",
+        "action": "kept as a return, flagged return_flag=1"
+      },
+      {
+        "sale_id": "S-0137",
+        "month": "2026-02",
+        "field": "qty",
+        "raw_value": "qty -1",
+        "action": "kept as a return, flagged return_flag=1"
+      },
+      {
+        "sale_id": "S-0765",
+        "month": "2026-06",
+        "field": "qty",
+        "raw_value": "qty -2",
+        "action": "kept as a return, flagged return_flag=1"
+      },
+      {
+        "sale_id": "S-0694",
+        "month": "2026-06",
+        "field": "qty",
+        "raw_value": "qty -1",
+        "action": "kept as a return, flagged return_flag=1"
+      },
+      {
+        "sale_id": "S-0395",
+        "month": "2026-03",
+        "field": "qty",
+        "raw_value": "qty -2",
+        "action": "kept as a return, flagged return_flag=1"
+      },
+      {
+        "sale_id": "S-0304",
+        "month": "2026-03",
+        "field": "qty",
+        "raw_value": "qty -2",
+        "action": "kept as a return, flagged return_flag=1"
+      },
+      {
+        "sale_id": "S-0712",
+        "month": "2026-06",
+        "field": "qty",
+        "raw_value": "qty -2",
+        "action": "kept as a return, flagged return_flag=1"
+      }
+    ]
+  },
+  "counts": {
+    "rows_in_file": 835,
+    "base_sale_lines": 800,
+    "exact_duplicate": 25,
+    "fuzzy_duplicate": 10,
+    "duplicates_removed": 35,
+    "product_variant": 40,
+    "category_variant": 30,
+    "city_variant": 25,
+    "date_format": 30,
+    "amount_as_text": 35,
+    "qty_as_text": 30,
+    "phone_format": 35,
+    "email_invalid": 15,
+    "whitespace": 30,
+    "missing_qty_price": 10,
+    "negative_qty_return": 8,
+    "total_defects": 323,
+    "rows_quarantined": 10,
+    "rows_clean": 790,
+    "field_defect_rows": 288
+  },
+  "totals": {
+    "revenue_before_pkr": 8157367.0,
+    "revenue_after_pkr": 7896159.0,
+    "duplicate_revenue_pkr": 261208.0,
+    "revenue_bridge_check_pkr": 7896159.0,
+    "dictionary_rows": 153
+  }
+}

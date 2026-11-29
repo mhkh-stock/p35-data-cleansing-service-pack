@@ -1,0 +1,836 @@
+sale_id,sale_date,order_id,customer_id,customer_name,phone,email,channel,product,category,city,qty,unit_price_pkr,line_amount_pkr
+S-0001,2026-01-01,ORD-202601-0007,CUST-027,Fatima Chaudhry,0349-3017343,fatima.chaudhry27@gmail.com,Online,Atta 10kg,Groceries,Multan,1,1161,1161
+S-0002,2026-01-01,ORD-202601-0009,CUST-085,Imran Hussain,0354-9428197,imran.hussain85@gmail.com,WhatsApp,Ghee 5kg,Groceries,Lahore,2,3386,6772
+S-0003,2026-01-01,ORD-202601-0010,CUST-125,Bilal Awan,0326-7671606,bilal.awan125@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Lahore,2,4870,9740
+S-0004,2026-01-01,ORD-202601-0018,CUST-050,Sana Ansari,0319-8931915,sana.ansari50@gmail.com,WhatsApp,Air Cooler,Electronics,Faisalabad,1,19946,19946
+S-0005,2026-01-01,ORD-202601-0022,CUST-168,Zainab Awan,0396-3032152,zainab.awan168@gmail.com,Online,Ceiling Fan,Electronics,Multan,1,8601,"Rs. 8,601"
+S-0006,2026-01-01,ORD-202601-0073,CUST-314,Khadija Chaudhry,0354-2727547,khadija.chaudhry314@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Faisalabad,2,8988,17976
+S-0007,2026-01-01,ORD-202601-0082,CUST-200,Ahmed Ali,0384-8420157,ahmed.ali200@gmail.com,Online,FORMAL SHIRT,Clothing,Karachi,1,2956,2956
+S-0008,02 Jan 2026,ORD-202601-0013,CUST-202,Khadija Sheikh,0369-6125021,khadija.sheikh202@gmail.com,Store,Microwave Oven,Electronics,Multan,1,24723,24723
+S-0009,2026-01-02,ORD-202601-0024,CUST-165,Shahid Awan ,0342-3996224,shahid.awan165@gmail.com,Online,Air Cooler,Electronics,Multan,1,18567,18567
+S-0010,2026-01-02,ORD-202601-0027,CUST-130,Faisal Ansari,0382-4686301,faisal.ansari130@gmail.com,Store,Winter Shawl,Clothing,Multan,1,2620,2620
+S-0011,2026-01-02,ORD-202601-0038,CUST-179,Ahmed Malik,03269001800,ahmed.malik179@gmail.com,WhatsApp,Kurti 2pc,Clothing,Multan,2,4042,8084
+S-0012,2026-01-02,ORD-202601-0046,CUST-314,Khadija Chaudhry,0354-2727547,no-email,WhatsApp,Sofa Cover Set,Home & Kitchen,Faisalabad,1,5027,5027
+S-0013,2026-01-02,ORD-202601-0064,CUST-092,Fatima Raza,0375-8691556,fatima.raza92@gmail.com,Store,Pressure Cooker,Home & Kitchen,Multan,,6881,
+S-0014,2026-01-02,ORD-202601-0079,CUST-295,Fatima Hussain,0316-1873871,fatima.hussain295@gmail.com,Store,Kids Suit,Clothing,Faisalabad,1 pcs,2175,2175
+S-0015,2026-01-02,ORD-202601-0081,CUST-204,Hira Abbasi,0339-2930615,hira.abbasi204@gmail.com,Store,Air Cooler,Electronics,Rawalpindi,1,17562,17562
+S-0016,2026-01-03,ORD-202601-0005,CUST-036,Shahid Sheikh,0357-7132690,shahid.sheikh36@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Multan,2,4579,9158
+S-0017,2026-01-03,ORD-202601-0024,CUST-165,Shahid Awan,0342-3996224,shahid.awan165@gmail.com,Online,Winter Shawl,CLOTHING,Multan,2,2414,4828
+S-0018,2026-01-04,ORD-202601-0023,CUST-039,Arslan Abbasi,0389-1877752,arslan.abbasi39@gmail.com,Store,Ghee 5kg,Groceries,Rawalpindi,2,3655,7310
+S-0019,2026-01-04,ORD-202601-0049,CUST-214,Hamza Ahmed,0347-1126789,hamza.ahmed214@gmail.com,WhatsApp,Air Cooler,Electronics,Multan,1,20317,20317
+S-0020,2026-01-04,ORD-202601-0053,CUST-124,Bilal Hussain,0325-9325436,bilal.hussain124@gmail.com,Store,Ghee 5kg,Groceries,Rawalpindi,2,3644,7288
+S-0021,04 Jan 2026,ORD-202601-0064,CUST-092,Fatima Raza,0375-8691556,fatima.raza92@gmail.com,Store,Men Kurta,Clothing,Multan,2,3501,7002
+S-0022,2026-01-05,ORD-202601-0012,CUST-250,Ayesha Ansari,0392-4000660,ayesha.ansari250@gmail.com,Store,Microwave Oven,Electronics,Multan,1,24038,24038
+S-0023,2026-01-05,ORD-202601-0032,CUST-076,Usman Gill,0319-1376164,usman.gill76@gmail.com,Store,Ceiling Fan,Electronics,Lahore,2,8635,17270
+S-0024,2026-01-05,ORD-202601-0041,CUST-395,Maryam Ali,0357-4542514,maryam.ali395@gmail.com,Online,Ghee 5kg,Groceries,Lahore,2,3563,7126
+S-0025,2026-01-05,ORD-202601-0044,CUST-224,Ayesha Raza,0342-7663147,ayesha.raza224@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Karachi,1,11916,11916
+S-0026,2026-01-05,ORD-202601-0051,CUST-077,Khadija Hussain,0335-3188907,khadija.hussain77@gmail.com,Store,Men Kurta,Clothing,Rawalpindi,2,3445,6890
+S-0027,2026-01-05,ORD-202601-0081,CUST-204,Hira Abbasi,0339-2930615,hira.abbasi204@gmail.com,Store,Kurti 2pc,Clothing,Rawalpindi,2,3812,7624
+S-0028,2026-01-06,ORD-202601-0004,CUST-201,Rizwan Ansari,0358-8235174,rizwan.ansari201@gmail.com,WhatsApp,Cooking Oil 5L,Groceries,Multan,1,2727,2727
+S-0029,2026-01-06,ORD-202601-0005,CUST-036,Shahid Sheikh,0357-7132690,shahid.sheikh36@gmail.com,Store,Microwave Oven,Electronics,Multan,1,23295,23295
+S-0030,2026-01-06,ORD-202601-0006,CUST-037,Hassan Malik,0368-6426959,hassan.malik37@gmail.com,Store,Hair Oil,Beauty & Care,Karachi,1,918,918
+S-0031,2026-01-06,ORD-202601-0032,CUST-076,Usman Gill,0319 1376164,usman.gill76@gmail.com,Store,LED TV 43in,Electronics,Lahore,1,45560,45560
+S-0032,06 Jan 2026,ORD-202601-0032,CUST-076,Usman Gill,0319-1376164,usman.gill76@gmail.com,Store,Tea 500g,Groceries,Lahore,1,671,671
+S-0033,2026-01-06,ORD-202601-0038,CUST-179,Ahmed Malik,0326-9001800,ahmed.malik179@gmail.com,WhatsApp,Sofa Cover Set,Home & Kitchen,multan,1,4785,4785
+S-0034,2026-01-06,ORD-202601-0040,CUST-161,Ahmed Hussain,0313-2121135,ahmed.hussain161@gmail.com,Store,Face Cream,Beauty & Care,Multan,2,1838,"Rs. 3,676"
+S-0035,2026-01-07,ORD-202601-0045,CUST-139,Hassan Abbasi,0331-1871234,hassan.abbasi139@gmail.com,Online,LED TV 43in,Electronics,Multan,1,48254,48254
+S-0036,2026-01-07,ORD-202601-0054,CUST-296,Mahnoor Khan,0344-9419194,mahnoor.khan296@gmail.com,Store,Winter Shawl,Clothing,Multan,2,2438,4876
+S-0037,2026-01-07,ORD-202601-0058,CUST-033,Sana Sheikh,0328-8402881,sana.sheikh33@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,1,3019,3019
+S-0038,2026-01-07,ORD-202601-0071,CUST-322,Arslan Chaudhry,0321-7738981,arslan.chaudhry322@gmail.com,Store,Tea 500g,Groceries,Multan,1,664,664
+S-0039,2026-01-07,ORD-202601-0073,CUST-314,Khadija Chaudhry,0354-2727547,khadija.chaudhry314@gmail.com,Store,Ceiling Fan,Electronics,Faisalabad,2,9109,18218
+S-0040,2026-01-08,ORD-202601-0013,CUST-202,Khadija Sheikh,0369-6125021,khadija.sheikh202@gmail.com,Store,Sugar 5kg,GROCERIES,Multan,4,637,2548
+S-0041,2026-01-08,ORD-202601-0029,CUST-135,Amna Butt,0312-8667115,amna.butt135@gmail.com,Store,Sugar 5kg,Groceries,Multan,4,637,2548
+S-0042,2026-01-08,ORD-202601-0043,CUST-224,Ayesha Raza,0342-7663147,ayesha.raza224@gmail.com,Store,Ceiling Fan,Electronics,Karachi,2,9484,"18,968"
+S-0043,2026-01-08,ORD-202601-0054,CUST-296,Mahnoor Khan,0344-9419194,mahnoor.khan296@gmail.com,Store,Curtain Set,Home & Kitchen,Multan,1,4853,4853
+S-0044,2026-01-08,ORD-202601-0059,CUST-061,Sana Hussain,0353-4396397,sana.hussain61@gmail.com,Online,Kids Suit,Clothing,Lahore,1,1981,1981
+S-0045,2026-01-08,ORD-202601-0069,CUST-189,Bilal Awan,0367-1259566,bilal.awan189@gmail.com,Online,Ghee 5kg,Groceries,Multan,1,3293,3293
+S-0046,2026-01-08,ORD-202601-0070,CUST-240,Waqas Sheikh,0396.7403522,waqas.sheikh240@gmail.com,Store,Smartphone 5G,Electronics,Faisalabad,1,47876,47876
+S-0047,2026-01-09,ORD-202601-0008,CUST-045,Rabia Ansari,0359-8114929,rabia.ansari45@gmail.com,WhatsApp,Face  Cream,Beauty & Care,Multan,1,1732,1732
+S-0048,2026-01-09,ORD-202601-0011,CUST-028,Ali Warraich,0354-8787379,ali.warraich28@gmail.com,Store,Curtain Set,Home & Kitchen,Lahore,1,5512,5512
+S-0049,2026-01-09,ORD-202601-0028,CUST-344,Usman Abbasi,0375-4971577,usman.abbasi344@gmail.com,Online,LED TV 43in,Electronics,Karachi,1,48093,48093
+S-0050,2026-01-09,ORD-202601-0045,CUST-139,Hassan Abbasi,0331-1871234,hassan.abbasi139@gmail.com,Online,Basmati Rice 5kg,Groceries,Multan,2,1597,3194
+S-0051,2026-01-09,ORD-202601-0062,CUST-328,Shahid Abbasi,0382-5856237,shahid.abbasi328@gmail.com,Online,Shampoo 1L,Beauty & Care,Multan,1,1247,1247
+S-0052,2026-01-09,ORD-202601-0065,CUST-100,Noor Butt,0327 8569459,noor.butt100@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Lahore,1,4714,4714
+S-0053,2026-01-10,ORD-202601-0034,CUST-120,Amna Qureshi,0353-9632273,amna.qureshi120@gmail.com,Store,Tea 500g,Groceries,Lahore,1,685,685
+S-0054,2026-01-10,ORD-202601-0042,CUST-182,Hira Chaudhry,0313-4332687,hira.chaudhry182@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Rawalpindi,2 pcs,12246,24492
+S-0055,2026-01-10,ORD-202601-0062,CUST-328,Shahid Abbasi,0382-5856237,shahid.abbasi328@gmail.com,Online,LED TV 43in,Electronics,Multan,1 pcs,49874,49874
+S-0056,2026-01-10,ORD-202601-0076,CUST-027,Fatima Chaudhry,0349-3017343,fatima.chaudhry27@gmail.com,Online,Formal Shirt,Clothing,Multan,1,2829,2829
+S-0057,2026-01-11,ORD-202601-0061,CUST-181,Arslan Siddiqui,0348.9833187,arslan.siddiqui181@gmail.com,Store,Tea 500g,Groceries,Lahore,1,680,680
+S-0058,2026-01-11,ORD-202601-0069,CUST-189,Bilal Awan,0367-1259566,bilal.awan189@gmail.com,Online,LED TV 43in,Electronics,Multan,1,48183,48183
+S-0059,2026-01-12,ORD-202601-0002,CUST-221,Bilal Raza,0363-9230112,bilal.raza221@gmail.com,Store,Microwave Oven,Electronics,Lahore,1,22674,22674
+S-0060,2026-01-12,ORD-202601-0004,CUST-201,Rizwan Ansari,0358-8235174,rizwan.ansari201@gmail.com,WhatsApp,Kurti 2pc,Clothing,Multan,1,3589,"3,589"
+S-0061,2026-01-12,ORD-202601-0012,CUST-250,Ayesha Ansari,0392-4000660,ayesha.ansari250@gmail.com,Store,Kurti 2pc,Clothing,Multan,,3814,
+S-0062,2026-01-12,ORD-202601-0050,CUST-281,Arslan Chaudhry,0344-7198497,arslan.chaudhry281@gmail.com,Store,Shampoo 1L,Beauty & Care,Multan,2,1185,2370
+S-0063,2026-01-13,ORD-202601-0014,CUST-322,Arslan Chaudhry,0321-7738981,arslan.chaudhry322@gmail.com,Store,Kurti 2pc,Clothing,Multan,2,3712,7424
+S-0064,2026-01-13,ORD-202601-0017,CUST-367,Fatima Malik,0367-4844794,fatima.malik367@gmail.com,Store,Men Kurta,Clothing,Faisalabad,2,3671,"Rs. 7,342"
+S-0065,2026-01-13,ORD-202601-0030,CUST-199,Hassan Warraich,0353-7100891,hassan.warraich199@gmail.com,Store,Atta 10kg,Groceries,Faisalabad,3,1193,3579
+S-0066,2026-01-13,ORD-202601-0033,CUST-200,Ahmed Ali,0384-8420157,ahmed.ali200@gmail.com,Online,Men Kurta,Clothing,Karachi,1,3251,3251
+S-0067,2026-01-14,ORD-202601-0057,CUST-164,Saad Abbasi,0317-3600649,saad.abbasi164@gmail.com,Store,Air Cooler,Electronics,Rawalpindi,1,18803,18803
+S-0068,2026-01-14,ORD-202601-0057,CUST-164,Saad Abbasi,0317-3600649,saad.abbasi164@gmail.com,Store,Ceiling Fan,Electronics,Rawalpindi,1,8753,8753
+S-0069,2026-01-14,ORD-202601-0059,CUST-061,Sana Hussain,0353-4396397,sana.hussain61@gmail.com,Online,Air Cooler,Electronics,Lahore,1,18845,18845
+S-0070,2026-01-15,ORD-202601-0026,CUST-006,Maryam Abbasi,0316-1392088,maryam.abbasi6@gmail.com,WhatsApp,Dinner Set 32pc,Home & Kitchen,Multan,2,12890,25780
+S-0071,2026-01-15,ORD-202601-0050,CUST-281,Arslan Chaudhry,0344-7198497,arslan.chaudhry281@gmail.com,Store,Tea 500g,Groceries,Multan,3,720,2160
+S-0072,2026-01-15,ORD-202601-0055,CUST-006,Maryam Abbasi,0316-1392088,maryam.abbasi6@gmail.com,WhatsApp,Sugar 5kg,Groceries,Multan,1,591,591
+S-0073,2026-01-15,ORD-202601-0080,CUST-088,Saad Malik,0330-2086789,saad.malik88@gmail.com,Online,Basmati Rice 5kg,Groceries,Rawalpindi,3,1516,4548
+S-0074,2026-01-16,ORD-202601-0056,CUST-061,Sana Hussain,0353-4396397,sana.hussain61@gmail.com,Store,smartphone 5g,Electronics,Lahore,1,50434,50434
+S-0075,2026-01-17,ORD-202601-0018,CUST-050,Sana Ansari,0319-8931915,sana.ansari50@gmail.com,WhatsApp,Hair Oil,beauty & care,Faisalabad,2,971,1942
+S-0076,2026-01-17,ORD-202601-0048,CUST-248,Saad Butt,0342-8523716,saad.butt248@gmail.com,Store,Atta 10kg,Groceries,Karachi,1,1263,1263
+S-0077,2026-01-17,ORD-202601-0066,CUST-014,Sana Gill,0397-1127169,sana.gill14@gmail.com,Online,Non-stick Cookware Set,home & kitchen,Multan,1,9587,9587
+S-0078,2026-01-18,ORD-202601-0006,CUST-037,Hassan Malik,0368-6426959,hassan.malik37@gmail.com,Store,Atta 10kg,Groceries,Karachi,2,1102,2204
+S-0079,2026-01-18,ORD-202601-0011,CUST-028,Ali Warraich,0354-8787379,ali.warraich28@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Lahore,1,4857,4857
+S-0080,2026-01-19,ORD-202601-0008,CUST-045,Rabia Ansari,0359-8114929,rabia.ansari45@gmail.com,WhatsApp,Ceiling Fan,electronics,Multan,1,9994,9994
+S-0081,2026-01-19,ORD-202601-0033,CUST-200,Ahmed Ali,0384-8420157,ahmed.ali200@gmail.com,Online,Pressure Cooker,Home & Kitchen,Karachi,1,7058,7058
+S-0082,2026-01-19,ORD-202601-0043,CUST-224,Ayesha Raza,0342-7663147,fatima mail.com,Store,Men Kurta,Clothing,Karachi,2,3562,7124
+S-0083,2026-01-19,ORD-202601-0063,CUST-327,Amna Ali,0372-7788121,amna.ali327@gmail.com,WhatsApp,Kurti 2pc,Clothing,Multan,1,4038,4038
+S-0084,2026-01-20,ORD-202601-0001,CUST-285,Danish Raza,0353-6234308,danish.raza285@gmail.com,Store,Perfume  100ml,Beauty & Care,Multan,1,4587,4587
+S-0085,2026-01-21,ORD-202601-0019,CUST-273,Faisal Qureshi,0386-5012582,faisal.qureshi273@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Faisalabad,1,11829,11829
+S-0086,2026-01-21,ORD-202601-0020,CUST-371,Saad Malik,0350-6158889,saad.malik371@gmail.com,Online,Kurti 2pc,Clothing,Rawalpindi,2,3623,7246
+S-0087,2026-01-21,ORD-202601-0025,CUST-170,Amna Khan,0318-9166037,amna.khan170@gmail.com,WhatsApp,Microwave Oven,Electronics,Multan,1,25835,25835
+S-0088,2026-01-21,ORD-202601-0035,CUST-142,Talha Gill,0311-8939070,talha.gill142@gmail.com,Store,Microwave Oven,Electronics,Lahore,1,22475,22475
+S-0089,2026-01-21,ORD-202601-0074,CUST-252,Nadia Raza,0396-3738376,nadia.raza252@gmail.com,Store,Pressure Cooker,Home & Kitchen,Faisalabad,1,7331,7331
+S-0090,2026-01-22,ORD-202601-0072,CUST-304,Saad Gill,0314-3657268,saad.gill304@gmail.com,Store,LED TV 43in,Electronics,Multan,1,50192,50192
+S-0091,2026-01-23,ORD-202601-0006,CUST-037,Hassan Malik,0368-6426959,hassan.malik37@gmail.com,Store,LED TV 43in,Electronics,Karachi,1,44602,44602
+S-0092,2026-01-23,ORD-202601-0019,CUST-273,Faisal Qureshi,0386-5012582,faisal.qureshi273@gmail.com,Store,Shampoo 1L,Beauty & Care,Faisalabad,1,1085,1085
+S-0093,2026-01-23,ORD-202601-0039,CUST-371, Saad Malik ,0350-6158889,saad.malik371@gmail.com,WhatsApp,Perfume 100ml,Beauty & Care,Rawalpindi,1,4158,4158
+S-0094,2026-01-23,ORD-202601-0070,CUST-240,Waqas Sheikh,0396-7403522,waqas.sheikh240@gmail.com,Store,Basmati Rice 5kg,Groceries,Faisalabad,2,1495,2990
+S-0095,2026-01-23,ORD-202601-0080,CUST-088, Saad Malik ,0330-2086789,saad.malik88@gmail.com,Online,LED TV 43in,Electronics,Rawalpindi,1,45035,45035
+S-0096,2026-01-24,ORD-202601-0035,CUST-142,Talha Gill,0311.8939070,talha.gill142@gmail.com,Store,Winter Shawl,Clothing,Lahore,1,2803,2803
+S-0097,2026-01-24,ORD-202601-0038,CUST-179,Ahmed Malik,0326-9001800,ahmed.malik179@gmail.com,WhatsApp,Pressure Cooker,Home & Kitchen,Multan,2,7087,14174
+S-0098,2026-01-24,ORD-202601-0052,CUST-379,Ali Siddiqui,0391-1469521,ali.siddiqui379@gmail.com,Store,Smartphone 5G,Electronics,Faisalabad,1,55409,55409
+S-0099,2026-01-24,ORD-202601-0067,CUST-389,Zainab Abbasi,0339-7223571,zainab.abbasi389@gmail.com,Store,Cooking Oil 5L,Groceries,Lahore,1,3100,3100
+S-0100,2026-01-24,ORD-202601-0077,CUST-381,Ali Chaudhry,0359-6040957,ali.chaudhry381@gmail.com,Store,LED TV 43in,Electronics,Multan,1 pcs,45877,45877
+S-0101,2026-01-25,ORD-202601-0009,CUST-085,Imran Hussain,0354-9428197,imran.hussain85@gmail.com,WhatsApp,Formal Shirt,clothing,Lahore,2,3034,6068
+S-0102,2026-01-25,ORD-202601-0037,CUST-123,Danish Abbasi,0352-3535715,danish.abbasi123@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Multan,2,12102,24204
+S-0103,2026-01-25,ORD-202601-0053,CUST-124,Bilal Hussain,0325-9325436,bilal.hussain124@gmail.com,Store,Atta 10kg,Groceries,Rawalpindi,1,1148,1148
+S-0104,2026-01-25,ORD-202601-0058,CUST-033,Sana Sheikh,0328-8402881,sana.sheikh33@gmail.com,Store,Ceiling Fan,Electronics,Multan,1,9527,9527
+S-0105,2026-01-25,ORD-202601-0060,CUST-153,Maryam Hussain ,0376-4297915,maryam.hussain153@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Multan,1,12009,12009
+S-0106,2026-01-25,ORD-202601-0068,CUST-149,Mehwish Awan,0318-2811935,mehwish.awan149@gmail.com,Online,Curtain Set,Home & Kitchen,Multan,2,5415,10830
+S-0107,2026-01-26,ORD-202601-0009,CUST-085,Imran Hussain,0354-9428197,imran.hussain85@gmail.com,WhatsApp,Ceiling Fan,Electronics,Lahore,1,8521,8521
+S-0108,2026-01-26,ORD-202601-0010,CUST-125,Bilal Awan,0326-7671606,bilal.awan125@gmail.com,Store,Smartphone 5G,Electronics,Lahore,1,56619,56619
+S-0109,2026-01-27,ORD-202601-0019,CUST-273,Faisal Qureshi,0386-5012582,faisal.qureshi273@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Faisalabad,2,4635,9270
+S-0110,2026-01-27,ORD-202601-0023,CUST-039,Arslan Abbasi ,0389-1877752,arslan.abbasi39@gmail.com,Store,Shampoo 1L,Beauty & Care,Rawalpindi,3,1067,3201
+S-0111,2026-01-27,ORD-202601-0025,CUST-170,Amna Khan,0318-9166037,amna.khan170@gmail.com,WhatsApp,Dinner Set 32pc,Home & Kitchen,Multan,1,13230,13230
+S-0112,2026-01-27,ORD-202601-0031,CUST-005,Ahmed Ali,0373-7283860,ahmed.ali5@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Faisalabad,2,4549,9098
+S-0113,2026-01-27,ORD-202601-0047,CUST-337,Noor Qureshi,0392-1153429,noor.qureshi337@gmail.com,Store,Tea 500g,Groceries,Multan,3,707,2121
+S-0114,2026-01-27,ORD-202601-0058,CUST-033,Sana Sheikh,0328-8402881,sana.sheikh33@gmail.com,Store,Air Cooler,ELECTRONICS,Multan,1,18003,18003
+S-0115,27/01/2026,ORD-202601-0064,CUST-092,Fatima Raza,0375-8691556,fatima.raza92@gmail.com,Store,Ghee 5kg,Groceries,Multan,1,3633,3633
+S-0116,2026-01-28,ORD-202601-0012,CUST-250,Ayesha Ansari,0392-4000660,ayesha.ansari250@gmail.com,Store,Shampoo 1L,Beauty & Care,Multan,2,1260,2520
+S-0117,28/01/2026,ORD-202601-0016,CUST-089,Shahid Sheikh,0374-2651541,shahid.sheikh89@gmail.com,Store,Shampoo 1L,Beauty & Care,Multan,1,1157,1157
+S-0118,2026-01-28,ORD-202601-0028,CUST-344,Usman Abbasi,0375-4971577,usman.abbasi344@gmail.com,Online,Ghee 5kg,Groceries,Karachi,2,3600,7200
+S-0119,2026-01-28,ORD-202601-0054,CUST-296,Mahnoor Khan,0344-9419194,mahnoor.khan296@gmail.com,Store,LED TV 43in,Electronics,Multan,1,43690,43690
+S-0120,2026-01-29,ORD-202601-0021,CUST-034,Talha Sheikh,0385-1023659,talha.sheikh34@gmail.com,Store,Ghee 5kg,Groceries,Karachi,1 pcs,3345,3345
+S-0121,2026-01-29,ORD-202601-0030,CUST-199,Hassan Warraich,0353-7100891,hassan.warraich199@gmail.com,Store,Curtain Set,Home & Kitchen,Faisalabad,2,5635,"Rs. 11,270"
+S-0122,2026-01-29,ORD-202601-0036,CUST-180,Omar Ahmed,0372-4646380,omar.ahmed180@gmail.com,Store,Tea 500g,Groceries,Karachi,2,649,1298
+S-0123,2026-01-29,ORD-202601-0071,CUST-322,Arslan Chaudhry,0321-7738981,arslan.chaudhry322@gmail.com,Store,Kurti 2pc,Clothing,Multan,1,3504,3504
+S-0124,2026-01-30,ORD-202601-0001,CUST-285,Danish Raza,0353-6234308,danish.raza285@gmail.com,Store,Face Cream,Beauty & Care ,Multan,2,1795,3590
+S-0125,2026-01-30,ORD-202601-0067,CUST-389,Zainab Abbasi,0339-7223571,zainab.abbasi389@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Lahore,2,8835,17670
+S-0126,2026-01-30,ORD-202601-0081,CUST-204,Hira Abbasi,0339-2930615,hira.abbasi204@gmail.com,Store,Hair Oil,Beauty & Care,Rawalpindi,2,957,1914
+S-0127,2026-01-31,ORD-202601-0003,CUST-177,Nadia Gill,0346-3493187,nadia.gill177@gmail.com,Store,LED TV 43in,Electronics,Faisalabad,1,49217,"Rs. 49,217"
+S-0128,2026-01-31,ORD-202601-0015,CUST-148,Talha Ali,0324-1724901,talha.ali148@gmail.com,Store,Winter Shawl,Clothing,Karachi,1,2580,2580
+S-0129,2026-01-31,ORD-202601-0062,CUST-328,Shahid Abbasi,0382-5856237,shahid.abbasi328@gmail.com,Online,Sugar 5kg,Groceries,Multan,3,627,1881
+S-0130,2026-01-31,ORD-202601-0075,CUST-144,Faisal Ali,0389-6056137,faisal.ali144@gmail.com,Online,Ghee 5 KG,Groceries,Karachi,1,3299,3299
+S-0131,2026-01-31,ORD-202601-0077,CUST-381,Ali Chaudhry,0359-6040957,ali.chaudhry381@gmail.com,Store,Hair Oil,Beauty & Care,Multan,2,885,1770
+S-0132,2026-01-31,ORD-202601-0078,CUST-193,Faisal Ansari,+92 398 9967345,faisal.ansari193@gmail.com,Store,Pressure Cooker,Home & Kitchen,Faisalabad,1,6605,6605
+S-0133,2026-01-31,ORD-202601-0080,CUST-088,Saad Malik,0330-2086789,saad.malik88@gmail.com,Online,Ceiling Fan,Electronics,Rawalpindi,2,9015,18030
+S-0134,2026-01-31,ORD-202601-0082,CUST-200,Ahmed Ali,03848420157,ahmed.ali200@gmail.com,Online,Men Kurta,Clothing,Karachi,1,3557,3557
+S-0135,01 Feb 2026,ORD-202602-0094,CUST-082,Fatima Ahmed,0352-1288404,fatima.ahmed82@gmail.com,Store,LED TV 43in,Electronics,Multan,1,44456,44456
+S-0136,2026-02-01,ORD-202602-0110,CUST-399,Ali Gill,0364-3376403,ali.gill399@gmail.com,WhatsApp,Men Kurta,Clothing,RAWALPINDI,1,3661,3661
+S-0137,2026-02-01,ORD-202602-0119,CUST-227,Fatima Malik,0335-5674786,fatima.malik227@gmail.com,Store,Tea 500g,Groceries,Karachi,-1,702,-702
+S-0138,2026-02-01,ORD-202602-0147,CUST-243,Ayesha Siddiqui,0367-7230217,ayesha.siddiqui243@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Multan,2,12096,24192
+S-0139,2026-02-01,ORD-202602-0152,CUST-035,Amna Ansari,0363-5437774,amna.ansari35@gmail.com,Store,Ceiling Fan,Electronics,Multan,1,9488,9488
+S-0140,2026-02-01,ORD-202602-0155,CUST-074,Noor Ahmed,0338-5886132,noor.ahmed74@gmail.com,Online,Tea 500g,Groceries,Multan,2,651,1302
+S-0141,2026-02-02,ORD-202602-0111,CUST-124,Bilal Hussain ,0325-9325436,bilal.hussain124@gmail.com,Store,Kurti 2pc,Clothing,Rawalpindi,2,3967,7934
+S-0142,2026-02-02,ORD-202602-0139,CUST-101,Waqas Hussain,0370-3647170,waqas.hussain101@gmail.com,Store,Face Cream,Beauty & Care,Multan,2,1741,"3,482"
+S-0143,2026-02-03,ORD-202602-0093,CUST-385,Fatima Gill,0352-1166697,fatima.gill385@gmail.com,Store,Kids Suit,Clothing,Rawalpindi,1,2290,2290
+S-0144,2026-02-03,ORD-202602-0105,CUST-039,Arslan Abbasi,0389-1877752,arslan.abbasi39@gmail.com,Store,Shampoo 1L,Beauty & Care,Rawalpindi,1,1081,1081
+S-0145,2026-02-03,ORD-202602-0108,CUST-226,Sana Awan,0317-1161915,sana.awan226@gmail.com,WhatsApp,Ghee 5kg,Groceries,Faisalabad,1,3545,3545
+S-0146,2026-02-03,ORD-202602-0121,CUST-136,Usman Gill,0376-5929316,usman.gill136@gmail.com,WhatsApp,Non-stick Cookware Set,Home & Kitchen,Karachi,1,9287,9287
+S-0147,2026-02-03,ORD-202602-0126,CUST-133,Rabia Sheikh,0372-1773817,rabia.sheikh133@gmail.com,Online,Kurti 2pc,Clothing,Multan,1,3769,3769
+S-0148,2026-02-03,ORD-202602-0127,CUST-258,Rizwan Chaudhry,0338.4613819,rizwan.chaudhry258@gmail.com,Store,Atta 10kg,Groceries,Karachi,3,1252,3756
+S-0149,2026-02-03,ORD-202602-0154,CUST-318,Mahnoor Ansari,0398-7957102,mahnoor.ansari318@gmail.com,Store,Tea 500g,Groceries,Karachi,2,710,1420
+S-0150,2026-02-03,ORD-202602-0156,CUST-104,Usman Qureshi,0366-4094066,usman.qureshi104@gmail.com,Store,Cooking Oil 5L,Groceries,Lahore,2,2864,5728
+S-0151,2026-02-04,ORD-202602-0086,CUST-220,Arslan Ansari,0347-7374041,arslan.ansari220@gmail.com,Online,Curtain Set,Home & Kitchen,Faisalabad,1,5408,5408
+S-0152,2026-02-04,ORD-202602-0102,CUST-248,Saad Butt,0342-8523716,saad.butt248@gmail.com,Online,Face Cream,Beauty & Care,Karachi,1,1677,1677
+S-0153,2026-02-04,ORD-202602-0105,CUST-039,Arslan Abbasi,0389-1877752,arslan.abbasi39@gmail.com,Store,Men Kurta,Clothing,Rawalpindi,1,3715,3715
+S-0154,2026-02-04,ORD-202602-0123,CUST-245,Imran Butt,0362-5975615,imran.butt245@gmail.com,Store,Ghee 5kg,Groceries,Faisalabad,1,3476,3476
+S-0155,2026-02-04,ORD-202602-0130,CUST-340,Omar Gill,0331-4159136,omar.gill340@gmail.com,Store,Air Cooler,Electronics,Karachi,1,19449,19449
+S-0156,2026-02-04,ORD-202602-0149,CUST-177,Nadia Gill,0346-3493187,nadia.gill177@gmail.com,Store,Shampoo 1L,Beauty & Care,Faisalabad,2,1242,2484
+S-0157,2026-02-05,ORD-202602-0084,CUST-029,Ahmed Raza,0387-2732521,ahmed.raza29@gmail.com,Online,Face Cream,Beauty & Care,Lahore,1 pcs,1783,1783
+S-0158,05 Feb 2026,ORD-202602-0091,CUST-200,Ahmed Ali,0384-8420157,ahmed.ali200@gmail.com,Online,Ceiling Fan,Electronics,Karachi,1,8753,8753
+S-0159,2026-02-05,ORD-202602-0115,CUST-239,Danish Chaudhry,0384-2196819,@gmail.com,Online,Kids Suit,Clothing,Multan,2,2098,4196
+S-0160,2026-02-06,ORD-202602-0120,CUST-075,Sana Ahmed,0350-4152136,sana.ahmed75@gmail.com,Online,Perfume 100ml,Beauty & Care,Lahore,1,4135,4135
+S-0161,2026-02-06,ORD-202602-0132,CUST-176,Hamza Ansari,0372-6850074,hamza.ansari176@gmail.com,Store,Sugar 5kg,Groceries,Multan,2,605,1210
+S-0162,2026-02-07,ORD-202602-0117,CUST-396,Usman Hussain,0360-2961892,usman.hussain396@gmail.com,WhatsApp,Formal Shirt,Clothing,Lahore,1 pcs,2969,2969
+S-0163,2026-02-07,ORD-202602-0141,CUST-252,Nadia Raza,0396-3738376,nadia.raza252@gmail.com,Store,non-stick cookware set,Home & Kitchen,Faisalabad,1,9382,9382
+S-0164,2026-02-07,ORD-202602-0151,CUST-136,Usman Gill,0376-5929316,usman.gill136@gmail.com,Online,Ceiling Fan,Electronics,Karachi,2,9415,18830
+S-0165,2026-02-08,ORD-202602-0091,CUST-200,Ahmed Ali,0384-8420157,ahmed.ali200@gmail.com,Online,Curtain Set,Home & Kitchen,Karachi,1,5223,5223
+S-0166,2026-02-08,ORD-202602-0122,CUST-294,Khadija Warraich,0358-8994102,khadija.warraich294@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Rawalpindi,2,11980,23960
+S-0167,2026-02-08,ORD-202602-0131,CUST-337,Noor Qureshi,0392-1153429,noor.qureshi337@gmail.com,Store,Basmati Rice 5kg,Groceries,multan,2,1552,3104
+S-0168,2026-02-08,ORD-202602-0132,CUST-176,Hamza Ansari,0372.6850074,hamza.ansari176@gmail.com,Store,Ghee 5kg,Groceries,Multan,2,3542,7084
+S-0169,2026-02-08,ORD-202602-0136,CUST-338,Ali Butt,0340-5653181,ali.butt338@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,1,2829,2829
+S-0170,2026-02-08,ORD-202602-0140,CUST-096,Nadia Awan,0352-1275477,nadia.awan96@gmail.com,WhatsApp,Shampoo 1L,Beauty & Care,Rawalpindi,2,1177,2354
+S-0171,2026-02-08,ORD-202602-0149,CUST-177,Nadia Gill,0346-3493187,nadia.gill177@gmail.com,Store,Atta 10kg,Groceries,Faisalabad,2,1213,"2,426"
+S-0172,2026-02-08,ORD-202602-0152,CUST-035,Amna Ansari,0363-5437774,amna.ansari35@gmail.com,Store,atta 10kg,Groceries,Multan,1,1184,1184
+S-0173,2026-02-08,ORD-202602-0153,CUST-299,Faisal Hussain,03604679489,faisal.hussain299@gmail.com,Store,Face Cream,Beauty & Care,Multan,2,1722,3444
+S-0174,2026-02-08,ORD-202602-0157,CUST-321,Fatima Warraich,0365-2043418,fatima.warraich321@gmail.com,Store,Atta 10kg,Groceries,Lahore,3,1202,3606
+S-0175,2026-02-09,ORD-202602-0088,CUST-242,Mehwish Chaudhry,0336-9374370,mehwish.chaudhry242@gmail.com,Store,Sugar 5kg,Groceries,Lahore,3,616,1848
+S-0176,2026-02-09,ORD-202602-0099,CUST-023,Fatima Ansari,0379-2432728,fatima.ansari23@gmail.com,Online,Kurti 2pc,Clothing,Lahore,2,3571,7142
+S-0177,2026-02-09,ORD-202602-0105,CUST-039,Arslan Abbasi,0389-1877752,arslan.abbasi39@gmail.com,Store,Air Cooler,Electronics,Rawalpindi,1,18083,18083
+S-0178,2026-02-10,ORD-202602-0091,CUST-200,Ahmed Ali,0384-8420157,ahmed.ali200@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Karachi,2,4586,9172
+S-0179,2026-02-10,ORD-202602-0122,CUST-294,Khadija Warraich,0358-8994102,khadija.warraich294@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Rawalpindi,1,8273,8273
+S-0180,2026-02-10,ORD-202602-0133,CUST-072,Zainab Ahmed,0313-9195814,zainab.ahmed72@gmail.com,WhatsApp,Sofa Cover Set,HOME & KITCHEN,Multan,2,4988,9976
+S-0181,2026-02-10,ORD-202602-0138,CUST-094,Imran Khan,0399-7300454,imran.khan94@gmail.com,Store,Air Cooler,Electronics,Lahore,1,20189,"20,189"
+S-0182,2026-02-10,ORD-202602-0145,CUST-035,Amna Ansari,0363-5437774,amna.ansari35@gmail.com,Online,Kids Suit,Clothing,Multan,1,1940,1940
+S-0183,2026-02-11,ORD-202602-0102,CUST-248, Saad Butt,0342-8523716,saad.butt248@gmail.com,Online,Sugar 5kg,Groceries,Karachi,3,633,1899
+S-0184,2026-02-11,ORD-202602-0113,CUST-027,Fatima Chaudhry,0349-3017343,fatima.chaudhry27@gmail.com,Store,Hair Oil,Beauty & Care,Multan,2 pcs,958,1916
+S-0185,11 Feb 2026,ORD-202602-0116,CUST-098,Ahmed Khan,0393-7818400,ahmed.khan98@gmail.com,Store,Winter Shawl,Clothing,Multan,2,2617,5234
+S-0186,2026-02-11,ORD-202602-0117,CUST-396,Usman Hussain,0360-2961892,usman.hussain396@gmail.com,WhatsApp,Hair Oil,Beauty & Care,Lahore,1,940,940
+S-0187,2026-02-11,ORD-202602-0121,CUST-136,Usman Gill,0376-5929316,usman.gill136@gmail.com,WhatsApp,Formal Shirt,Clothing,Karachi,2,2927,5854
+S-0188,2026-02-11,ORD-202602-0134,CUST-021,Arslan Butt,0379-9475728,arslan.butt21@gmail.com,Online,Basmati Rice 5kg,Groceries,Multan,-2,1639,-3278
+S-0189,2026-02-11,ORD-202602-0142,CUST-301,Rizwan Chaudhry,0331-9509933,rizwan.chaudhry301@gmail.com,Store,Kids Suit,Clothing,Lahore,1,2122,2122
+S-0190,2026-02-11,ORD-202602-0148,CUST-188,Saad Hussain,0350-7988453,saad.hussain188@gmail.com,Store,Face Cream,Beauty and Care,Multan,1,1799,1799
+S-0191,2026-02-11,ORD-202602-0159,CUST-192,Ali Hussain,0347-3242538,ali.hussain192@gmail.com,Online,Basmati Rice 5kg,Groceries,Multan,1,1587,"Rs. 1,587"
+S-0192,13/02/2026,ORD-202602-0083,CUST-214,Hamza Ahmed,0347-1126789,hamza.ahmed214@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Multan,2,12536,25072
+S-0193,13 Feb 2026,ORD-202602-0087,CUST-291,Arslan Awan,0350-4042313,arslan.awan291@gmail.com,Online,Sugar 5kg,Groceries,Faisalabad,2,647,1294
+S-0194,2026-02-13,ORD-202602-0100,CUST-310,Sana Hussain,0352-8790258,sana.hussain310@gmail.com,Store,LED TV 43in,Electronics,Rawalpindi,1,43109,43109
+S-0195,2026-02-13,ORD-202602-0100,CUST-310,Sana Hussain,0352-8790258,sana.hussain310@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Rawalpindi,1,12886,"12,886"
+S-0196,2026-02-13,ORD-202602-0158,CUST-121,Rizwan Siddiqui,0396-4564942,rizwan.siddiqui121@gmail.com,Store,Tea 500g,Groceries,Rawalpindi,3,692,2076
+S-0197,2026-02-13,ORD-202602-0161,CUST-030,Shahid Ali,0376-5130159,shahid.ali30@gmail.com,Online,Pressure Cooker,Home & Kitchen,Faisalabad,1,6991,6991
+S-0198,2026-02-14,ORD-202602-0125,CUST-158,Ahmed Ansari,0330-8803159,ahmed.ansari158@gmail.com,Online,Sugar 5kg,Groceries,Multan,3,671,2013
+S-0199,2026-02-14,ORD-202602-0134,CUST-021,Arslan Butt,0379-9475728,arslan.butt21@gmail.com,Online,Ceiling Fan,Electronics,Multan,2,8504,"Rs. 17,008"
+S-0200,2026-02-15,ORD-202602-0084,CUST-029,Ahmed Raza,0387-2732521,ahmed.raza29@gmail.com,Online,Tea 500g,Groceries,Lahore,3,666,1998
+S-0201,2026-02-15,ORD-202602-0094,CUST-082,Fatima Ahmed,0352-1288404,fatima.ahmed82@gmail.com,Store,Winter Shawl,Clothing,Multan,2,2545,5090
+S-0202,2026-02-15,ORD-202602-0113,CUST-027,Fatima Chaudhry,0349-3017343,fatima.chaudhry27@gmail.com,Store,Smartphone 5G,Electronics,Multan,1 pcs,49931,49931
+S-0203,2026-02-15,ORD-202602-0135,CUST-039,Arslan Abbasi,0389-1877752,arslan.abbasi39@gmail.com,Store,Kurti 2pc,Clothing,Rawalpindi,1,3782,3782
+S-0204,2026-02-16,ORD-202602-0085,CUST-273,Faisal Qureshi,0386-5012582,faisal.qureshi273@gmail.com,Online,Air Cooler,Electronics,Faisalabad,1,19574,"19,574"
+S-0205,2026-02-16,ORD-202602-0093,CUST-385,Fatima Gill,0352-1166697,fatima.gill385@gmail.com,Store,Men Kurta,Clothing,Rawalpindi,2,3663,7326
+S-0206,2026-02-16,ORD-202602-0137,CUST-281,Arslan Chaudhry,0344-7198497,,Online,Men Kurta,Clothing,Multan,2,3357,6714
+S-0207,2026-02-16,ORD-202602-0150,CUST-359,Talha Ansari,0357-3048823,talha.ansari359@gmail.com,Online,Face Cream,Beauty & Care,Multan,2,1782,3564
+S-0208,2026-02-17,ORD-202602-0096,CUST-107,Bilal Sheikh,0327-3981196,bilal.sheikh107@gmail.com,Store,Face Cream,Beauty & Care,KARACHI,1,1913,1913
+S-0209,2026-02-17,ORD-202602-0098,CUST-256,Fatima Siddiqui,0379-9807501,fatima.siddiqui256@gmail.com,WhatsApp,Air Cooler,Electronics,Multan,1,20001,20001
+S-0210,2026-02-17,ORD-202602-0112,CUST-350,Arslan Butt,0359-4927794,arslan.butt350@gmail.com,Store,Formal Shirt,Clothing,Multan,1,3050,3050
+S-0211,2026-02-17,ORD-202602-0118,CUST-324,Khadija Raza,0327-3570946,khadija.raza324@gmail.com,Online,Men Kurta,Clothing,Lahore,1,3414,3414
+S-0212,2026-02-17,ORD-202602-0143,CUST-201,Rizwan Ansari,0358-8235174,rizwan.ansari201@gmail.com,WhatsApp,Shampoo 1L,Beauty & Care,Multan ,2,1105,2210
+S-0213,2026-02-17,ORD-202602-0144,CUST-253,Omar Sheikh,0337-1002546,omar.sheikh253@gmail.com,Online,Kurti 2pc,Clothing,Multan,1,3995,3995
+S-0214,2026-02-18,ORD-202602-0086,CUST-220,Arslan Ansari,0347-7374041,arslan.ansari220@gmail.com,Online,Basmati Rice 5kg,Groceries,Faisalabad,3 pcs,1433,4299
+S-0215,2026-02-18,ORD-202602-0119,CUST-227,Fatima Malik,0335-5674786,fatima.malik227@gmail.com,Store,Formal Shirt,Clothing,Karachi,1,2707,2707
+S-0216,2026-02-18,ORD-202602-0129,CUST-244,Arslan Awan,0339-1672520,arslan.awan244@gmail.com,Store,Atta 10kg,Groceries,Lahore,3,1167,3501
+S-0217,2026-02-19,ORD-202602-0083,CUST-214,Hamza Ahmed,0347-1126789,hamza.ahmed214@gmail.com,Online,Air Cooler,Electronics,Multan,1,19351,19351
+S-0218,2026-02-19,ORD-202602-0089,CUST-036,Shahid Sheikh,0357-7132690,shahid.sheikh36@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Multan,1,8819,8819
+S-0219,2026-02-19,ORD-202602-0135,CUST-039,Arslan Abbasi,0389-1877752,arslan.abbasi39@gmail.com,Store,Tea 500 G,Groceries,Rawalpindi,2,700,1400
+S-0220,2026-02-19,ORD-202602-0153,CUST-299,Faisal Hussain,03604679489,faisal.hussain299@gmail.com,Store,Sugar 5kg,Groceries,Multan,4,686,2744
+S-0221,2026-02-19,ORD-202602-0155,CUST-074,Noor Ahmed,0338-5886132,noor.ahmed74@gmail.com,Online,Face Cream,Beauty & Care,multan,3,1754,5262
+S-0222,20 Feb 2026,ORD-202602-0085,CUST-273,Faisal Qureshi,0386-5012582,faisal.qureshi273@gmail.com,Online,Shampoo 1L,Beauty & Care,Faisalabad,1,1193,1193
+S-0223,2026-02-20,ORD-202602-0108,CUST-226,Sana Awan,0317-1161915,sana.awan226@gmail.com,WhatsApp,Shampoo 1L,Beauty & Care,Faisalabad,3 pcs,1069,3207
+S-0224,2026-02-20,ORD-202602-0136,CUST-338,Ali Butt,0340-5653181,ali.butt338@gmail.com,Store,Men Kurta,Clothing,Multan,1,3254,3254
+S-0225,2026-02-21,ORD-202602-0095,CUST-184,Sana Ali,0334-4006170,sana.ali184@gmail.com,Store,Kids Suit,Clothing,multan,2,2064,4128
+S-0226,2026-02-21,ORD-202602-0104,CUST-032,Usman Butt,0339-9428470,usman.butt32@gmail.com,WhatsApp,Smartphone 5G,Electronics,Karachi,1,54691,54691
+S-0227,2026-02-21,ORD-202602-0133,CUST-072,Zainab Ahmed,0313-9195814,zainab.ahmed72@gmail.com,WhatsApp,Ghee  5kg,Groceries,Multan,2,3639,7278
+S-0228,2026-02-21,ORD-202602-0136,CUST-338,Ali Butt,0340-5653181,ali.butt338@gmail.com,Store,Basmati Rice 5kg,Groceries,Multan,2,1572,3144
+S-0229,2026-02-21,ORD-202602-0155,CUST-074,Noor Ahmed,0338-5886132,noor.ahmed74@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Multan,1,8728,"Rs. 8,728"
+S-0230,2026-02-21,ORD-202602-0160,CUST-100,Noor Butt,0327-8569459,noor.butt100@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Lahore,2,4746,9492
+S-0231,2026-02-21,ORD-202602-0161,CUST-030,Shahid Ali,0376-5130159,shahid.ali30@gmail.com,Online,Air Cooler,Electronics,Faisalabad ,1,18449,18449
+S-0232,2026-02-22,ORD-202602-0090,CUST-036,Shahid Sheikh,0357-7132690,shahid.sheikh36@gmail.com,WhatsApp,Pressure Cooker,Home & Kitchen,Multan,1,6454,6454
+S-0233,2026-02-22,ORD-202602-0095,CUST-184,Sana Ali,0334-4006170,sana.ali184@gmail.com,Store,Tea 500g,Groceries,Multan,3,651,1953
+S-0234,2026-02-22,ORD-202602-0097,CUST-148,Talha Ali,0324-1724901,talha.ali148@gmail.com,Store,Kids Suit,Clothing,Karachi,1,2034,2034
+S-0235,22 Feb 2026,ORD-202602-0109,CUST-355,Usman Ali,0345-9824950,usman.ali355@gmail.com,Store,Smartphone 5G,Electronics,Multan,1,50225,50225
+S-0236,2026-02-22,ORD-202602-0145,CUST-035,Amna Ansari,0363-5437774,amna.ansari35@gmail.com,Online,LED TV 43in,electronics,Multan,1,43674,43674
+S-0237,2026-02-22,ORD-202602-0153,CUST-299,Faisal Hussain,0360-4679489,faisal.hussain299@gmail.com,Store,Basmati Rice 5kg,Groceries,Multan,3,1627,4881
+S-0238,2026-02-23,ORD-202602-0095,CUST-184,Sana Ali,0334-4006170,sana.ali184@gmail.com,Store,Atta 10kg,Groceries,Multan,1,1124,1124
+S-0239,2026-02-23,ORD-202602-0104,CUST-032,Usman Butt,0339-9428470,usman.butt32@gmail.com,WhatsApp,Basmati Rice 5kg,Groceries,Karachi,1,1546,1546
+S-0240,2026-02-23,ORD-202602-0106,CUST-380,Hamza Chaudhry,0388-5190733,hamza.chaudhry380@gmail.com,Store,smartphone 5g,Electronics,Lahore,1,53742,53742
+S-0241,2026-02-23,ORD-202602-0114,CUST-277,Hassan Gill,0376-6641137,hassan.gill277@gmail.com,Online,Curtain Set,Home & Kitchen,Lahore ,2,5300,10600
+S-0242,2026-02-23,ORD-202602-0146,CUST-160,Rizwan Malik,0331-8998251,rizwan.malik160@gmail.com,Online,Air Cooler,Electronics,multan,1,19537,19537
+S-0243,2026-02-24,ORD-202602-0126,CUST-133,Rabia Sheikh,0372-1773817,rabia.sheikh133@gmail.com,Online,Atta 10kg,Groceries,Multan,3,1111,3333
+S-0244,2026-02-24,ORD-202602-0145,CUST-035,Amna Ansari,0363-5437774,amna.ansari35@gmail.com,Online,Smartphone 5G,Electronics,Multan,1,53519,53519
+S-0245,2026-02-24,ORD-202602-0154,CUST-318,Mahnoor Ansari,0398-7957102,mahnoor.ansari318@gmail.com,Store,Sugar 5kg,Groceries,Karachi,3,679,2037
+S-0246,2026-02-25,ORD-202602-0092,CUST-103,Hamza Gill,0376-5487780,hamza.gill103@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Lahore,2,5031,10062
+S-0247,2026-02-25,ORD-202602-0101,CUST-291,Arslan Awan,0350-4042313,arslan.awan291@gmail.com,Online,LED TV 43in,Electronics,Faisalabad,1,50183,50183
+S-0248,2026-02-25,ORD-202602-0107,CUST-068,Bilal Sheikh,0341-3222533,bilal.sheikh68@gmail.com,Store,Tea 500g,Groceries,Multan,1,715,715
+S-0249,2026-02-25,ORD-202602-0124,CUST-168,Zainab Awan,0396-3032152,zainab.awan168@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Multan,1,4702,4702
+S-0250,2026-02-25,ORD-202602-0128,CUST-073,Zainab Butt,0375-7199817,zainab.butt73@gmail.com,Online,Hair Oil,Beauty & Care,Lahore,3,902,2706
+S-0251,2026-02-25,ORD-202602-0129,CUST-244,Arslan Awan,0339-1672520,arslan.awan244@gmail.com,Store,Ghee 5kg,Groceries,Lahore,1,3579,3579
+S-0252,2026-02-25,ORD-202602-0144,CUST-253,Omar Sheikh,0337-1002546,omar.sheikh253@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Multan,2,9293,18586
+S-0253,2026-02-26,ORD-202602-0084,CUST-029,Ahmed Raza,0387-2732521,ahmed.raza29@gmail.com,Online,Microwave Oven,Electronics,LAHORE,1,25720,25720
+S-0254,2026-02-26,ORD-202602-0116,CUST-098,Ahmed Khan,0393-7818400,ahmed.khan98@gmail.com,Store,Face Cream,Beauty & Care,multan,1,1807,1807
+S-0255,2026-02-26,ORD-202602-0137,CUST-281,Arslan Chaudhry,0344-7198497,arslan.chaudhry281@gmail.com,Online,Cooking Oil 5L,Groceries,Multan,1,3176,3176
+S-0256,2026-02-26,ORD-202602-0150,CUST-359,Talha Ansari,0357-3048823,talha.ansari359@gmail.com,Online,Shampoo 1L,Beauty & Care,Multan,2,1094,2188
+S-0257,2026-02-27,ORD-202602-0090,CUST-036,Shahid Sheikh,0357.7132690,shahid.sheikh36@gmail.com,WhatsApp,Cooking Oil 5L,Groceries,Multan,2,2884,5768
+S-0258,2026-02-27,ORD-202602-0101,CUST-291,Arslan Awan,0350-4042313,arslan.awan291@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Faisalabad,2,12636,25272
+S-0259,2026-02-27,ORD-202602-0116,CUST-098,Ahmed Khan,0393-7818400,ahmed.khan98@gmail.com,Store,Sugar 5kg,Groceries,Multan,4,668,2672
+S-0260,2026-02-27,ORD-202602-0141,CUST-252,Nadia Raza,0396-3738376,nadia.raza252@gmail.com,Store,Men Kurta,Clothing,Faisalabad,2,3396,6792
+S-0261,2026-02-28,ORD-202602-0103,CUST-250,Ayesha Ansari,0392-4000660,ayesha.ansari250@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Multan,2,4710,9420
+S-0262,2026-02-28,ORD-202602-0109,CUST-355,Usman Ali,0345-9824950,usman.ali355@gmail.com,Store,Kurti 2pc,Clothing,Multan,2,3690,7380
+S-0263,2026-02-28,ORD-202602-0122,CUST-294,Khadija Warraich,0358-8994102,khadija.warraich294@gmail.com,Store,Kurti 2pc,Clothing,Rawalpindi,1,3613,3613
+S-0264,2026-02-28,ORD-202602-0138,CUST-094,Imran Khan,0399-7300454,imran.khan94@gmail.com,Store,Hair Oil,Beauty & Care,Lahore,1,954,954
+S-0265,28/02/2026,ORD-202602-0143,CUST-201,Rizwan Ansari,0358-8235174,rizwan.ansari201@gmail.com,WhatsApp,Tea 500g,Groceries,Multan,1,724,724
+S-0266,2026-02-28,ORD-202602-0152,CUST-035,Amna Ansari,0363-5437774,amna.ansari35@gmail.com,Store,Face Cream,Beauty & Care,Multan,3,1744,5232
+S-0267,2026-03-01,ORD-202603-0173,CUST-032,Usman Butt,0339 9428470,usman.butt32@gmail.com,WhatsApp,Kids Suit,Clothing,Karachi,1,2009,2009
+S-0268,2026-03-01,ORD-202603-0200,CUST-261,Maryam Ahmed,0393-2078816,maryam.ahmed261@gmail.com,Store,Cooking Oil 5 L,Groceries,Lahore,2,3238,6476
+S-0269,2026-03-01,ORD-202603-0223,CUST-042,Omar Siddiqui,0368-7686219,omar.siddiqui42@gmail.com,Store,Men  Kurta,Clothing,Multan,2,3396,6792
+S-0270,2026-03-01,ORD-202603-0235,CUST-229,Shahid Sheikh,0324-2973525,shahid.sheikh229@gmail.com,Online,Microwave Oven,Electronics,Multan,1,25179,25179
+S-0271,2026-03-01,ORD-202603-0243,CUST-292,Ali Qureshi,0388-1053012,ali.qureshi292@gmail.com,Store,Sugar 5kg,Groceries,Multan,4,689,2756
+S-0272,2026-03-02,ORD-202603-0167,CUST-394,Zainab Ali,0372-8579767,zainab.ali394@gmail.com,Online,LED TV 43in,Electronics,Multan,1,45258,"45,258"
+S-0273,2026-03-02,ORD-202603-0210,CUST-225,Noor Abbasi,0318-6201636,noor.abbasi225@gmail.com,Store,Men Kurta,Clothing,Multan,,3504,
+S-0274,02 Mar 2026,ORD-202603-0215,CUST-244,Arslan Awan,0339-1672520,arslan.awan244@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Lahore,1,9615,9615
+S-0275,2026-03-03,ORD-202603-0166,CUST-040,Nadia Gill,0364-1389826,nadia.gill40@gmail.com,Store,Hair Oil,Beauty & Care,Multan,1,919,919
+S-0276,2026-03-03,ORD-202603-0180,CUST-075,Sana Ahmed,0350-4152136,sana.ahmed75@gmail.com,WhatsApp,Winter Shawl,Clothing,Lahore,1,2809,2809
+S-0277,2026-03-03,ORD-202603-0181,CUST-321,Fatima Warraich,0365-2043418,fatima.warraich321@gmail.com,Online,Smartphone 5G,Electronics,Lahore,1,56139,56139
+S-0278,2026-03-03,ORD-202603-0209,CUST-341,Hira Awan,0379-3901875,hira.awan341@gmail.com,Store,Men Kurta,Clothing,Faisalabad,1,3609,3609
+S-0279,2026-03-03,ORD-202603-0234,CUST-184,Sana Ali,0334-4006170,sana.ali184@gmail.com,WhatsApp,Shampoo 1L,Beauty & Care,Multan,3,1104,3312
+S-0280,2026-03-04,ORD-202603-0169,CUST-046,Fatima Ansari,0318-1757138,fatima.ansari46@gmail.com,Online,Atta 10kg,Groceries,Faisalabad,1,1060,1060
+S-0281,2026-03-05,ORD-202603-0203,CUST-139,Hassan Abbasi,0331-1871234,hassan.abbasi139@gmail.com,Online,Pressure Cooker,Home & Kitchen,Multan,1,7183,7183
+S-0282,2026-03-05,ORD-202603-0204,CUST-076,Usman Gill,0319-1376164,usman.gill76@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Lahore,2,11611,23222
+S-0283,2026-03-05,ORD-202603-0221,CUST-205,Noor Ansari,0368-4596811,noor.ansari205@gmail.com,Store,LED TV 43in,Electronics,Karachi,1,45315,45315
+S-0284,2026-03-05,ORD-202603-0245,CUST-339,Sana Ali,0346-3242481,sana.ali339@gmail.com,Online,Ghee 5 KG,Groceries,Lahore,2,3180,6360
+S-0285,2026-03-06,ORD-202603-0169,CUST-046,Fatima Ansari,0318-1757138,fatima.ansari46@gmail.com,Online,Basmati Rice 5kg,Groceries,Faisalabad,1 pcs,1515,1515
+S-0286,2026-03-06,ORD-202603-0172,CUST-109,Bilal Khan,0382-5022480,bilal.khan109@gmail.com,Online,Tea 500g,Groceries,Lahore,1,705,705
+S-0287,2026-03-06,ORD-202603-0177,CUST-171, Bilal Butt,0321-2404582,bilal.butt171@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Multan,2,8535,17070
+S-0288,2026-03-07,ORD-202603-0194,CUST-071,Imran Abbasi,0361-6522024,imran.abbasi71@gmail.com,Store,Kids Suit,Clothing,Multan,2,2102,4204
+S-0289,2026-03-07,ORD-202603-0207,CUST-383,Omar Sheikh,0377-3731044,omar.sheikh383@gmail.com,Store,Ceiling Fan,Electronics,Multan,2,9881,19762
+S-0290,2026-03-07,ORD-202603-0209,CUST-341,Hira Awan,0379-3901875,hira.awan341@gmail.com,Store,Ceiling Fan,Electronics,Faisalabad,1,9664,9664
+S-0291,2026-03-07,ORD-202603-0212,CUST-255,Faisal Gill,0382-3255973,faisal.gill255@gmail.com,Store,Ghee 5kg,Groceries,Rawalpindi,1,3673,3673
+S-0292,2026-03-07,ORD-202603-0215,CUST-244,Arslan Awan,0339-1672520,arslan.awan244@gmail.com,Store,Formal Shirt,Clothing,Lahore,2,2906,5812
+S-0293,2026-03-07,ORD-202603-0227,CUST-267,Ayesha Siddiqui,0349-6235039,ayesha.siddiqui267@gmail.com,WhatsApp,Basmati Rice 5kg,Groceries,Rawalpindi,3,1594,4782
+S-0294,2026-03-08,ORD-202603-0171,CUST-127,Hamza Sheikh,0332.9158575,hamza.sheikh127@gmail.com,Store,Basmati Rice 5kg,Groceries,Lahore,2,1623,3246
+S-0295,2026-03-08,ORD-202603-0236,CUST-319,Rabia Warraich,0397-7680827,rabia.warraich319@gmail.com,Online,Shampoo  1L,Beauty & Care,Multan,1,1107,1107
+S-0296,2026-03-09,ORD-202603-0182,CUST-026, Shahid Ansari,0396-3719742,shahid.ansari26@gmail.com,Online,Atta 10kg,Groceries,Karachi,1,1232,1232
+S-0297,2026-03-09,ORD-202603-0188,CUST-107,Bilal Sheikh,0327-3981196,,Online,Ghee 5kg,Groceries,Karachi,2,3644,7288
+S-0298,2026-03-09,ORD-202603-0197,CUST-399,Ali Gill,0364-3376403,ali.gill399@gmail.com,WhatsApp,Ceiling Fan,Electronics ,Rawalpindi,2,9715,19430
+S-0299,2026-03-09,ORD-202603-0215,CUST-244,Arslan Awan,0339-1672520,arslan.awan244@gmail.com,Store,LED TV 43in,Electronics,Lahore,1,47436,"47,436"
+S-0300,09/03/2026,ORD-202603-0228,CUST-370,Ayesha Awan,0336-2136537,ayesha.awan370@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Rawalpindi,1,9310,9310
+S-0301,2026-03-10,ORD-202603-0166,CUST-040,Nadia Gill,0364-1389826,nadia.gill40@gmail.com,Store,Formal Shirt,Clothing,Multan,1,2862,2862
+S-0302,2026-03-10,ORD-202603-0168,CUST-144,Faisal Ali,0389-6056137,faisal.ali144@gmail.com,Store,Kids Suit,Clothing,Karachi,2,1969,3938
+S-0303,2026-03-10,ORD-202603-0201,CUST-306,Hassan Siddiqui,0386-4872691,hassan.siddiqui306@gmail.com,Store,Smartphone 5G,Electronics,Multan,1,55122,55122
+S-0304,2026-03-10,ORD-202603-0216,CUST-036,Shahid Sheikh,0357-7132690,shahid.sheikh36@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Multan,-2,9683,-19366
+S-0305,2026-03-10,ORD-202603-0231,CUST-003,Mehwish Butt,0393-7150893,mehwish.butt3@gmail.com,Store,Men Kurta,Clothing,Rawalpindi,1,3613,3613
+S-0306,2026-03-11,ORD-202603-0163,CUST-075,Sana Ahmed,0350-4152136,sana.ahmed75@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Lahore,1,9344,9344
+S-0307,2026-03-11,ORD-202603-0170,CUST-141,Waqas Ansari,0355-1120958,waqas.ansari141@gmail.com,Store,Formal Shirt,Clothing,Lahore,2,3034,6068
+S-0308,2026-03-11,ORD-202603-0175,CUST-302, Nadia Ali ,0312-5672464,nadia.ali302@gmail.com,Store,Air Cooler,Electronics,Multan,1,19729,19729
+S-0309,2026-03-11,ORD-202603-0198,CUST-149,Mehwish Awan,0318-2811935,mehwish.awan149@gmail.com,Online,Atta 10kg,Groceries,Multan,3,1082,3246
+S-0310,2026-03-11,ORD-202603-0231,CUST-003,Mehwish Butt,0393-7150893,mehwish.butt3@gmail.com,Store,Microwave Oven,Electronics,Rawalpindi,1,25458,25458
+S-0311,2026-03-11,ORD-202603-0237,CUST-227,Fatima Malik,0335-5674786,fatima.malik227@gmail.com,Online,Formal Shirt,Clothing,Karachi,1,2750,2750
+S-0312,2026-03-12,ORD-202603-0171,CUST-127,Hamza Sheikh,0332-9158575,hamza.sheikh127@gmail.com,Store,Cooking Oil 5L,Groceries,Lahore,2,3036,6072
+S-0313,2026-03-12,ORD-202603-0217,CUST-367,Fatima Malik,0367-4844794,fatima.malik367@gmail.com,Online,Ghee 5kg,Groceries,Faisalabad,1,3571,"Rs. 3,571"
+S-0314,2026-03-12,ORD-202603-0233,CUST-370,Ayesha Awan,0336-2136537,ayesha.awan370@gmail.com,Store,Formal Shirt,Clothing,Rawalpindi,2,2908,5816
+S-0315,2026-03-12,ORD-202603-0243,CUST-292,Ali Qureshi,0388-1053012,ali.qureshi292@gmail.com,Store,Basmati Rice 5kg,Groceries,Multan,3,1583,4749
+S-0316,2026-03-13,ORD-202603-0183,CUST-006,Maryam Abbasi,0316-1392088,maryam.abbasi6@gmail.com,Store,Tea 500g,Groceries,Multan,2,656,1312
+S-0317,2026-03-13,ORD-202603-0192,CUST-372,Amna Khan,0382-3330865,amna.khan372@gmail.com,Store,Hair Oil,Beauty & Care,Karachi,2,880,1760
+S-0318,2026-03-13,ORD-202603-0202,CUST-190,Amna Ali,0348-2525034,amna.ali190@gmail.com,Store,Men Kurta,clothing,Rawalpindi,2,3508,7016
+S-0319,2026-03-14,ORD-202603-0179,CUST-003,Mehwish Butt ,0393-7150893,mehwish.butt3@gmail.com,Store,Kids Suit,Clothing,Rawalpindi,1,2258,2258
+S-0320,2026-03-14,ORD-202603-0206,CUST-205,Noor Ansari,0368 4596811,noor.ansari205@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Karachi,1,4416,4416
+S-0321,2026-03-14,ORD-202603-0224,CUST-231,Usman Warraich,0350-4478158,usman.warraich231@gmail.com,Store,Sugar 5kg,Groceries,Multan,1 pcs,681,681
+S-0322,2026-03-14,ORD-202603-0225,CUST-094,Imran Khan,0399-7300454,imran.khan94@gmail.com,Store,Face Cream,Beauty & Care,Lahore,2,1702,3404
+S-0323,2026-03-15,ORD-202603-0185,CUST-340,Omar Gill,0331-4159136,omar.gill340@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Karachi,1,9192,9192
+S-0324,2026-03-15,ORD-202603-0189,CUST-398,Talha Chaudhry,0364-9027603,talha.chaudhry398@gmail.com,Store,Kids Suit,Clothing,Lahore,2,2059,4118
+S-0325,2026-03-15,ORD-202603-0226,CUST-338,Ali Butt,0340-5653181,ali.butt338@gmail.com,Store,Ghee 5kg,Groceries,Multan,2,3697,"Rs. 7,394"
+S-0326,2026-03-15,ORD-202603-0236,CUST-319,Rabia Warraich,0397-7680827,rabia.warraich319@gmail.com,Online,Kids Suit,Clothing,Multan,1,2102,2102
+S-0327,2026-03-16,ORD-202603-0197,CUST-399,Ali Gill,0364-3376403,ali.gill399@gmail.com,WhatsApp,Hair Oil,Beauty & Care,Rawalpindi,3,940,2820
+S-0328,2026-03-16,ORD-202603-0199,CUST-155,Usman Chaudhry,0378-4278025,usman.chaudhry155@gmail.com,Store,Pressure Cooker,Home & Kitchen,Multan,1,6607,6607
+S-0329,2026-03-16,ORD-202603-0201,CUST-306,Hassan Siddiqui,0386-4872691,hassan.siddiqui306@gmail.com,Store,Sugar 5kg,Groceries,Multan,1,702,Rs. 702
+S-0330,2026-03-16,ORD-202603-0204,CUST-076,Usman Gill,0319 1376164,usman.gill76@gmail.com,Online,Kids Suit,Clothing,Lahore,1,2217,2217
+S-0331,2026-03-16,ORD-202603-0205,CUST-272,Ahmed Raza,0375-1154978,usman#mail.com,Store,Cooking Oil 5L,Groceries,Multan,2,2752,5504
+S-0332,2026-03-16,ORD-202603-0226,CUST-338,Ali Butt,0340-5653181,ali.butt338@gmail.com,Store,Shampoo 1L,Beauty & Care,Multan,1,1251,1251
+S-0333,2026-03-17,ORD-202603-0167,CUST-394,Zainab Ali,0372-8579767,zainab.ali394@gmail.com,Online,Hair Oil,Beauty & Care,Multan,1,937,937
+S-0334,2026-03-17,ORD-202603-0167,CUST-394,Zainab Ali,0372-8579767,zainab.ali394@gmail.com,Online,Air Cooler,Electronics,Multan,1 pcs,18103,18103
+S-0335,2026-03-17,ORD-202603-0186,CUST-225,Noor Abbasi,0318-6201636,noor.abbasi225@gmail.com,Online,Sugar 5kg,Groceries,Multan,4,634,2536
+S-0336,2026-03-17,ORD-202603-0213,CUST-311,Arslan Abbasi,0370-1779969,arslan.abbasi311@gmail.com,WhatsApp,Atta 10kg,Groceries,Faisalabad,3,1130,3390
+S-0337,2026-03-17,ORD-202603-0218,CUST-286,Maryam Ahmed,0394-8261718,maryam.ahmed286@gmail.com,Online,Hair  Oil,Beauty & Care,Rawalpindi,2,986,1972
+S-0338,2026-03-17,ORD-202603-0240,CUST-162,Mehwish Ali,0328-9132680,mehwish.ali162@gmail.com,Store,Formal Shirt,Clothing,Faisalabad,2,2826,5652
+S-0339,2026-03-18,ORD-202603-0168,CUST-144,Faisal Ali,0389-6056137,faisal.ali144@gmail.com,Store,Kurti 2pc,Clothing,Karachi,1,4081,4081
+S-0340,2026-03-18,ORD-202603-0191,CUST-222,Maryam Warraich,0350-6576745,maryam.warraich222@gmail.com,Online,Ceiling Fan,Electronics,Multan,2,8866,17732
+S-0341,2026-03-18,ORD-202603-0211,CUST-209,Shahid Awan,0390-3349694,shahid.awan209@gmail.com,Store,Winter Shawl,Clothing,Rawalpindi,1 pcs,2696,2696
+S-0342,2026-03-18,ORD-202603-0236,CUST-319,Rabia Warraich,0397-7680827,rabia.warraich319@gmail.com,Online,Hair Oil,Beauty & Care,Multan,1 pcs,934,934
+S-0343,2026-03-19,ORD-202603-0166,CUST-040,Nadia Gill,0364-1389826,nadia.gill40@gmail.com,Store,Microwave Oven,Electronics,Multan,1,22546,22546
+S-0344,2026-03-19,ORD-202603-0184,CUST-171, Bilal Butt ,0321-2404582,bilal.butt171@gmail.com,Store,Curtain Set,Home & Kitchen,Multan,2,5691,11382
+S-0345,2026-03-19,ORD-202603-0196,CUST-285,Danish Raza,0353-6234308,danish.raza285@gmail.com,WhatsApp,Shampoo 1L,Beauty & Care,Multan,2,1153,2306
+S-0346,2026-03-19,ORD-202603-0209,CUST-341,Hira Awan,0379-3901875,hira.awan341@gmail.com,Store,Sofa Cover Set,Home and Kitchen,Faisalabad,1,4296,4296
+S-0347,2026-03-19,ORD-202603-0228,CUST-370,Ayesha Awan,0336-2136537,ayesha.awan370@gmail.com,Online,Perfume 100ml,Beauty & Care,Rawalpindi,2,3951,"Rs. 7,902"
+S-0348,2026-03-20,ORD-202603-0222,CUST-299,Faisal Hussain,0360-4679489,faisal.hussain299@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Multan,2,8341,16682
+S-0349,2026-03-20,ORD-202603-0246,CUST-177,Nadia Gill,0346-3493187,nadia.gill177@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Faisalabad,1,4409,4409
+S-0350,2026-03-21,ORD-202603-0191,CUST-222,Maryam Warraich,0350-6576745,maryam.warraich222@gmail.com,Online,Formal Shirt,Clothing,Multan,1,2998,2998
+S-0351,2026-03-21,ORD-202603-0195,CUST-386,Maryam Ali,0358 6715129,maryam.ali386@gmail.com,Online,Winter Shawl,Clothing,Multan,2,2484,4968
+S-0352,2026-03-22,ORD-202603-0187,CUST-143,Danish Abbasi,0379-3538360,danish.abbasi143@gmail.com,Store,Atta 10kg,Groceries,Faisalabad,3,1185,3555
+S-0353,2026-03-22,ORD-202603-0188,CUST-107,Bilal Sheikh,0327-3981196,bilal.sheikh107@gmail.com,Online,Shampoo 1L,Beauty & Care,Karachi,2,1080,2160
+S-0354,2026-03-22,ORD-202603-0199,CUST-155,Usman Chaudhry,0378-4278025,usman.chaudhry155@gmail.com,Store,Shampoo 1L,Beauty & Care,Multan,3,1101,3303
+S-0355,2026-03-22,ORD-202603-0235,CUST-229,Shahid Sheikh,0324-2973525,shahid.sheikh229@gmail.com,Online,LED TV 43in,Electronics,Multan,1,42357,42357
+S-0356,2026-03-22,ORD-202603-0242,CUST-347,Faisal Ansari,0352-1731836,faisal.ansari347@gmail.com,Store,Smartphone 5G,Electronics,Lahore,1,52692,52692
+S-0357,2026-03-23,ORD-202603-0187,CUST-143,Danish Abbasi,0379-3538360,danish.abbasi143@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Faisalabad,1,4771,4771
+S-0358,2026-03-23,ORD-202603-0210,CUST-225,Noor Abbasi,0318-6201636,noor.abbasi225@gmail.com,Store,Sugar 5kg,Groceries,Multan,1,702,Rs. 702
+S-0359,2026-03-23,ORD-202603-0223,CUST-042,Omar Siddiqui,0368-7686219,omar.siddiqui42@gmail.com,Store,Face Cream,Beauty & Care,Multan,2,1829,3658
+S-0360,2026-03-23,ORD-202603-0244,CUST-138,Waqas Khan,0396-9208533,waqas.khan138@gmail.com,Store,Hair Oil,Beauty & Care,Lahore,2,1002,2004
+S-0361,2026-03-24,ORD-202603-0164,CUST-063,Mehwish Ali,0371-7903631,mehwish.ali63@gmail.com,Online,Face Cream,Beauty & Care,Multan,3,1830,5490
+S-0362,2026-03-24,ORD-202603-0197,CUST-399,Ali Gill,0364-3376403,ali.gill399@gmail.com,WhatsApp,Microwave Oven,Electronics,RAWALPINDI,1,24815,24815
+S-0363,2026-03-24,ORD-202603-0214,CUST-103, Hamza Gill ,0376-5487780,hamza.gill103@gmail.com,Online,Perfume 100ml,Beauty & Care,Lahore,2,4243,8486
+S-0364,2026-03-24,ORD-202603-0219,CUST-155,Usman Chaudhry,0378-4278025,usman.chaudhry155@gmail.com,Online,AIR COOLER,Electronics,Multan,1,18090,18090
+S-0365,2026-03-24,ORD-202603-0220,CUST-185,Bilal Ali,0311-4924089,bilal.ali185@gmail.com,Store,Tea 500g,Groceries,Multan,3,671,2013
+S-0366,2026-03-24,ORD-202603-0244,CUST-138,Waqas Khan ,0396-9208533,waqas.khan138@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Lahore,1,9668,9668
+S-0367,2026-03-25,ORD-202603-0173,CUST-032,Usman Butt,0339-9428470,usman.butt32@gmail.com,WhatsApp,Sofa Cover Set,Home & Kitchen,Karachi,2,4653,9306
+S-0368,2026-03-25,ORD-202603-0176,CUST-060,Usman Raza,0331-3371745,usman.raza60@gmail.com,Online,Perfume 100ml,Beauty & Care,Multan,2,4077,8154
+S-0369,2026-03-25,ORD-202603-0206,CUST-205,Noor Ansari,0368-4596811,noor.ansari205@gmail.com,Online,Shampoo 1L,Beauty & Care,Karachi,3,1230,3690
+S-0370,2026-03-25,ORD-202603-0239,CUST-259,Faisal Sheikh,+92 373 4216695,faisal.sheikh259@gmail.com,WhatsApp,Dinner Set 32pc,Home & Kitchen,Rawalpindi,1,12198,12198
+S-0371,2026-03-25,ORD-202603-0246,CUST-177,Nadia Gill,0346-3493187,nadia.gill177@gmail.com,Store,Shampoo 1L,Beauty & Care,Faisalabad,3,1183,3549
+S-0372,2026-03-26,ORD-202603-0176,CUST-060,Usman Raza,0331-3371745,usman.raza60@gmail.com,Online,Microwave Oven,Electronics,Multan,1,24995,24995
+S-0373,2026-03-26,ORD-202603-0190,CUST-091,Hira Butt,0312-4532147,hira.butt91@gmail.com,Store,Curtain Set,Home & Kitchen,Multan,1,4791,"Rs. 4,791"
+S-0374,2026-03-26,ORD-202603-0193,CUST-389,Zainab Abbasi,0339-7223571,zainab.abbasi389@gmail.com,WhatsApp,Sofa Cover Set,Home & Kitchen,Lahore,2,4758,9516
+S-0375,2026-03-26,ORD-202603-0214,CUST-103,Hamza Gill,0376-5487780,hamza.gill103@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Lahore,2,4878,9756
+S-0376,26/03/2026,ORD-202603-0218,CUST-286,Maryam Ahmed,0394-8261718,maryam.ahmed286@gmail.com,Online,Atta 10kg,Groceries,Rawalpindi,1,1125,1125
+S-0377,2026-03-26,ORD-202603-0232,CUST-008,Bilal Abbasi,0356-2393502,bilal.abbasi8@gmail.com,WhatsApp,Perfume 100ml,Beauty & Care,Multan,2,3994,7988
+S-0378,2026-03-26,ORD-202603-0234,CUST-184,Sana Ali,0334-4006170,hassan@.com,WhatsApp,Curtain Set,Home & Kitchen,Multan,1,5701,5701
+S-0379,2026-03-26,ORD-202603-0241,CUST-222,Maryam Warraich,0350-6576745,maryam.warraich222@gmail.com,Store,LED TV 43in,Electronics,Multan,1,44293,44293
+S-0380,2026-03-27,ORD-202603-0162,CUST-309,Bilal Khan,0329-7781541,bilal.khan309@gmail.com,Online,Hair Oil,Beauty & Care,Lahore,1,911,911
+S-0381,2026-03-27,ORD-202603-0163,CUST-075,Sana Ahmed,0350-4152136,sana.ahmed75@gmail.com,Online,Perfume 100ml,Beauty & Care,Lahore,1,4142,4142
+S-0382,2026-03-27,ORD-202603-0165,CUST-229,Shahid Sheikh,0324-2973525,shahid.sheikh229@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,1,2930,2930
+S-0383,2026-03-27,ORD-202603-0171,CUST-127,Hamza Sheikh,0332-9158575,hamza.sheikh127@gmail.com,Store,Kids Suit,Clothing,Lahore,1,2013,2013
+S-0384,2026-03-27,ORD-202603-0232,CUST-008,Bilal Abbasi,0356-2393502,bilal.abbasi8@gmail.com,WhatsApp,Pressure Cooker,Home & Kitchen,Multan,1,6796,"6,796"
+S-0385,2026-03-28,ORD-202603-0174,CUST-131,Rizwan Siddiqui,0374-2087423,rizwan.siddiqui131@gmail.com,Store,Ghee 5kg,Groceries,Rawalpindi,,3627,
+S-0386,2026-03-28,ORD-202603-0178,CUST-360,Amna Malik,0330-2626637,amna.malik360@gmail.com,WhatsApp,men kurta,Clothing,Lahore,1,3406,3406
+S-0387,2026-03-28,ORD-202603-0181,CUST-321,Fatima Warraich,0365-2043418,fatima.warraich321@gmail.com,Online,Ceiling Fan,Electronics,Lahore,2,9700,19400
+S-0388,2026-03-28,ORD-202603-0185,CUST-340,Omar Gill,0331-4159136,omar.gill340@gmail.com,Online,Kurti 2pc,Clothing,Karachi,2,4120,8240
+S-0389,2026-03-28,ORD-202603-0214,CUST-103,Hamza Gill,0376-5487780,hamza.gill103@gmail.com,Online,LED TV 43in,Electronics,Lahore,1,42712,42712
+S-0390,2026-03-28,ORD-202603-0229,CUST-214,Hamza Ahmed,0347-1126789,hamza.ahmed214@gmail.com,Store,Formal Shirt,Clothing,Multan,1,2684,2684
+S-0391,2026-03-28,ORD-202603-0246,CUST-177,Nadia Gill,0346-3493187,nadia.gill177@gmail.com,Store,Pressure Cooker,Home & Kitchen,Faisalabad,2,6699,13398
+S-0392,2026-03-29,ORD-202603-0213,CUST-311,Arslan Abbasi,0370-1779969,arslan.abbasi311@gmail.com,WhatsApp,Shampoo 1L,Beauty & Care,Faisalabad,3,1218,3654
+S-0393,2026-03-29,ORD-202603-0238,CUST-248,Saad Butt,0342-8523716,saad.butt248@gmail.com,Store,LED TV 43in,Electronics,Karachi,1,45545,45545
+S-0394,2026-03-30,ORD-202603-0189,CUST-398,Talha Chaudhry,0364-9027603,talha.chaudhry398@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Lahore,2,4707,9414
+S-0395,2026-03-30,ORD-202603-0208,CUST-218,Ali Gill,0370-1009167,ali.gill218@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,-2,2940,-5880
+S-0396,2026-03-30,ORD-202603-0210,CUST-225,Noor Abbasi,0318-6201636,noor.abbasi225@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,2,3042,6084
+S-0397,2026-03-31,ORD-202603-0187,CUST-143,Danish Abbasi,0379-3538360,danish.abbasi143@gmail.com,Store,Ghee 5kg,Groceries,Faisalabad,1,3374,3374
+S-0398,2026-03-31,ORD-202603-0192,CUST-372,Amna Khan,0382-3330865,amna.khan372@gmail.com,Store,Shampoo 1L,Beauty & Care,Karachi,3,1250,3750
+S-0399,2026-03-31,ORD-202603-0220,CUST-185,Bilal Ali,0311-4924089,bilal.ali185@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Multan,1,4719,4719
+S-0400,2026-03-31,ORD-202603-0230,CUST-085,Imran Hussain,0354-9428197,imran.hussain85@gmail.com,Online,Air Cooler,Electronics,Lahore,1,19048,19048
+S-0401,2026-04-02,ORD-202604-0258,CUST-093,Fatima Khan,0387-8095614,fatima.khan93@gmail.com,Store,Basmati Rice 5kg,Groceries,Multan,2,1589,3178
+S-0402,2026-04-02,ORD-202604-0267,CUST-334,Bilal Ali,0324-6708056,bilal.ali334@gmail.com,Online,Microwave Oven,Electronics,Faisalabad,1 pcs,26042,26042
+S-0403,2026-04-03,ORD-202604-0254,CUST-302,Nadia Ali,0312-5672464,nadia.ali302@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,2,2966,5932
+S-0404,2026-04-03,ORD-202604-0264,CUST-225,Noor Abbasi,0318-6201636,noor.abbasi225@gmail.com,WhatsApp,cooking oil 5l,Groceries,Multan,1,3036,3036
+S-0405,2026-04-03,ORD-202604-0283,CUST-073,Zainab Butt,0375-7199817,zainab.butt73@gmail.com,Store,MICROWAVE OVEN,Electronics,Lahore,1,24481,24481
+S-0406,2026-04-03,ORD-202604-0287,CUST-299, Faisal Hussain ,0360-4679489,faisal.hussain299@gmail.com,Store,Atta 10kg,Groceries,Multan,1,1263,1263
+S-0407,2026-04-03,ORD-202604-0309,CUST-317,Ahmed Ansari,0325-1342382,ahmed.ansari317@gmail.com,Online,Ghee 5kg,Groceries,Lahore,2,3430,6860
+S-0408,2026-04-04,ORD-202604-0259,CUST-051,Saad Abbasi,0328-7112791,saad.abbasi51@gmail.com,Store,Formal Shirt,Clothing,Rawalpindi,2,3014,6028
+S-0409,2026-04-04,ORD-202604-0277,CUST-063,Mehwish Ali,0371-7903631,mehwish.ali63@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,1,3161,3161
+S-0410,2026-04-04,ORD-202604-0313,CUST-233,Nadia Abbasi,0347-1752006,nadia.abbasi233@gmail.com,WhatsApp,Non-stick Cookware Set,Home & Kitchen,Faisalabad,2,8350,16700
+S-0411,2026-04-05,ORD-202604-0255,CUST-179,Ahmed Malik,0326-9001800,ahmed.malik179@gmail.com,Online,Perfume 100ml,Beauty & Care,Multan,1,4234,4234
+S-0412,2026-04-05,ORD-202604-0270,CUST-015,Khadija Chaudhry,0341-3903851,khadija.chaudhry15@gmail.com,Online,Kurti 2pc,Clothing,Multan,1,4177,"4,177"
+S-0413,2026-04-05,ORD-202604-0300,CUST-283,Mahnoor Gill,03687202961,mahnoor.gill283@gmail.com,Online,LED TV 43in,Electronics,Lahore,1,49950,49950
+S-0414,2026-04-06,ORD-202604-0255,CUST-179,Ahmed Malik,0326-9001800,ahmed.malik179@gmail.com,Online,Atta 10kg,Groceries,Multan,1,1249,1249
+S-0415,06/04/2026,ORD-202604-0285,CUST-108,Arslan Ali,0370-4399312,arslan.ali108@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Lahore,1,9094,9094
+S-0416,2026-04-06,ORD-202604-0289,CUST-088,Saad Malik,0330-2086789,saad.malik88@gmail.com,Online,Men Kurta,Clothing,Rawalpindi,2,3344,6688
+S-0417,2026-04-06,ORD-202604-0298,CUST-093,Fatima Khan,0387-8095614,fatima.khan93@gmail.com,WhatsApp,Tea 500g,Groceries,Multan,2,693,1386
+S-0418,2026-04-06,ORD-202604-0298,CUST-093,Fatima Khan,0387-8095614,fatima.khan93@gmail.com,WhatsApp,Sugar 5kg,Groceries,Multan,,630,
+S-0419,2026-04-06,ORD-202604-0304,CUST-172,Imran Ansari,0379-3357536,imran.ansari172@gmail.com,Store,Sugar 5kg,Groceries,lahore,4,614,2456
+S-0420,2026-04-07,ORD-202604-0257,CUST-304,Saad Gill,0314-3657268,saad.gill304@gmail.com,Online,Sugar 5kg,Groceries,Multan,4,656,2624
+S-0421,2026-04-07,ORD-202604-0261,CUST-039,Arslan Abbasi,0389-1877752,arslan.abbasi39@gmail.com,Store,Microwave Oven,Electronics,Rawalpindi,1 pcs,23145,23145
+S-0422,2026-04-07,ORD-202604-0264,CUST-225,Noor Abbasi,0318-6201636,noor.abbasi225@gmail.com,WhatsApp,Kids Suit,Clothing,Multan,1,2005,2005
+S-0423,2026-04-07,ORD-202604-0272,CUST-183,Sara Ali,0392-4763666,sara.ali183@gmail.com,Online,Face Cream,Beauty & Care,Multan,2,1936,3872
+S-0424,2026-04-07,ORD-202604-0291,CUST-376,Usman Sheikh,0397-9665908,usman.sheikh376@gmail.com,Online,Basmati Rice 5kg,Groceries,Multan,1,1607,1607
+S-0425,2026-04-07,ORD-202604-0308,CUST-171,Bilal Butt,0321-2404582,bilal.butt171@gmail.com,Online,Kurti 2pc,Clothing,Multan,1,3799,3799
+S-0426,2026-04-07,ORD-202604-0323,CUST-150,Fatima Sheikh,0359-6978415,fatima.sheikh150@gmail.com,Online,Tea 500g,Groceries,Multan,2,656,1312
+S-0427,2026-04-08,ORD-202604-0285,CUST-108,Arslan Ali,0370-4399312,arslan.ali108@gmail.com,Online,Winter Shawl,Clothing,Lahore,2,2652,5304
+S-0428,2026-04-08,ORD-202604-0287,CUST-299,Faisal Hussain,0360-4679489,faisal.hussain299@gmail.com,Store,Tea 500g,Groceries,Multan,1 pcs,663,663
+S-0429,2026-04-08,ORD-202604-0290,CUST-099,Khadija Khan,0331-7088914,khadija.khan99@gmail.com,Store,Smartphone 5G,Electronics,Rawalpindi,1,50971,50971
+S-0430,2026-04-08,ORD-202604-0319,CUST-038,Omar Ali,0320-7538218,omar.ali38@gmail.com,Store,Sugar 5kg,Groceries,Lahore,2,652,1304
+S-0431,2026-04-09,ORD-202604-0249,CUST-057,Waqas Abbasi,0386-7224713,waqas.abbasi57@gmail.com,Store,Ghee 5kg,Groceries,Multan,1,3422,3422
+S-0432,2026-04-09,ORD-202604-0276,CUST-061,Sana Hussain,0353-4396397,sana.hussain61@gmail.com,Online,Atta 10kg,Groceries,Lahore,1,1079,1079
+S-0433,2026-04-09,ORD-202604-0292,CUST-231,Usman Warraich,0350-4478158,usman.warraich231@gmail.com,Store,Ghee 5kg,Groceries,Multan,1,3156,3156
+S-0434,2026-04-09,ORD-202604-0314,CUST-238,Rabia Ali,0325-3488283,rabia.ali238@gmail.com,Store,Sugar 5kg,Groceries,Faisalabad,1,622,622
+S-0435,10/04/2026,ORD-202604-0248,CUST-315,Mehwish Ansari,0387-3707648,mehwish.ansari315@gmail.com,Store,Basmati Rice 5kg,Groceries,Multan,3,1633,4899
+S-0436,2026-04-10,ORD-202604-0253,CUST-096,Nadia Awan,0352-1275477,nadia.awan96@gmail.com,Store,Ceiling Fan,Electronics,Rawalpindi,1,9619,9619
+S-0437,2026-04-10,ORD-202604-0264,CUST-225,Noor Abbasi,0318-6201636,noor.abbasi225@gmail.com,WhatsApp,Air Cooler,Electronics,Multan,1,20261,20261
+S-0438,2026-04-10,ORD-202604-0293,CUST-308,Arslan Raza,0321-4500766,arslan.raza308@gmail.com,WhatsApp,Cooking Oil 5L,Groceries,Multan,1,2831,2831
+S-0439,2026-04-10,ORD-202604-0301,CUST-337,Noor Qureshi,0392-1153429,noor.qureshi337@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Multan,1,4880,4880
+S-0440,2026-04-10,ORD-202604-0317,CUST-145,Mehwish Ali,0348-3109786,mehwish.ali145@gmail.com,Store,Shampoo 1L,Beauty & Care,Lahore,3,1213,3639
+S-0441,2026-04-11,ORD-202604-0263,CUST-352,Talha Raza,0382-7940693,talha.raza352@gmail.com,Store,Formal Shirt,Clothing,Lahore,2,2578,5156
+S-0442,2026-04-11,ORD-202604-0267,CUST-334,Bilal Ali,0324-6708056,bilal.ali334@gmail.com,Online,Hair Oil,Beauty & Care,Faisalabad,3,1004,3012
+S-0443,2026-04-11,ORD-202604-0281,CUST-082,Fatima Ahmed,0352-1288404,fatima.ahmed82@gmail.com,Store,Ceiling Fan,Electronics,Multan,1,8535,8535
+S-0444,2026-04-11,ORD-202604-0288,CUST-266,Usman Hussain,0319-8173823,usman.hussain266@gmail.com,Store,Face Cream,Beauty & Care,Faisalabad,1,1820,1820
+S-0445,2026-04-11,ORD-202604-0293,CUST-308,Arslan Raza,0321-4500766,arslan.raza308@gmail.com,WhatsApp,Face Cream,Beauty & Care,Multan ,2,1741,3482
+S-0446,2026-04-11,ORD-202604-0294,CUST-037,Hassan Malik,0368-6426959,hassan.malik37@gmail.com,Store,Men Kurta,Clothing,Karachi,1,3560,3560
+S-0447,2026-04-12,ORD-202604-0253,CUST-096,Nadia Awan,0352-1275477,nadia.awan96@gmail.com,Store,LED TV 43in,Electronics,Rawalpindi,1,43220,43220
+S-0448,2026-04-12,ORD-202604-0268,CUST-251,Amna Malik,0310-2689690,amna.malik251@gmail.com,Store,Winter Shawl,Clothing,Faisalabad,1,2649,2649
+S-0449,2026-04-12,ORD-202604-0279,CUST-009,Khadija Ahmed,0396-3181157,khadija.ahmed9@gmail.com,Store,Formal Shirt,Clothing,Lahore,2,3044,6088
+S-0450,2026-04-12,ORD-202604-0311,CUST-089,Shahid Sheikh,0374-2651541,shahid.sheikh89@gmail.com,Online,Formal Shirt,Clothing,Multan,2,2778,5556
+S-0451,2026-04-12,ORD-202604-0319,CUST-038,Omar Ali,0320-7538218,omar.ali38@gmail.com,Store,Hair Oil,Beauty & Care,Lahore,1,896,896
+S-0452,2026-04-12,ORD-202604-0321,CUST-261, Maryam Ahmed,0393-2078816,maryam.ahmed261@gmail.com,Online,Formal Shirt,Clothing,Lahore,2,2916,5832
+S-0453,2026-04-13,ORD-202604-0249,CUST-057,Waqas Abbasi,0386-7224713,waqas.abbasi57@gmail.com,Store,LED TV 43in,Electronics,Multan,1,43966,43966
+S-0454,2026-04-13,ORD-202604-0263,CUST-352,Talha Raza,0382-7940693,talha.raza352@gmail.com,Store,Smartphone 5G,Electronics,Lahore,1 pcs,56739,56739
+S-0455,2026-04-13,ORD-202604-0278,CUST-248,Saad Butt,0342-8523716,saad.butt248@gmail.com,Online,Ceiling Fan,Electronics,Karachi,1,9898,9898
+S-0456,2026-04-13,ORD-202604-0305,CUST-169,Fatima Gill,0384-4919025,fatima.gill169@gmail.com,WhatsApp,Kurti 2pc,Clothing,Lahore,2,4043,8086
+S-0457,2026-04-13,ORD-202604-0315,CUST-160, Rizwan Malik,0331-8998251,rizwan.malik160@gmail.com,Online,Men Kurta,Clothing,Multan,2,3331,6662
+S-0458,2026-04-14,ORD-202604-0248,CUST-315,Mehwish Ansari,0387-3707648,mehwish.ansari315@gmail.com,Store,Kurti 2pc,Clothing,Multan,1,4038,4038
+S-0459,2026-04-14,ORD-202604-0250,CUST-133,Rabia Sheikh,0372-1773817,rabia.sheikh133@gmail.com,WhatsApp,LED TV 43in,Electronics,Multan,1,45311,"Rs. 45,311"
+S-0460,2026-04-14,ORD-202604-0261,CUST-039,Arslan Abbasi,0389-1877752,arslan.abbasi39@gmail.com,Store,LED TV 43in,Electronics,Rawalpindi,1,45226,45226
+S-0461,2026-04-14,ORD-202604-0269,CUST-060, Usman Raza,0331-3371745,usman.raza60@gmail.com,Store,Ghee 5kg,Groceries,Multan,2,3257,6514
+S-0462,2026-04-14,ORD-202604-0271,CUST-018,Ahmed Awan,0374-3772755,ahmed.awan18@gmail.com,Store,Kurti 2pc,Clothing,Rawalpindi,2,3576,7152
+S-0463,2026-04-14,ORD-202604-0280,CUST-098,Ahmed Khan,0393-7818400,ahmed.khan98@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,2,2747,5494
+S-0464,2026-04-14,ORD-202604-0302,CUST-014,Sana Gill,0397-1127169,sana.gill14@gmail.com,Online,Smartphone 5G,Electronics,Multan,1,53359,53359
+S-0465,2026-04-15,ORD-202604-0266,CUST-174,Faisal Awan,0327-6762128,faisal.awan174@gmail.com,Store,Microwave Oven,Electronics,Multan,1,23018,23018
+S-0466,2026-04-15,ORD-202604-0286,CUST-396,Usman Hussain,0360-2961892,usman.hussain396@gmail.com,Store,Pressure Cooker,Home & Kitchen,Lahore,1,6692,6692
+S-0467,2026-04-15,ORD-202604-0295,CUST-302,Nadia Ali,0312-5672464,nadia.ali302@gmail.com,Online,Perfume 100ml,Beauty & Care,Multan,,4388,
+S-0468,2026-04-15,ORD-202604-0300,CUST-283,Mahnoor Gill,0368-7202961,mahnoor.gill283@gmail.com,Online,PRESSURE COOKER,Home & Kitchen,Lahore,1,7228,7228
+S-0469,15/04/2026,ORD-202604-0302,CUST-014,Sana Gill,0397-1127169,sana.gill14@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Multan,2,11680,23360
+S-0470,2026-04-16,ORD-202604-0274,CUST-367,Fatima Malik,03674844794,fatima.malik367@gmail.com,Store,Ghee 5kg,Groceries,Faisalabad,2,3599,7198
+S-0471,2026-04-16,ORD-202604-0303,CUST-196,Mehwish Butt,0380-5220873,mehwish.butt196@gmail.com,WhatsApp,Men Kurta,CLOTHING,Lahore,1,3607,3607
+S-0472,2026-04-16,ORD-202604-0307,CUST-284,Nadia Warraich,0316-8671351,nadia.warraich284@gmail.com,Store,Winter Shawl,Clothing,Multan,2,2739,5478
+S-0473,2026-04-16,ORD-202604-0318,CUST-084,Hassan Warraich,0396-4011868,hassan.warraich84@gmail.com,Store,Tea 500g,Groceries,MULTAN,2,663,1326
+S-0474,2026-04-17,ORD-202604-0252,CUST-164,Saad Abbasi,0317-3600649,saad.abbasi164@gmail.com,Online,Pressure Cooker,Home & Kitchen,Rawalpindi,2,6678,13356
+S-0475,2026-04-17,ORD-202604-0256,CUST-143,Danish Abbasi,0379-3538360,danish.abbasi143@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Faisalabad,1,8428,8428
+S-0476,17/04/2026,ORD-202604-0260,CUST-383,Omar Sheikh,0377-3731044,omar.sheikh383@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Multan,2,8441,16882
+S-0477,2026-04-17,ORD-202604-0283,CUST-073,Zainab Butt,0375-7199817,zainab.butt73@gmail.com,Store,Basmati Rice 5kg,Groceries,Lahore,3,1584,4752
+S-0478,2026-04-17,ORD-202604-0284,CUST-258,Rizwan Chaudhry,0338-4613819,rizwan.chaudhry258@gmail.com,Online,Tea 500g,Groceries,Karachi,1,651,651
+S-0479,2026-04-18,ORD-202604-0273,CUST-216,Khadija Ansari,0345-5202794,khadija.ansari216@gmail.com,Online,Air Cooler,Electronics,Multan,1,18334,18334
+S-0480,2026-04-18,ORD-202604-0282,CUST-147,Shahid Sheikh,0320-6319235,shahid.sheikh147@gmail.com,Online,Winter Shawl,Clothing,Multan,1,2653,2653
+S-0481,2026-04-18,ORD-202604-0290,CUST-099,Khadija Khan,0331-7088914,khadija.khan99@gmail.com,Store,Hair Oil,Beauty & Care,Rawalpindi,2,907,1814
+S-0482,2026-04-18,ORD-202604-0292,CUST-231,Usman Warraich,0350 4478158,usman.warraich231@gmail.com,Store,Kids Suit,Clothing,Multan,1,2285,2285
+S-0483,2026-04-18,ORD-202604-0306,CUST-273,Faisal Qureshi,0386-5012582,faisal.qureshi273@gmail.com,Store,Microwave Oven,Electronics,Faisalabad,1,25282,25282
+S-0484,2026-04-19,ORD-202604-0255,CUST-179,Ahmed Malik,0326-9001800,ahmed.malik179@gmail.com,Online,Formal Shirt,Clothing,MULTAN,1,2590,2590
+S-0485,2026-04-19,ORD-202604-0262,CUST-170,Amna Khan,0318-9166037,amna.khan170@gmail.com,Online,Hair Oil,Beauty & Care,Multan,1,920,920
+S-0486,2026-04-19,ORD-202604-0278,CUST-248,Saad Butt,0342-8523716,saad.butt248@gmail.com,Online,Kids Suit,Clothing,Karachi,2,2173,"Rs. 4,346"
+S-0487,2026-04-19,ORD-202604-0278,CUST-248,Saad Butt,0342-8523716,saad.butt248@gmail.com,Online,Formal Shirt,Clothing,Karachi,1,2788,"Rs. 2,788"
+S-0488,2026-04-19,ORD-202604-0291,CUST-376,Usman Sheikh,0397-9665908,usman.sheikh376@gmail.com,Online,Ghee 5kg,Groceries,Multan,1,3524,3524
+S-0489,2026-04-19,ORD-202604-0295,CUST-302,Nadia Ali,0312-5672464,nadia.ali302@gmail.com,Online,Hair Oil,Beauty & Care,Multan,1,908,908
+S-0490,2026-04-20,ORD-202604-0251,CUST-073, Zainab Butt,0375-7199817,zainab.butt73@gmail.com,Store,Curtain Set,Home & Kitchen,Lahore,2,5026,10052
+S-0491,2026-04-20,ORD-202604-0262,CUST-170,Amna Khan,0318-9166037,amna.khan170@gmail.com,Online,Shampoo 1L,Beauty & Care,Multan,3,1164,3492
+S-0492,2026-04-20,ORD-202604-0284,CUST-258,Rizwan Chaudhry,0338-4613819,rizwan.chaudhry258@gmail.com,Online,Microwave Oven,Electronics,Karachi,1,23723,23723
+S-0493,2026-04-20,ORD-202604-0286,CUST-396,Usman Hussain,0360-2961892,usman.hussain396@gmail.com,Store,Perfume 100ml,Beauty & Care,Lahore,1,4528,4528
+S-0494,2026-04-20,ORD-202604-0289,CUST-088,Saad Malik,0330-2086789,"bilal.khan@gmail,com",Online,Cooking Oil 5L,Groceries,Rawalpindi,1,2927,2927
+S-0495,2026-04-20,ORD-202604-0310,CUST-384,Ahmed Awan,0311-8584750,ahmed.awan384@gmail.com,Store,Kids Suit,Clothing,Lahore,2 pcs,2181,4362
+S-0496,2026-04-20,ORD-202604-0320,CUST-058,Khadija Raza,0332-5900616,khadija.raza58@gmail.com,Store,Tea 500g,Groceries,Multan,2,675,1350
+S-0497,2026-04-21,ORD-202604-0313,CUST-233,Nadia Abbasi,0347-1752006,nadia.abbasi233@gmail.com,WhatsApp,Smartphone 5G,Electronics,Faisalabad,1,55604,55604
+S-0498,2026-04-21,ORD-202604-0320,CUST-058,Khadija Raza,0332-5900616,khadija.raza58@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,1,3073,3073
+S-0499,2026-04-22,ORD-202604-0271,CUST-018,Ahmed Awan,0374-3772755,ahmed.awan18@gmail.com,Store,Winter Shawl,Clothing,Rawalpindi,1,2829,2829
+S-0500,2026-04-22,ORD-202604-0322,CUST-346,Shahid Siddiqui,0332-1074696,shahid.siddiqui346@gmail.com,Store,Microwave Oven,Electronics,Multan,1,25946,25946
+S-0501,2026-04-23,ORD-202604-0253,CUST-096,Nadia Awan,0352-1275477,nadia.awan96@gmail.com,Store,Curtain Set,Home & Kitchen,Rawalpindi,1,4908,4908
+S-0502,2026-04-23,ORD-202604-0266,CUST-174,Faisal Awan,0327-6762128,faisal.awan174@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Multan,1,11520,11520
+S-0503,2026-04-23,ORD-202604-0276,CUST-061,Sana Hussain,0353-4396397,sana.hussain61@gmail.com,Online,Curtain Set,Home & Kitchen,Lahore,2,5096,10192
+S-0504,2026-04-23,ORD-202604-0296,CUST-128,Fatima Ali ,0330-8906693,fatima.ali128@gmail.com,Store,Formal Shirt,Clothing,Rawalpindi,1,2868,2868
+S-0505,2026-04-23,ORD-202604-0312,CUST-059,Noor Sheikh ,0337-2870107,noor.sheikh59@gmail.com,Online,Atta 10kg,Groceries,Multan,3,1080,3240
+S-0506,2026-04-23,ORD-202604-0318,CUST-084,Hassan Warraich,0396-4011868,hassan.warraich84@gmail.com,Store,Face Cream,Beauty & Care,Multan,,1745,
+S-0507,2026-04-24,ORD-202604-0247,CUST-229,Shahid Sheikh,0324-2973525,shahid.sheikh229@gmail.com,Online,Winter Shawl,Clothing,Multan,2,2836,5672
+S-0508,2026-04-24,ORD-202604-0248,CUST-315,Mehwish Ansari,0387-3707648,mehwish.ansari315@gmail.com,Store,Cooking Oil 5L,GROCERIES,Multan,1,2751,2751
+S-0509,2026-04-24,ORD-202604-0265,CUST-148,Talha Ali,0324 1724901,talha.ali148@gmail.com,Online,Face Cream,Beauty & Care,Karachi,2,1719,3438
+S-0510,2026-04-24,ORD-202604-0301,CUST-337,Noor Qureshi,0392-1153429,noor.qureshi337@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Multan,2,12139,24278
+S-0511,2026-04-24,ORD-202604-0316,CUST-400,Sana Ali,0342-1758356,sana.ali400@gmail.com,WhatsApp,Pressure Cooker,Home & Kitchen,Multan,1,6436,6436
+S-0512,2026-04-24,ORD-202604-0324,CUST-381,Ali Chaudhry,0359-6040957,ali.chaudhry381@gmail.com,WhatsApp,Hair Oil,Beauty & Care,Multan,1,1028,1028
+S-0513,2026-04-25,ORD-202604-0265,CUST-148,Talha Ali,0324-1724901,talha.ali148@gmail.com,Online,kids suit,Clothing,Karachi,1,2050,2050
+S-0514,2026-04-25,ORD-202604-0284,CUST-258,Rizwan Chaudhry,0338-4613819,rizwan.chaudhry258@gmail.com,Online,Men  Kurta,Clothing,Karachi,2,3547,7094
+S-0515,2026-04-25,ORD-202604-0295,CUST-302,Nadia Ali,0312-5672464,nadia.ali302@gmail.com,Online,Microwave Oven,Electronics,Multan,1,24199,24199
+S-0516,2026-04-25,ORD-202604-0307,CUST-284, Nadia Warraich,0316-8671351,nadia.warraich284@gmail.com,Store,Ceiling Fan,Electronics,Multan,2,8658,17316
+S-0517,2026-04-25,ORD-202604-0318,CUST-084,Hassan Warraich,0396-4011868,hassan.warraich84@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Multan,2,9023,18046
+S-0518,2026-04-26,ORD-202604-0257,CUST-304,Saad Gill,0314-3657268,saad.gill304@gmail.com,Online,Atta 10kg,Groceries,Multan,1,1240,1240
+S-0519,2026-04-26,ORD-202604-0325,CUST-076,Usman Gill,0319-1376164,usman.gill76@gmail.com,Store,Ceiling Fan,Electronics,lahore,1,10083,10083
+S-0520,2026-04-27,ORD-202604-0265,CUST-148,Talha Ali,0324-1724901,talha.ali148@gmail.com,Online,Pressure Cooker,Home & Kitchen,Karachi,1,6791,6791
+S-0521,2026-04-27,ORD-202604-0309,CUST-317,Ahmed Ansari,0325-1342382,ahmed.ansari317@gmail.com,Online,Face Cream,Beauty & Care,Lahore,3,1891,5673
+S-0522,2026-04-27,ORD-202604-0317,CUST-145,Mehwish Ali,0348-3109786,mehwish.ali145@gmail.com,Store,Perfume 100ml,Beauty & Care,Lahore,2,4484,8968
+S-0523,2026-04-28,ORD-202604-0252,CUST-164,Saad Abbasi,0317-3600649,saad.abbasi164@gmail.com,Online,Face  Cream,Beauty & Care,Rawalpindi,1,1862,1862
+S-0524,28/04/2026,ORD-202604-0272,CUST-183,Sara Ali,0392-4763666,sara.ali183@gmail.com,Online,Hair Oil,Beauty & Care,Multan,1,1020,1020
+S-0525,2026-04-29,ORD-202604-0257,CUST-304,Saad Gill,0314-3657268,saad.gill304@gmail.com,Online,Shampoo 1L,Beauty & Care,Multan,1,1115,1115
+S-0526,2026-04-29,ORD-202604-0311,CUST-089,Shahid Sheikh,0374-2651541,shahid.sheikh89@gmail.com,Online,Sugar 5kg,Groceries,Multan,2,623,1246
+S-0527,2026-04-30,ORD-202604-0275,CUST-074,Noor Ahmed,0338-5886132,noor.ahmed74@gmail.com,Online,Cooking Oil 5L,Groceries,Multan,2,3196,6392
+S-0528,2026-04-30,ORD-202604-0296,CUST-128,Fatima Ali,0330-8906693,sara@@mail.com,Store,Non-stick Cookware Set,Home & Kitchen,Rawalpindi,1,9366,9366
+S-0529,2026-04-30,ORD-202604-0296,CUST-128,Fatima Ali,0330-8906693,fatima.ali128@gmail.com,Store,LED TV 43in,Electronics,Rawalpindi,1,44967,44967
+S-0530,2026-04-30,ORD-202604-0297,CUST-223,Khadija Chaudhry,0385-8065511,khadija.chaudhry223@gmail.com,Store,Microwave Oven,Electronics,Multan,1,25693,"25,693"
+S-0531,2026-04-30,ORD-202604-0299,CUST-112,Usman Awan,0388-1944054,usman.awan112@gmail.com,Online,Shampoo 1L,Beauty & Care,Lahore,1 pcs,1076,1076
+S-0532,2026-04-30,ORD-202604-0306,CUST-273,Faisal Qureshi,0386-5012582,faisal.qureshi273@gmail.com,Store,Atta 10kg,Groceries,Faisalabad,2,1244,2488
+S-0533,2026-05-01,ORD-202605-0332,CUST-348,Maryam Butt,0339-9614368,maryam.butt348@gmail.com,Store,Microwave Oven,Electronics,Multan,1,23437,23437
+S-0534,2026-05-01,ORD-202605-0334,CUST-371,Saad Malik,0350-6158889,saad.malik371@gmail.com,Online,Curtain Set,Home & Kitchen,Rawalpindi,2,5323,10646
+S-0535,01/05/2026,ORD-202605-0370,CUST-308,Arslan Raza,0321-4500766,arslan.raza308@gmail.com,Online,Formal Shirt,Clothing,Multan,2,3051,6102
+S-0536,2026-05-01,ORD-202605-0407,CUST-170,Amna Khan,0318-9166037,amna.khan170@gmail.com,Online,Atta  10kg,Groceries,Multan,3,1195,3585
+S-0537,2026-05-02,ORD-202605-0332,CUST-348,Maryam Butt,0339-9614368,maryam.butt348@gmail.com,Store,Ghee 5kg,Groceries,Multan,2,3340,6680
+S-0538,2026-05-02,ORD-202605-0333,CUST-276,Shahid Ansari,0399-8356579,shahid.ansari276@gmail.com,Store,Sugar 5kg,Groceries,Karachi,1,656,656
+S-0539,2026-05-02,ORD-202605-0358,CUST-167,Bilal Raza,0371-4802039,bilal.raza167@gmail.com,Store,Kids Suit,Clothing,Faisalabad,2,2149,4298
+S-0540,2026-05-02,ORD-202605-0363,CUST-219,Bilal Sheikh,0326-2688859,bilal.sheikh219@gmail.com,Store,Shampoo 1L,Beauty & Care,Lahore,2,1134,2268
+S-0541,2026-05-02,ORD-202605-0367,CUST-324,Khadija Raza,0327-3570946,khadija.raza324@gmail.com,WhatsApp,Winter Shawl,Clothing,Lahore,1,2450,2450
+S-0542,2026-05-02,ORD-202605-0373,CUST-186,Ali Qureshi,0352-2854917,ali.qureshi186@gmail.com,Store,Shampoo 1L,Beauty & Care,Rawalpindi,2,1074,2148
+S-0543,2026-05-02,ORD-202605-0378,CUST-267,Ayesha Siddiqui,0349-6235039,ayesha.siddiqui267@gmail.com,Store,Shampoo 1L,Beauty & Care,Rawalpindi,3,1087,3261
+S-0544,2026-05-02,ORD-202605-0383,CUST-306,Hassan Siddiqui,0386-4872691,hassan.siddiqui306@gmail.com,Store,Shampoo 1L,Beauty & Care,Multan,2,1097,2194
+S-0545,2026-05-03,ORD-202605-0333,CUST-276,Shahid Ansari,0399-8356579,shahid.ansari276@gmail.com,Store,Kurti 2pc,Clothing,Karachi,1,3641,3641
+S-0546,2026-05-03,ORD-202605-0343,CUST-303,Nadia Hussain,0383-2175942,nadia.hussain303@gmail.com,WhatsApp,Ceiling Fan,Electronics,Lahore,2,9501,19002
+S-0547,2026-05-03,ORD-202605-0344,CUST-030,Shahid Ali,0376-5130159,shahid.ali30@gmail.com,Store,Air Cooler,Electronics,Faisalabad,1,17227,17227
+S-0548,2026-05-03,ORD-202605-0356,CUST-184,Sana Ali,0334.4006170,sana.ali184@gmail.com,Store,Shampoo 1L,Beauty & Care,Multan,2,1082,2164
+S-0549,2026-05-03,ORD-202605-0398,CUST-168,Zainab Awan,0396-3032152,zainab.awan168@gmail.com,Online,Hair Oil,Beauty & Care,Multan,3,978,2934
+S-0550,2026-05-04,ORD-202605-0342,CUST-082,Fatima Ahmed,0352-1288404,fatima.ahmed82@gmail.com,Store,Kids Suit,Clothing,Multan,1,1977,1977
+S-0551,2026-05-04,ORD-202605-0394,CUST-339,Sana Ali,0346-3242481,sana.ali339@gmail.com,WhatsApp,Winter Shawl,CLOTHING,Lahore,1,2550,2550
+S-0552,2026-05-05,ORD-202605-0340,CUST-035,Amna Ansari,0363-5437774,amna.ansari35@gmail.com,Store,LED TV 43in,Electronics,Multan,1,48090,48090
+S-0553,2026-05-05,ORD-202605-0374,CUST-212,Waqas Gill,0368-5142566,waqas.gill212@gmail.com,Online,face cream,Beauty & Care,Faisalabad,3,1884,5652
+S-0554,2026-05-06,ORD-202605-0354,CUST-289, Ahmed Malik ,0364-6632504,ahmed.malik289@gmail.com,Store,Kurti 2pc,Clothing,Lahore,1,4147,4147
+S-0555,2026-05-06,ORD-202605-0372,CUST-074,Noor Ahmed,0338-5886132,noor.ahmed74@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,2,3082,"6,164"
+S-0556,2026-05-06,ORD-202605-0381,CUST-230,Ahmed Chaudhry,0388-5898717,ahmed.chaudhry230@gmail.com,Store,Pressure  Cooker,Home & Kitchen,Rawalpindi,2,6394,12788
+S-0557,2026-05-07,ORD-202605-0328,CUST-346,Shahid Siddiqui,03321074696,shahid.siddiqui346@gmail.com,Store,Perfume 100ml,Beauty & Care,Multan,2,4234,8468
+S-0558,2026-05-07,ORD-202605-0378,CUST-267,Ayesha Siddiqui,0349-6235039,ayesha.siddiqui267@gmail.com,Store,Basmati Rice 5kg,Groceries,Rawalpindi,3,1407,4221
+S-0559,2026-05-07,ORD-202605-0379,CUST-369,Amna Ansari,0343-4763978,amna.ansari369@gmail.com,Store,Basmati Rice 5kg,Groceries,Multan,1,1529,1529
+S-0560,2026-05-08,ORD-202605-0330,CUST-146,Shahid Ansari,0376-3199670,shahid.ansari146@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Multan,1,4792,4792
+S-0561,2026-05-08,ORD-202605-0330,CUST-146,Shahid Ansari,0376-3199670,shahid.ansari146@gmail.com,Store,Ghee 5kg,Groceries,Multan,1,3542,3542
+S-0562,2026-05-08,ORD-202605-0333,CUST-276,Shahid Ansari,0399-8356579,shahid.ansari276@gmail.com,Store,Men Kurta,Clothing,Karachi,1,3635,3635
+S-0563,2026-05-08,ORD-202605-0338,CUST-145,Mehwish Ali,0348-3109786,mehwish.ali145@gmail.com,WhatsApp,Hair Oil,Beauty & Care,Lahore,1,1029,1029
+S-0564,2026-05-08,ORD-202605-0355,CUST-075,Sana Ahmed,03504152136,sana.ahmed75@gmail.com,Store,Kids Suit,Clothing,Lahore,1,2143,2143
+S-0565,2026-05-08,ORD-202605-0365,CUST-158,Ahmed Ansari,0330-8803159,ahmed.ansari158@gmail.com,Online,Cooking Oil 5L,Groceries,MULTAN,1,2964,2964
+S-0566,2026-05-08,ORD-202605-0397,CUST-118,Arslan Ahmed,0342-3125926,arslan.ahmed118@gmail.com,Store,Kids Suit,Clothing,Faisalabad,2 pcs,2234,4468
+S-0567,09/05/2026,ORD-202605-0359,CUST-267,Ayesha Siddiqui,0349-6235039,ayesha.siddiqui267@gmail.com,Store,Formal Shirt,Clothing,Rawalpindi,2,2612,5224
+S-0568,2026-05-09,ORD-202605-0366,CUST-363,Imran Raza,0399-5857845,imran.raza363@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Faisalabad,1,9365,9365
+S-0569,2026-05-09,ORD-202605-0400,CUST-053,Ali Sheikh,0340-5487623,ali.sheikh53@gmail.com,WhatsApp,Tea 500g,Groceries,Lahore,1,631,631
+S-0570,2026-05-10,ORD-202605-0366,CUST-363,Imran Raza,0399-5857845,imran.raza363@gmail.com,Store,Men Kurta,Clothing,Faisalabad,2,3213,6426
+S-0571,2026-05-10,ORD-202605-0384,CUST-071,Imran Abbasi,0361-6522024,imran.abbasi71@gmail.com,Online,Kurti 2pc,Clothing,Multan,2,3979,7958
+S-0572,2026-05-10,ORD-202605-0397,CUST-118,Arslan Ahmed,0342-3125926,arslan.ahmed118@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Faisalabad,2,4662,9324
+S-0573,2026-05-10,ORD-202605-0411,CUST-361,Ayesha Ahmed,0334-6024395,ayesha.ahmed361@gmail.com,Store,Hair Oil,beauty & care,Multan,2,1026,2052
+S-0574,2026-05-12,ORD-202605-0349,CUST-095,Bilal Khan,0332-1400395,bilal.khan95@gmail.com,WhatsApp,Shampoo 1L,Beauty & Care,Rawalpindi,3,1140,3420
+S-0575,12 May 2026,ORD-202605-0365,CUST-158,Ahmed Ansari,0330-8803159,ahmed.ansari158@gmail.com,Online,Curtain Set,Home & Kitchen,Multan,2,5688,11376
+S-0576,2026-05-12,ORD-202605-0377,CUST-140,Danish Khan,0319-8245986,danish.khan140@gmail.com,Online,Hair Oil,Beauty & Care,Multan,3,883,2649
+S-0577,2026-05-12,ORD-202605-0386,CUST-239,Danish Chaudhry,0384-2196819,danish.chaudhry239@gmail.com,WhatsApp,Curtain Set,Home & Kitchen ,Multan,2,5196,10392
+S-0578,2026-05-12,ORD-202605-0399,CUST-186,Ali Qureshi,0352-2854917,ali.qureshi186@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Rawalpindi,2,13352,26704
+S-0579,2026-05-12,ORD-202605-0401,CUST-023,Fatima Ansari,0379-2432728,fatima.ansari23@gmail.com,Store,Perfume 100ml,Beauty & Care,Lahore,1,4131,4131
+S-0580,2026-05-12,ORD-202605-0401,CUST-023,Fatima Ansari,0379-2432728,fatima.ansari23@gmail.com,Store,Sugar 5kg,Groceries,Lahore,3,686,2058
+S-0581,2026-05-12,ORD-202605-0403,CUST-263,Hira Khan,0367-2646149,ahmed@,Store,Shampoo 1L,Beauty & Care,Lahore,1,1082,1082
+S-0582,2026-05-12,ORD-202605-0404,CUST-331,Talha Butt,0382-5475416,talha.butt331@gmail.com,WhatsApp,Microwave  Oven,Electronics,Multan,1,26312,26312
+S-0583,2026-05-12,ORD-202605-0406,CUST-023,Fatima Ansari,0379-2432728,fatima.ansari23@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Lahore,1,9713,9713
+S-0584,2026-05-12,ORD-202605-0408,CUST-088,Saad Malik,0330-2086789,saad.malik88@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Rawalpindi,1,4919,4919
+S-0585,2026-05-13,ORD-202605-0327,CUST-164,Saad Abbasi,0317-3600649,saad.abbasi164@gmail.com,Online,Air Cooler,Electronics,Rawalpindi,1,20175,20175
+S-0586,2026-05-13,ORD-202605-0376,CUST-288,Rabia Malik,0317-2233725,rabia.malik288@gmail.com,Store,Hair Oil,Beauty & Care,Multan,1,888,888
+S-0587,2026-05-13,ORD-202605-0378,CUST-267,Ayesha Siddiqui,0349-6235039,ayesha.siddiqui267@gmail.com,Store,Air Cooler,Electronics,Rawalpindi,1,20343,20343
+S-0588,2026-05-13,ORD-202605-0395,CUST-148,Talha Ali,0324-1724901,talha.ali148@gmail.com,Store,Ghee 5kg,Groceries,Karachi,1,3242,3242
+S-0589,2026-05-14,ORD-202605-0340,CUST-035,Amna Ansari,0363-5437774,amna.ansari35@gmail.com,Store,Kurti 2pc,Clothing,Multan,2,3761,7522
+S-0590,2026-05-14,ORD-202605-0357,CUST-298,Rabia Ahmed,0383-6957331,rabia.ahmed298@gmail.com,Store,Shampoo 1L,Beauty & Care,Rawalpindi,2,1110,2220
+S-0591,2026-05-14,ORD-202605-0357,CUST-298,Rabia Ahmed,0383-6957331,rabia.ahmed298@gmail.com,Store,Formal Shirt,Clothing,Rawalpindi,1,3043,3043
+S-0592,2026-05-14,ORD-202605-0386,CUST-239,Danish Chaudhry,0384-2196819,danish.chaudhry239@gmail.com,WhatsApp,PRESSURE COOKER,Home & Kitchen,Multan,1,7444,7444
+S-0593,2026-05-14,ORD-202605-0412,CUST-116,Noor Ahmed,0335-9518602,noor.ahmed116@gmail.com,Online,Sugar 5kg,Groceries,Faisalabad,2,673,1346
+S-0594,2026-05-15,ORD-202605-0337,CUST-176,Hamza Ansari,0372-6850074,,Online,Dinner Set 32pc,Home & Kitchen,Multan,1,13238,13238
+S-0595,2026-05-15,ORD-202605-0338,CUST-145, Mehwish Ali ,0348-3109786,mehwish.ali145@gmail.com,WhatsApp,Dinner Set 32pc,Home & Kitchen,Lahore,1,13519,13519
+S-0596,2026-05-15,ORD-202605-0341,CUST-323,Mehwish Ahmed,+92 393 5126318,mehwish.ahmed323@gmail.com,Online,Kids Suit,Clothing,Faisalabad,2,2061,4122
+S-0597,2026-05-15,ORD-202605-0353,CUST-328,Shahid Abbasi,0382-5856237,shahid.abbasi328@gmail.com,Store,Curtain Set,Home & Kitchen,Multan,1,5498,5498
+S-0598,2026-05-15,ORD-202605-0361,CUST-012,Mehwish Malik,0324-6649072,mehwish.malik12@gmail.com,Online,Air Cooler,Electronics,Lahore,1,17105,17105
+S-0599,2026-05-15,ORD-202605-0380,CUST-085,Imran Hussain,0354-9428197,imran.hussain85@gmail.com,Store,Face Cream,Beauty & Care,Lahore,1,1956,1956
+S-0600,2026-05-16,ORD-202605-0329,CUST-233,Nadia Abbasi,0347-1752006,nadia.abbasi233@gmail.com,Store,Sugar 5kg,Groceries,Faisalabad,2,618,1236
+S-0601,2026-05-16,ORD-202605-0357,CUST-298,Rabia Ahmed,0383-6957331,rabia.ahmed298@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Rawalpindi,1,11807,11807
+S-0602,2026-05-16,ORD-202605-0390,CUST-232,Hira Ahmed,0380-3509593,hira.ahmed232@gmail.com,Store,Kurti 2pc,Clothing,Faisalabad,2,3581,7162
+S-0603,2026-05-16,ORD-202605-0405,CUST-059,Noor Sheikh,0337-2870107,noor.sheikh59@gmail.com,Store,Air Cooler,Electronics,Multan ,1,18858,18858
+S-0604,17/05/2026,ORD-202605-0369,CUST-143,Danish Abbasi,0379-3538360,danish.abbasi143@gmail.com,Online,Curtain Set,Home & Kitchen,Faisalabad,2,5657,11314
+S-0605,2026-05-17,ORD-202605-0382,CUST-319,Rabia Warraich,0397-7680827,rabia.warraich319@gmail.com,Online,Kids Suit,Clothing,Multan,1,2200,2200
+S-0606,2026-05-17,ORD-202605-0388,CUST-387,Nadia Warraich,0393-8204391,,Store,Face Cream,Beauty & Care,Lahore,3,1674,5022
+S-0607,2026-05-18,ORD-202605-0335,CUST-143,Danish Abbasi,0379-3538360,danish.abbasi143@gmail.com,Store,Sofa Cover Set,Home & Kitchen,faisalabad,2,4946,9892
+S-0608,2026-05-18,ORD-202605-0359,CUST-267,Ayesha Siddiqui,0349-6235039,ayesha.siddiqui267@gmail.com,Store,Atta 10kg,Groceries,Rawalpindi,2,1122,2244
+S-0609,2026-05-18,ORD-202605-0362,CUST-164,Saad Abbasi,0317-3600649,saad.abbasi164@gmail.com,Online,LED TV 43in,Electronics,Rawalpindi,1,43004,43004
+S-0610,2026-05-18,ORD-202605-0396,CUST-124,Bilal Hussain,0325-9325436,bilal.hussain124@gmail.com,Online,Atta 10kg,Groceries,Rawalpindi,,1135,
+S-0611,2026-05-18,ORD-202605-0403,CUST-263,Hira Khan,0367-2646149,hira.khan263@gmail.com,Store,Sugar 5kg,Groceries,Lahore,4,674,"2,696"
+S-0612,2026-05-18,ORD-202605-0406,CUST-023,Fatima Ansari,0379-2432728,fatima.ansari23@gmail.com,Store,Smartphone 5G,Electronics,Lahore,1,51723,51723
+S-0613,2026-05-18,ORD-202605-0408,CUST-088,Saad Malik,0330-2086789,saad.malik88@gmail.com,Online,Winter Shawl,Clothing,Rawalpindi,1,2557,2557
+S-0614,2026-05-18,ORD-202605-0410,CUST-139,Hassan Abbasi,0331-1871234,hassan.abbasi139@gmail.com,Online,Hair Oil,Beauty & Care,Multan,2,1037,2074
+S-0615,2026-05-19,ORD-202605-0360,CUST-393,Fatima Warraich,0343-4317198,fatima.warraich393@gmail.com,Store,Basmati Rice 5kg,Groceries,Lahore,1,1500,1500
+S-0616,2026-05-19,ORD-202605-0410,CUST-139,Hassan Abbasi,0331-1871234,hassan.abbasi139@gmail.com,Online,Men Kurta,Clothing,Multan,2,3680,7360
+S-0617,2026-05-20,ORD-202605-0329,CUST-233,Nadia Abbasi,0347-1752006,nadia.abbasi233@gmail.com,Store,Shampoo 1L,beauty & care,Faisalabad,1,1215,1215
+S-0618,2026-05-20,ORD-202605-0350,CUST-159,Nadia Raza,0396-8528008,nadia.raza159@gmail.com,Store,Smartphone 5G,Electronics,Multan,1,52866,52866
+S-0619,2026-05-20,ORD-202605-0364,CUST-249,Amna Ahmed,0357-8620013,amna.ahmed249@gmail.com,Store,Kids Suit,Clothing,Multan,1,2181,2181
+S-0620,2026-05-20,ORD-202605-0402,CUST-238,Rabia Ali,0325-3488283,rabia.ali238@gmail.com,Online,Curtain Set,Home & Kitchen,Faisalabad,2,5698,11396
+S-0621,2026-05-21,ORD-202605-0336,CUST-377,Sana Ansari,0341-5607655,sana.ansari377@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Rawalpindi,1,12391,12391
+S-0622,2026-05-21,ORD-202605-0372,CUST-074,Noor Ahmed,0338-5886132,ayesha@gmail,Store,Microwave Oven,Electronics,Multan,1,23004,23004
+S-0623,2026-05-21,ORD-202605-0376,CUST-288,Rabia Malik,0317-2233725,rabia.malik288@gmail.com,Store,Formal Shirt,Clothing,Multan,1,2628,2628
+S-0624,2026-05-21,ORD-202605-0392,CUST-137,Hamza Butt,0323-7364399,hamza.butt137@gmail.com,Online,Face Cream,Beauty & Care,Multan,1,1918,1918
+S-0625,2026-05-21,ORD-202605-0404,CUST-331, Talha Butt,0382-5475416,talha.butt331@gmail.com,WhatsApp,Shampoo 1L,Beauty & Care,Multan,2,1244,2488
+S-0626,2026-05-22,ORD-202605-0355,CUST-075,Sana Ahmed,+92 350 4152136,sana.ahmed75@gmail.com,Store,Shampoo 1L,Beauty & Care,Lahore,2,1252,2504
+S-0627,2026-05-22,ORD-202605-0365,CUST-158, Ahmed Ansari ,0330-8803159,ahmed.ansari158@gmail.com,Online,Microwave Oven,Electronics,Multan,1,23282,23282
+S-0628,2026-05-22,ORD-202605-0369,CUST-143,Danish Abbasi,0379-3538360,ali.gmail.com,Online,Cooking Oil 5L,Groceries,Faisalabad,1,3152,3152
+S-0629,2026-05-22,ORD-202605-0406,CUST-023,Fatima Ansari,0379 2432728,fatima.ansari23@gmail.com,Store,Microwave Oven,Electronics,Lahore,1,25721,25721
+S-0630,2026-05-23,ORD-202605-0326,CUST-262,Danish Khan,0347-5537231,danish.khan262@gmail.com,Store,Shampoo 1L,Beauty & Care,Karachi,2,1077,2154
+S-0631,2026-05-23,ORD-202605-0345,CUST-354,Nadia Sheikh,0310-2969028,nadia.sheikh354@gmail.com,Store,Face Cream,Beauty & Care,Lahore,3,1949,5847
+S-0632,2026-05-23,ORD-202605-0350,CUST-159,Nadia Raza,0396-8528008,nadia.raza159@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Multan,1,9054,9054
+S-0633,2026-05-23,ORD-202605-0371,CUST-396,Usman Hussain,0360-2961892,usman.hussain396@gmail.com,Store,Formal Shirt,Clothing,Lahore,1,2714,2714
+S-0634,2026-05-23,ORD-202605-0377,CUST-140,Danish Khan,0319-8245986,danish.khan140@gmail.com,Online,AIR COOLER,Electronics,Multan,1,17929,17929
+S-0635,2026-05-23,ORD-202605-0385,CUST-254,Rizwan Warraich,0384-7866298,rizwan.warraich254@gmail.com,Online,LED TV 43in,Electronics,Karachi,1,42666,42666
+S-0636,2026-05-24,ORD-202605-0346,CUST-113,Ayesha Chaudhry,0327-6273381,ayesha.chaudhry113@gmail.com,WhatsApp,Non-stick Cookware Set,Home & Kitchen ,Karachi,1,9746,9746
+S-0637,2026-05-24,ORD-202605-0391,CUST-265,Imran Sheikh,0397-4405726,imran.sheikh265@gmail.com,Online,Tea 500g,Groceries,Karachi,2,653,1306
+S-0638,2026-05-24,ORD-202605-0402,CUST-238,Rabia Ali,0325-3488283,rabia.ali238@gmail.com,Online,Sofa Cover Set,Home & Kitchen,FAISALABAD,2,4332,8664
+S-0639,2026-05-25,ORD-202605-0350,CUST-159,Nadia Raza,0396-8528008,nadia.raza159@gmail.com,Store,Tea 500g,Groceries,Multan,2,633,1266
+S-0640,2026-05-25,ORD-202605-0352,CUST-241,Shahid Abbasi,0357-5745047,shahid.abbasi241@gmail.com,Store,Kids Suit,Clothing,Multan,2 pcs,1982,3964
+S-0641,2026-05-25,ORD-202605-0384,CUST-071,Imran Abbasi,0361-6522024,imran.abbasi71@gmail.com,Online,Men Kurta,Clothing,Multan,1,3246,3246
+S-0642,2026-05-25,ORD-202605-0399,CUST-186,Ali Qureshi,0352-2854917,ali.qureshi186@gmail.com,Online,Kurti 2pc,Clothing,Rawalpindi,2,3926,7852
+S-0643,2026-05-26,ORD-202605-0345,CUST-354,Nadia Sheikh,0310-2969028,nadia.sheikh354@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Lahore,1,9529,9529
+S-0644,2026-05-26,ORD-202605-0347,CUST-356,Hamza Siddiqui,0323-7555193,hamza.siddiqui356@gmail.com,Store,Pressure Cooker,Home & Kitchen,Rawalpindi,2,6417,12834
+S-0645,2026-05-26,ORD-202605-0348,CUST-165,Shahid Awan,0342-3996224,shahid.awan165@gmail.com,WhatsApp,Face Cream,Beauty & Care,Multan,,1895,
+S-0646,2026-05-26,ORD-202605-0352,CUST-241,Shahid Abbasi,0357-5745047,shahid.abbasi241@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,2,3052,6104
+S-0647,26 May 2026,ORD-202605-0358,CUST-167,Bilal Raza,0371-4802039,bilal.raza167@gmail.com,Store,Tea 500g,Groceries,Faisalabad,2,745,1490
+S-0648,2026-05-26,ORD-202605-0372,CUST-074,Noor Ahmed,0338-5886132,noor.ahmed74@gmail.com,Store,Atta 10kg,Groceries,Multan,1,1226,1226
+S-0649,26 May 2026,ORD-202605-0375,CUST-176,Hamza Ansari,0372-6850074,hamza.ansari176@gmail.com,Online,Atta 10kg,Groceries,Multan,1,1135,1135
+S-0650,2026-05-26,ORD-202605-0385,CUST-254,Rizwan Warraich,0384-7866298,rizwan.warraich254@gmail.com,Online,Basmati Rice 5kg,Groceries,Karachi,1,1614,1614
+S-0651,2026-05-26,ORD-202605-0398,CUST-168,Zainab Awan,0396-3032152,zainab.awan168@gmail.com,Online,Shampoo 1L,Beauty & Care,Multan,3 pcs,1178,3534
+S-0652,2026-05-26,ORD-202605-0412,CUST-116,Noor Ahmed,0335-9518602,noor.ahmed116@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen ,Faisalabad,1,9182,9182
+S-0653,2026-05-28,ORD-202605-0393,CUST-399,Ali Gill,0364-3376403,ali.gill399@gmail.com,Online,Formal Shirt,Clothing,Rawalpindi,2,2882,5764
+S-0654,2026-05-28,ORD-202605-0409,CUST-378,Noor Butt,0354-2228566,noor.butt378@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Lahore,1,9595,9595
+S-0655,2026-05-29,ORD-202605-0339,CUST-188,Saad Hussain,0350-7988453,saad.hussain188@gmail.com,Store,Curtain Set,Home & Kitchen,Multan,1,4942,4942
+S-0656,2026-05-29,ORD-202605-0342,CUST-082,Fatima Ahmed,0352-1288404,fatima.ahmed82@gmail.com,Store,Smartphone 5G,Electronics,Multan,,54969,
+S-0657,2026-05-29,ORD-202605-0351,CUST-113,Ayesha Chaudhry,0327-6273381,ayesha.chaudhry113@gmail.com,Store,Ghee 5kg,Groceries,Karachi,2,3681,7362
+S-0658,2026-05-29,ORD-202605-0389,CUST-243,Ayesha Siddiqui,0367-7230217,ayesha.siddiqui243@gmail.com,Online,Ceiling Fan,Electronics,Multan,2,9825,"19,650"
+S-0659,2026-05-30,ORD-202605-0343,CUST-303,Nadia Hussain,0383 2175942,nadia.hussain303@gmail.com,WhatsApp,Curtain Set,Home & Kitchen,Lahore,2,5193,10386
+S-0660,2026-05-30,ORD-202605-0344,CUST-030,Shahid Ali,0376-5130159,shahid.ali30@gmail.com,Store,Men Kurta,Clothing,Faisalabad,1,3571,3571
+S-0661,2026-05-30,ORD-202605-0387,CUST-275,Usman Chaudhry,0386-2458720,usman.chaudhry275@gmail.com,Online,Sugar 5kg,Groceries,Multan,3,704,2112
+S-0662,2026-05-30,ORD-202605-0407,CUST-170,Amna Khan,0318-9166037,amna.khan170@gmail.com,Online,Ghee 5kg,Groceries,Multan,2,3462,6924
+S-0663,2026-05-31,ORD-202605-0331,CUST-020,Shahid Malik,0399-7538728,shahid.malik20@gmail.com,Online,Men Kurta,Clothing,Rawalpindi,2 pcs,3644,7288
+S-0664,2026-05-31,ORD-202605-0353,CUST-328,Shahid Abbasi,0382-5856237,shahid.abbasi328@gmail.com,Store,LED TV 43in,Electronics,Multan,1,47642,47642
+S-0665,2026-05-31,ORD-202605-0362,CUST-164,Saad Abbasi,0317-3600649,saad.abbasi164@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Rawalpindi,1,12435,12435
+S-0666,2026-05-31,ORD-202605-0368,CUST-347,Faisal Ansari,0352-1731836,faisal.ansari347@gmail.com,Store,Shampoo 1L,Beauty & Care,Lahore,2,1113,2226
+S-0667,2026-06-01,ORD-202606-0431,CUST-019,Imran Qureshi,0379-8415013,imran.qureshi19@gmail.com,WhatsApp,Pressure Cooker,Home & Kitchen,Faisalabad,1,7390,7390
+S-0668,2026-06-01,ORD-202606-0438,CUST-346,Shahid Siddiqui,0332-1074696,shahid.siddiqui346@gmail.com,Store,Air Cooler,Electronics,Multan,1,20079,20079
+S-0669,2026-06-02,ORD-202606-0424,CUST-302,Nadia Ali,0312-5672464,nadia.ali302@gmail.com,WhatsApp,Ceiling Fan,Electronics,Multan,2,10054,20108
+S-0670,2026-06-02,ORD-202606-0451,CUST-399,Ali Gill,0364-3376403,ali.gill399@gmail.com,WhatsApp,Dinner Set 32pc,Home & Kitchen,Rawalpindi,2,11660,23320
+S-0671,2026-06-02,ORD-202606-0456,CUST-192,Ali Hussain,0347-3242538,ali.hussain192@gmail.com,Store,Shampoo 1L,Beauty & Care,Multan,1,1135,1135
+S-0672,2026-06-02,ORD-202606-0463,CUST-171,Bilal Butt,0321-2404582,bilal.butt171@gmail.com,Store,Perfume 100ml,Beauty & Care,Multan,2,4505,9010
+S-0673,2026-06-02,ORD-202606-0486,CUST-340,Omar Gill,0331-4159136,omar.gill340@gmail.com,WhatsApp,Formal Shirt,Clothing,Karachi,2,2741,5482
+S-0674,2026-06-03,ORD-202606-0416,CUST-227,Fatima Malik,0335-5674786,fatima.malik227@gmail.com,Store,Hair Oil,Beauty & Care,Karachi,1 pcs,1009,1009
+S-0675,2026-06-03,ORD-202606-0422,CUST-286,Maryam Ahmed,0394-8261718,maryam.ahmed286@gmail.com,Store,Perfume 100ml,Beauty & Care,Rawalpindi,2,4569,9138
+S-0676,2026-06-03,ORD-202606-0435,CUST-121,Rizwan Siddiqui,0396-4564942,rizwan.siddiqui121@gmail.com,Store,Atta 10kg,Groceries,Rawalpindi,3,1230,3690
+S-0677,2026-06-03,ORD-202606-0444,CUST-400,Sana Ali,0342-1758356,sana.ali400@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,1,3169,3169
+S-0678,2026-06-03,ORD-202606-0466,CUST-321,Fatima Warraich,0365-2043418,fatima.warraich321@gmail.com,Store,Smartphone 5G,Electronics,Lahore,1,51314,"51,314"
+S-0679,2026-06-03,ORD-202606-0473,CUST-334,Bilal Ali,0324-6708056,bilal.ali334@gmail.com,Store,Ceiling Fan,Electronics,Faisalabad,2,8974,17948
+S-0680,2026-06-04,ORD-202606-0421,CUST-079,Mahnoor Butt,0337-2772508,mahnoor.butt79@gmail.com,Store,Men Kurta,Clothing,Multan,2,3160,6320
+S-0681,2026-06-04,ORD-202606-0425,CUST-009,Khadija Ahmed,0396-3181157,khadija.ahmed9@gmail.com,Online,Formal Shirt,Clothing,Lahore,2,2764,5528
+S-0682,2026-06-04,ORD-202606-0427,CUST-116,Noor Ahmed,0335-9518602,noor.ahmed116@gmail.com,Online,Sofa Cover Set,Home and Kitchen,Faisalabad,1,4714,4714
+S-0683,2026-06-04,ORD-202606-0440,CUST-228,Maryam Butt ,0385-6996528,maryam.butt228@gmail.com,Online,Men Kurta,Clothing,Faisalabad,1,3255,3255
+S-0684,2026-06-04,ORD-202606-0452,CUST-257,Danish Ansari,0311-9480571,danish.ansari257@gmail.com,Online,Air Cooler,Electronics,Lahore,1,19703,19703
+S-0685,2026-06-04,ORD-202606-0462,CUST-174,Faisal Awan,0327-6762128,faisal.awan174@gmail.com,Online,Shampoo 1L,Beauty & Care,Multan,2,1251,2502
+S-0686,2026-06-04,ORD-202606-0475,CUST-171,Bilal Butt,0321-2404582,bilal.butt171@gmail.com,WhatsApp,Ghee 5 KG,Groceries,Multan,1,3224,3224
+S-0687,2026-06-04,ORD-202606-0484,CUST-296,Mahnoor Khan,0344-9419194,mahnoor.khan296@gmail.com,Online,Microwave Oven,Electronics,Multan,1,23955,23955
+S-0688,2026-06-04,ORD-202606-0485,CUST-323,Mehwish Ahmed,0393-5126318,mehwish.ahmed323@gmail.com,Store,Curtain Set,Home & Kitchen,Faisalabad,1,5338,5338
+S-0689,2026-06-05,ORD-202606-0418,CUST-044,Imran Malik,0337-6617389,imran.malik44@gmail.com,Online,Perfume 100ml,Beauty & Care,Rawalpindi,2,3953,7906
+S-0690,2026-06-05,ORD-202606-0421,CUST-079,Mahnoor Butt,0337-2772508,mahnoor.butt79@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,2,2780,5560
+S-0691,2026-06-05,ORD-202606-0432,CUST-226,Sana Awan,0317-1161915,sana.awan226@gmail.com,Online,Face  Cream,Beauty & Care,Faisalabad,3,1949,5847
+S-0692,2026-06-05,ORD-202606-0443,CUST-057,Waqas Abbasi,0386-7224713,waqas.abbasi57@gmail.com,Online,Cooking Oil 5L,Groceries,Multan,2,2723,5446
+S-0693,2026-06-05,ORD-202606-0454,CUST-057,Waqas Abbasi,0386-7224713,waqas.abbasi57@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Multan,2,8649,17298
+S-0694,2026-06-05,ORD-202606-0456,CUST-192,Ali Hussain,0347-3242538,ali.hussain192@gmail.com,Store,Perfume 100ml,Beauty & Care,Multan,-1,4268,-4268
+S-0695,2026-06-05,ORD-202606-0474,CUST-147,Shahid Sheikh,0320-6319235,shahid.sheikh147@gmail.com,Store,Kurti 2pc,clothing,Multan,2,3556,7112
+S-0696,2026-06-06,ORD-202606-0468,CUST-336,Talha Siddiqui,0367-9788873,talha.siddiqui336@gmail.com,WhatsApp,Men Kurta,Clothing,Rawalpindi,2,3187,6374
+S-0697,2026-06-06,ORD-202606-0479,CUST-256,Fatima Siddiqui,0379-9807501,fatima.siddiqui256@gmail.com,Store,Sugar 5kg,Groceries,Multan,1,638,638
+S-0698,2026-06-06,ORD-202606-0481,CUST-225,Noor Abbasi,0318-6201636,noor.abbasi225@gmail.com,Store,Men Kurta,Clothing,Multan,1,3313,3313
+S-0699,2026-06-06,ORD-202606-0491,CUST-150,Fatima Sheikh,0359-6978415,fatima.sheikh150@gmail.com,Online,Ceiling Fan,Electronics,Multan,1,8522,8522
+S-0700,2026-06-07,ORD-202606-0414,CUST-096,Nadia Awan,03521275477,nadia.awan96@gmail.com,WhatsApp,Shampoo 1L,Beauty & Care,Rawalpindi,2,1228,2456
+S-0701,2026-06-07,ORD-202606-0469,CUST-207,Waqas Ahmed,0318-4994910,waqas.ahmed207@gmail.com,Online,Cooking Oil 5L,Groceries,Multan,1,3151,3151
+S-0702,2026-06-08,ORD-202606-0414,CUST-096,Nadia Awan,0352-1275477,nadia.awan96@gmail.com,WhatsApp,Ceiling Fan,Electronics,Rawalpindi,2,8743,17486
+S-0703,2026-06-08,ORD-202606-0447,CUST-394,Zainab Ali,0372-8579767,zainab.ali394@gmail.com,Store,Face Cream,Beauty & Care,Multan,3,1787,5361
+S-0704,2026-06-08,ORD-202606-0460,CUST-077,Khadija Hussain,0335-3188907,khadija.hussain77@gmail.com,Online,Perfume 100ml,Beauty & Care,RAWALPINDI,1,4580,4580
+S-0705,2026-06-08,ORD-202606-0462,CUST-174,Faisal Awan,0327-6762128,faisal.awan174@gmail.com,Online,Tea 500g,Groceries,Multan,1,643,643
+S-0706,2026-06-08,ORD-202606-0473,CUST-334,Bilal Ali,0324-6708056,bilal.ali334@gmail.com,Store,Kurti 2pc,Clothing,Faisalabad,1,4017,4017
+S-0707,2026-06-09,ORD-202606-0421,CUST-079,Mahnoor Butt,0337-2772508,mahnoor.butt79@gmail.com,Store,Air Cooler,Electronics,Multan,1,19395,19395
+S-0708,09 Jun 2026,ORD-202606-0434,CUST-269,Hassan Gill,0389-9133628,hassan.gill269@gmail.com,Online,Curtain Set,Home & Kitchen,Multan,1,5395,5395
+S-0709,2026-06-09,ORD-202606-0449,CUST-250,Ayesha Ansari,0392-4000660,ayesha.ansari250@gmail.com,Store,Face Cream,Beauty & Care,Multan,1,1914,1914
+S-0710,2026-06-09,ORD-202606-0450,CUST-167,Bilal Raza,0371-4802039,bilal.raza167@gmail.com,Store,Perfume 100ml,Beauty & Care,Faisalabad,2 pcs,4046,8092
+S-0711,2026-06-09,ORD-202606-0459,CUST-388,Khadija Sheikh,0381-9001150,khadija.sheikh388@gmail.com,Online,Non-stick Cookware Set,Home & Kitchen,Multan,1,8274,8274
+S-0712,2026-06-09,ORD-202606-0461,CUST-263,Hira Khan,0367-2646149,hira.khan263@gmail.com,Store,Kids Suit,Clothing,Lahore,-2,2044,-4088
+S-0713,2026-06-09,ORD-202606-0462,CUST-174,Faisal Awan,0327-6762128,faisal.awan174@gmail.com,Online,Sofa Cover Set,Home & Kitchen,Multan,2,4980,9960
+S-0714,2026-06-09,ORD-202606-0485,CUST-323,Mehwish Ahmed,0393-5126318,mehwish.ahmed323@gmail.com,Store,Hair Oil,Beauty & Care,Faisalabad,3,959,2877
+S-0715,2026-06-10,ORD-202606-0415,CUST-313,Khadija Siddiqui,0351-3172638,khadija.siddiqui313@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Rawalpindi,1,13628,13628
+S-0716,10/06/2026,ORD-202606-0446,CUST-091,Hira Butt,0312-4532147,hira.butt91@gmail.com,WhatsApp,Cooking Oil 5L,Groceries,Multan,2,2833,5666
+S-0717,2026-06-10,ORD-202606-0457,CUST-091,Hira Butt,0312-4532147,hira.butt91@gmail.com,Store,Curtain Set,Home & Kitchen,Multan,1,5625,5625
+S-0718,2026-06-11,ORD-202606-0418,CUST-044,Imran Malik,0337-6617389,imran.malik44@gmail.com,Online,Ghee 5kg,Groceries,Rawalpindi,2,3631,7262
+S-0719,2026-06-11,ORD-202606-0466,CUST-321,Fatima Warraich,0365-2043418,fatima.warraich321@gmail.com,Store,Men Kurta,Clothing,Lahore,1,3621,3621
+S-0720,2026-06-11,ORD-202606-0470,CUST-092,Fatima Raza,0375-8691556,fatima.raza92@gmail.com,Store,Men Kurta,Clothing,Multan,1,3704,3704
+S-0721,2026-06-13,ORD-202606-0413,CUST-156,Noor Gill,0312-1079400,noor.gill156@gmail.com,Store,Ghee 5kg,Groceries,Multan,1,3139,3139
+S-0722,2026-06-13,ORD-202606-0433,CUST-166,Maryam Qureshi,0331-4385991,maryam.qureshi166@gmail.com,WhatsApp,Face Cream,Beauty & Care,Lahore,3,1948,5844
+S-0723,2026-06-13,ORD-202606-0477,CUST-389,Zainab Abbasi,0339-7223571,zainab.abbasi389@gmail.com,Store,NON-STICK COOKWARE SET,Home & Kitchen,Lahore,1,8527,8527
+S-0724,2026-06-14,ORD-202606-0441,CUST-160,Rizwan Malik,0331-8998251,rizwan.malik160@gmail.com,Store,Curtain Set,Home & Kitchen ,Multan,1,5678,5678
+S-0725,2026-06-14,ORD-202606-0448,CUST-065,Khadija Chaudhry,0388-6241047,khadija.chaudhry65@gmail.com,Store,PRESSURE COOKER,Home & Kitchen,Karachi,1,7356,7356
+S-0726,2026-06-14,ORD-202606-0465,CUST-129,Waqas Sheikh,0313-3947185,waqas.sheikh129@gmail.com,Store,Atta 10kg,Groceries,Multan ,1,1082,1082
+S-0727,2026-06-14,ORD-202606-0476,CUST-196,Mehwish Butt,0380-5220873,mehwish.butt196@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Lahore,1,8882,8882
+S-0728,2026-06-15,ORD-202606-0464,CUST-231,Usman Warraich,0350-4478158,usman.warraich231@gmail.com,Online,Atta  10kg,Groceries,Multan,1,1103,1103
+S-0729,2026-06-16,ORD-202606-0413,CUST-156,Noor Gill,0312-1079400,noor.gill156@gmail.com,Store,Microwave Oven,Electronics,Multan,1,22572,22572
+S-0730,2026-06-16,ORD-202606-0437,CUST-369,Amna Ansari,0343-4763978,amna.ansari369@gmail.com,WhatsApp,Men Kurta,Clothing,Multan,2,3164,6328
+S-0731,2026-06-16,ORD-202606-0449,CUST-250,Ayesha Ansari,0392-4000660,ayesha.ansari250@gmail.com,Store,Air Cooler,Electronics,Multan,1,18289,18289
+S-0732,2026-06-16,ORD-202606-0455,CUST-375,Danish Siddiqui,0362-6029121,danish.siddiqui375@gmail.com,Online,Non-stick Cookware Set,home & kitchen,Lahore,2,8789,17578
+S-0733,2026-06-16,ORD-202606-0459,CUST-388,Khadija Sheikh,0381-9001150,khadija.sheikh388@gmail.com,Online,Pressure Cooker,Home & Kitchen,Multan,1,7251,7251
+S-0734,2026-06-16,ORD-202606-0476,CUST-196,Mehwish Butt,0380-5220873,mehwish.butt196@gmail.com,Store,Face Cream,Beauty & Care,Lahore,2,1778,3556
+S-0735,2026-06-16,ORD-202606-0477,CUST-389,Zainab Abbasi,0339-7223571,zainab.abbasi389@gmail.com,Store,Curtain Set,Home & Kitchen,Lahore,-1,5510,-5510
+S-0736,2026-06-16,ORD-202606-0488,CUST-395,Maryam Ali,0357-4542514,maryam.ali395@gmail.com,Store,Curtain Set,Home & Kitchen,Lahore,1,5080,5080
+S-0737,2026-06-17,ORD-202606-0418,CUST-044,Imran Malik,0337-6617389,imran.malik44@gmail.com,Online,Kids Suit,Clothing,Rawalpindi,1,2113,2113
+S-0738,2026-06-17,ORD-202606-0468,CUST-336,Talha Siddiqui,0367-9788873,talha.siddiqui336@gmail.com,WhatsApp,Air Cooler,Electronics,Rawalpindi,1,18260,18260
+S-0739,2026-06-18,ORD-202606-0419,CUST-018,Ahmed Awan,0374-3772755,ahmed.awan18@gmail.com,Store,Air Cooler,Electronics,Rawalpindi,1,18712,18712
+S-0740,2026-06-18,ORD-202606-0446,CUST-091,Hira Butt,0312-4532147,hira.butt91@gmail.com,WhatsApp,Air Cooler,Electronics,Multan,1,17662,17662
+S-0741,2026-06-18,ORD-202606-0458,CUST-094,Imran Khan,0399-7300454,imran.khan94@gmail.com,Store,Shampoo 1L,Beauty & Care,Lahore,2,1186,2372
+S-0742,2026-06-18,ORD-202606-0469,CUST-207,Waqas Ahmed,0318-4994910,waqas.ahmed207@gmail.com,Online,Smartphone 5G,Electronics,Multan,1,53474,53474
+S-0743,2026-06-18,ORD-202606-0470,CUST-092,Fatima Raza ,0375-8691556,fatima.raza92@gmail.com,Store,Shampoo 1L,Beauty & Care,Multan,2,1174,2348
+S-0744,2026-06-18,ORD-202606-0471,CUST-275,Usman Chaudhry,0386-2458720,,Store,Perfume 100ml,Beauty & Care,Multan,1,4104,4104
+S-0745,2026-06-19,ORD-202606-0487,CUST-041,Ahmed Hussain,0327.8811021,ahmed.hussain41@gmail.com,Online,Kurti 2pc,Clothing,Lahore,2,3991,7982
+S-0746,2026-06-20,ORD-202606-0420,CUST-093,Fatima Khan,0387-8095614,fatima.khan93@gmail.com,Online,Basmati Rice 5kg,groceries,Multan,1,1452,1452
+S-0747,2026-06-20,ORD-202606-0430,CUST-214,Hamza Ahmed ,0347-1126789,hamza.ahmed214@gmail.com,WhatsApp,Kurti 2pc,Clothing,Multan,1,3818,3818
+S-0748,2026-06-20,ORD-202606-0439,CUST-023,Fatima Ansari,0379-2432728,fatima.ansari23@gmail.com,WhatsApp,Hair Oil,Beauty & Care,Lahore,2,1003,2006
+S-0749,2026-06-20,ORD-202606-0442,CUST-170,Amna Khan,0318-9166037,amna.khan170@gmail.com,Store,LED  TV  43in,Electronics,Multan,1,50046,50046
+S-0750,2026-06-20,ORD-202606-0463,CUST-171,Bilal Butt,0321-2404582,bilal.butt171@gmail.com,Store,Air Cooler,Electronics,Multan,1,18483,18483
+S-0751,2026-06-20,ORD-202606-0478,CUST-124,Bilal Hussain,0325-9325436,bilal.hussain124@gmail.com,Online,Hair Oil,Beauty & Care,Rawalpindi,1,1023,1023
+S-0752,2026-06-20,ORD-202606-0479,CUST-256,Fatima Siddiqui,0379-9807501,fatima.siddiqui256@gmail.com,Store,Pressure Cooker,Home & Kitchen,Multan,2,7315,14630
+S-0753,2026-06-20,ORD-202606-0492,CUST-104,Usman Qureshi,0366-4094066,usman.qureshi104@gmail.com,Online,Face Cream,Beauty & Care,Lahore,1,1753,1753
+S-0754,2026-06-21,ORD-202606-0428,CUST-035,Amna Ansari,0363.5437774,amna.ansari35@gmail.com,Online,Microwave Oven,Electronics,Multan,1,24678,24678
+S-0755,2026-06-21,ORD-202606-0488,CUST-395,Maryam Ali,0357-4542514,maryam.ali395@gmail.com,Store,LED TV 43in,Electronics,Lahore,1,42601,42601
+S-0756,2026-06-22,ORD-202606-0417,CUST-005,Ahmed Ali,0373-7283860,ahmed.ali5@gmail.com,Online,Hair Oil,Beauty & Care,Faisalabad,3 pcs,894,2682
+S-0757,2026-06-22,ORD-202606-0423,CUST-280,Hamza Ansari,0399-4863846,hamza.ansari280@gmail.com,Online,Smartphone 5G,Electronics,Lahore,1,55306,55306
+S-0758,2026-06-22,ORD-202606-0441,CUST-160,Rizwan Malik,0331-8998251,rizwan.malik160@gmail.com,Store,Microwave Oven,electronics,Multan,1,25217,25217
+S-0759,2026-06-22,ORD-202606-0456,CUST-192,Ali Hussain,0347-3242538,ali.hussain192@gmail.com,Store,LED TV 43 IN,Electronics,Multan,1,47549,47549
+S-0760,2026-06-23,ORD-202606-0425,CUST-009,Khadija Ahmed,0396-3181157,khadija.ahmed9@gmail.com,Online,Perfume 100ml,Beauty & Care,Lahore,2,4409,8818
+S-0761,2026-06-23,ORD-202606-0469,CUST-207,Waqas Ahmed,0318-4994910,waqas.ahmed207@gmail.com,Online,LED TV 43in,Electronics,Multan,1,47151,47151
+S-0762,2026-06-23,ORD-202606-0470,CUST-092,Fatima Raza,0375-8691556,fatima.raza92@gmail.com,Store,FACE CREAM,Beauty & Care,Multan,3,1945,5835
+S-0763,2026-06-23,ORD-202606-0482,CUST-335,Sara Siddiqui,0341-6390109,sara.siddiqui335@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Faisalabad,2,11520,23040
+S-0764,2026-06-23,ORD-202606-0486,CUST-340,Omar Gill,0331-4159136,omar.gill340@gmail.com,WhatsApp,Basmati Rice 5kg,Groceries,Karachi,1,1503,1503
+S-0765,2026-06-23,ORD-202606-0491,CUST-150,Fatima Sheikh,0359-6978415,fatima.sheikh150@gmail.com,Online,LED TV 43in,Electronics,Multan,-2,47834,-95668
+S-0766,2026-06-23,ORD-202606-0493,CUST-001,Imran Siddiqui ,0326-6712102,imran.siddiqui1@gmail.com,Store,LED TV 43in,Electronics,Rawalpindi,1,47950,47950
+S-0767,2026-06-24,ORD-202606-0429,CUST-341,Hira Awan,0379-3901875,hira.awan341@gmail.com,Store,Formal Shirt,Clothing,Faisalabad,1,3076,3076
+S-0768,2026-06-24,ORD-202606-0436,CUST-179,Ahmed Malik,0326-9001800,ahmed.malik179@gmail.com,Store,Formal Shirt,Clothing,Multan,2,2998,5996
+S-0769,24 Jun 2026,ORD-202606-0446,CUST-091,Hira Butt,0312-4532147,hira.butt91@gmail.com,WhatsApp,Sugar 5kg,Groceries,Multan,3,608,1824
+S-0770,2026-06-24,ORD-202606-0460,CUST-077,Khadija Hussain,0335 3188907,khadija.hussain77@gmail.com,Online,Tea 500g,Groceries,Rawalpindi,3,645,1935
+S-0771,2026-06-24,ORD-202606-0468,CUST-336,Talha Siddiqui,0367-9788873,talha.siddiqui336@gmail.com,WhatsApp,Pressure Cooker,Home & Kitchen,Rawalpindi,1,6942,6942
+S-0772,2026-06-24,ORD-202606-0483,CUST-350,Arslan Butt,0359-4927794,arslan.butt350@gmail.com,Store,Pressure Cooker,Home & Kitchen,Multan,1,6385,6385
+S-0773,2026-06-25,ORD-202606-0441,CUST-160,Rizwan Malik,0331-8998251,rizwan.malik160@gmail.com,Store,Ceiling Fan,Electronics,Multan,2,10106,20212
+S-0774,2026-06-25,ORD-202606-0464,CUST-231,Usman Warraich,0350-4478158,usman.warraich231@gmail.com,Online,Tea 500g,Groceries,Multan,1,729,729
+S-0775,2026-06-25,ORD-202606-0487,CUST-041,Ahmed Hussain,0327-8811021,ahmed.hussain41@gmail.com,Online,Air Cooler,Electronics,Lahore,1,20110,20110
+S-0776,2026-06-26,ORD-202606-0427,CUST-116,Noor Ahmed,0335-9518602,noor.ahmed116@gmail.com,Online,Ceiling Fan,Electronics,FAISALABAD,2,9930,19860
+S-0777,2026-06-26,ORD-202606-0437,CUST-369,Amna Ansari,0343-4763978,amna.ansari369@gmail.com,WhatsApp,Pressure Cooker,Home & Kitchen,Multan,2,6439,12878
+S-0778,2026-06-26,ORD-202606-0485,CUST-323,Mehwish Ahmed,0393-5126318,mehwish.ahmed323@gmail.com,Store,Atta 10kg,Groceries,Faisalabad,3,1134,3402
+S-0779,2026-06-27,ORD-202606-0447,CUST-394,Zainab Ali,0372-8579767,zainab.ali394@gmail.com,Store,Tea 500g,Groceries,Multan,1,686,686
+S-0780,2026-06-27,ORD-202606-0453,CUST-246,Omar Raza,0391-4179607,omar.raza246@gmail.com,Store,Ghee 5kg,Groceries,Multan,1,3187,3187
+S-0781,2026-06-27,ORD-202606-0457,CUST-091,Hira Butt,0312-4532147,hira.butt91@gmail.com,Store,Pressure Cooker,Home & Kitchen,Multan,2,7167,14334
+S-0782,2026-06-27,ORD-202606-0472,CUST-116,Noor Ahmed,0335-9518602,noor.ahmed116@gmail.com,Store,Cooking Oil 5L,Groceries,Faisalabad,2,3190,"6,380"
+S-0783,2026-06-27,ORD-202606-0479,CUST-256,Fatima Siddiqui,0379-9807501,fatima.siddiqui256@gmail.com,Store,GHEE 5KG,Groceries,Multan,2,3262,6524
+S-0784,2026-06-27,ORD-202606-0481,CUST-225,Noor Abbasi,0318-6201636,noor.abbasi225@gmail.com,Store,Smartphone 5G,Electronics,Multan,1,56350,56350
+S-0785,2026-06-27,ORD-202606-0488,CUST-395,Maryam Ali,0357-4542514,maryam.ali395@gmail.com,Store,hair oil,Beauty & Care,Lahore,2,915,1830
+S-0786,2026-06-28,ORD-202606-0426,CUST-017,Hassan Khan,0326-9144090,hassan.khan17@gmail.com,Store,Ghee 5kg,Groceries,Lahore,2,3198,6396
+S-0787,2026-06-28,ORD-202606-0450,CUST-167,Bilal Raza,0371-4802039,bilal.raza167@gmail.com,Store,Atta 10kg,Groceries,Faisalabad,1,1080,1080
+S-0788,2026-06-28,ORD-202606-0453,CUST-246,Omar Raza,0391-4179607,omar.raza246@gmail.com,Store,Atta 10kg,Groceries,Multan,1,1243,1243
+S-0789,2026-06-28,ORD-202606-0458,CUST-094,Imran Khan,0399-7300454,imran.khan94@gmail.com,Store,Dinner Set 32pc,Home & Kitchen,Lahore,2,12189,"Rs. 24,378"
+S-0790,2026-06-28,ORD-202606-0467,CUST-382,Mehwish Abbasi,0311-7104790,mehwish.abbasi382@gmail.com,WhatsApp,Sofa  Cover  Set,Home & Kitchen,Multan,2,4408,8816
+S-0791,2026-06-28,ORD-202606-0483,CUST-350,Arslan Butt,0359-4927794,arslan.butt350@gmail.com,Store,Ghee 5kg,groceries,Multan,2,3389,6778
+S-0792,2026-06-28,ORD-202606-0489,CUST-176,Hamza Ansari,0372-6850074,hamza.ansari176@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,2,3173,6346
+S-0793,2026-06-29,ORD-202606-0431,CUST-019,Imran Qureshi,0379.8415013,imran.qureshi19@gmail.com,WhatsApp,Basmati Rice 5kg,Groceries,Faisalabad,2,1596,3192
+S-0794,2026-06-29,ORD-202606-0482,CUST-335,Sara Siddiqui,0341-6390109,sara.siddiqui335@gmail.com,Online,Cooking Oil 5L,Groceries,Faisalabad,1,2952,2952
+S-0795,2026-06-30,ORD-202606-0429,CUST-341,Hira Awan,0379-3901875,hira.awan341@gmail.com,Store,Ghee 5kg,Groceries,Faisalabad,2 pcs,3545,7090
+S-0796,2026-06-30,ORD-202606-0445,CUST-225,Noor Abbasi,0318-6201636,noor.abbasi225@gmail.com,WhatsApp,Dinner Set 32pc,Home & Kitchen,Multan,2,12257,24514
+S-0797,2026-06-30,ORD-202606-0448,CUST-065,Khadija Chaudhry,0388-6241047,khadija.chaudhry65@gmail.com,Store,Kurti 2pc,CLOTHING,Karachi,1,3872,3872
+S-0798,2026-06-30,ORD-202606-0474,CUST-147,Shahid Sheikh,0320-6319235,shahid.sheikh147@gmail.com,Store,Tea 500g,Groceries,Multan,2,733,1466
+S-0799,2026-06-30,ORD-202606-0480,CUST-303,Nadia Hussain,0383-2175942,nadia.hussain303@gmail.com,Online,Winter Shawl,Clothing,Lahore,1,2446,2446
+S-0800,2026-06-30,ORD-202606-0490,CUST-008,Bilal Abbasi,0356-2393502,bilal.abbasi8@gmail.com,Store,Perfume 100ml,Beauty & Care,Multan,2,4321,8642
+S-0590,2026-05-14,ORD-202605-0357,CUST-298,Rabia Ahmed,0383-6957331,rabia.ahmed298@gmail.com,Store,Shampoo 1L,Beauty & Care,Rawalpindi,2,1110,2220
+S-0016,2026-01-03,ORD-202601-0005,CUST-036,Shahid Sheikh,0357-7132690,shahid.sheikh36@gmail.com,Store,Sofa Cover Set,Home & Kitchen,Multan,2,4579,9158
+S-0196,2026-02-13,ORD-202602-0158,CUST-121,Rizwan Siddiqui,0396-4564942,rizwan.siddiqui121@gmail.com,Store,Tea 500g,Groceries,Rawalpindi,3,692,2076
+S-0092,2026-01-23,ORD-202601-0019,CUST-273,Faisal Qureshi,0386-5012582,faisal.qureshi273@gmail.com,Store,Shampoo 1L,Beauty & Care,Faisalabad,1,1085,1085
+S-0630,2026-05-23,ORD-202605-0326,CUST-262,Danish Khan,0347-5537231,danish.khan262@gmail.com,Store,Shampoo 1L,Beauty & Care,Karachi,2,1077,2154
+S-0661,2026-05-30,ORD-202605-0387,CUST-275,Usman Chaudhry,0386-2458720,usman.chaudhry275@gmail.com,Online,Sugar 5kg,Groceries,Multan,3,704,2112
+S-0692,2026-06-05,ORD-202606-0443,CUST-057,Waqas Abbasi,0386-7224713,waqas.abbasi57@gmail.com,Online,Cooking Oil 5L,Groceries,Multan,2,2723,5446
+S-0707,2026-06-09,ORD-202606-0421,CUST-079,Mahnoor Butt,0337-2772508,mahnoor.butt79@gmail.com,Store,Air Cooler,Electronics,Multan,1,19395,19395
+S-0131,2026-01-31,ORD-202601-0077,CUST-381,Ali Chaudhry,0359-6040957,ali.chaudhry381@gmail.com,Store,Hair Oil,Beauty & Care,Multan,2,885,1770
+S-0410,2026-04-04,ORD-202604-0313,CUST-233,Nadia Abbasi,0347-1752006,nadia.abbasi233@gmail.com,WhatsApp,Non-stick Cookware Set,Home & Kitchen,Faisalabad,2,8350,16700
+S-0087,2026-01-21,ORD-202601-0025,CUST-170,Amna Khan,0318-9166037,amna.khan170@gmail.com,WhatsApp,Microwave Oven,Electronics,Multan,1,25835,25835
+S-0602,2026-05-16,ORD-202605-0390,CUST-232,Hira Ahmed,0380-3509593,hira.ahmed232@gmail.com,Store,Kurti 2pc,Clothing,Faisalabad,2,3581,7162
+S-0578,2026-05-12,ORD-202605-0399,CUST-186,Ali Qureshi,0352-2854917,ali.qureshi186@gmail.com,Online,Dinner Set 32pc,Home & Kitchen,Rawalpindi,2,13352,26704
+S-0539,2026-05-02,ORD-202605-0358,CUST-167,Bilal Raza,0371-4802039,bilal.raza167@gmail.com,Store,Kids Suit,Clothing,Faisalabad,2,2149,4298
+S-0382,2026-03-27,ORD-202603-0165,CUST-229,Shahid Sheikh,0324-2973525,shahid.sheikh229@gmail.com,Store,Cooking Oil 5L,Groceries,Multan,1,2930,2930
+S-0210,2026-02-17,ORD-202602-0112,CUST-350,Arslan Butt,0359-4927794,arslan.butt350@gmail.com,Store,Formal Shirt,Clothing,Multan,1,3050,3050
+S-0774,2026-06-25,ORD-202606-0464,CUST-231,Usman Warraich,0350-4478158,usman.warraich231@gmail.com,Online,Tea 500g,Groceries,Multan,1,729,729
+S-0727,2026-06-14,ORD-202606-0476,CUST-196,Mehwish Butt,0380-5220873,mehwish.butt196@gmail.com,Store,Non-stick Cookware Set,Home & Kitchen,Lahore,1,8882,8882
+S-0411,2026-04-05,ORD-202604-0255,CUST-179,Ahmed Malik,0326-9001800,ahmed.malik179@gmail.com,Online,Perfume 100ml,Beauty & Care,Multan,1,4234,4234
+S-0260,2026-02-27,ORD-202602-0141,CUST-252,Nadia Raza,0396-3738376,nadia.raza252@gmail.com,Store,Men Kurta,Clothing,Faisalabad,2,3396,6792
+S-0070,2026-01-15,ORD-202601-0026,CUST-006,Maryam Abbasi,0316-1392088,maryam.abbasi6@gmail.com,WhatsApp,Dinner Set 32pc,Home & Kitchen,Multan,2,12890,25780
+S-0307,2026-03-11,ORD-202603-0170,CUST-141,Waqas Ansari,0355-1120958,waqas.ansari141@gmail.com,Store,Formal Shirt,Clothing,Lahore,2,3034,6068
+S-0521,2026-04-27,ORD-202604-0309,CUST-317,Ahmed Ansari,0325-1342382,ahmed.ansari317@gmail.com,Online,Face Cream,Beauty & Care,Lahore,3,1891,5673
+S-0103,2026-01-25,ORD-202601-0053,CUST-124,Bilal Hussain,0325-9325436,bilal.hussain124@gmail.com,Store,Atta 10kg,Groceries,Rawalpindi,1,1148,1148
+S-0089,2026-01-21,ORD-202601-0074,CUST-252,Nadia Raza,0396-3738376,nadia.raza252@gmail.com,Store,Pressure Cooker,Home & Kitchen,Faisalabad,1,7331,7331
+S-0801,30/01/2026,ORD-202601-0067,CUST-389,zainab abbasi,0339-7223571,zainab.abbasi389@gmail.com,Store,non-stick cookware set,Home & Kitchen,Lahore,2,8835,"Rs. 17,670"
+S-0802,05/01/2026,ORD-202601-0044,CUST-224,ayesha raza,0342-7663147,ayesha.raza224@gmail.com,Store,Dinner Set 32 PC,Home & Kitchen,Karachi,1,11916,"Rs. 11,916"
+S-0803,12/03/2026,ORD-202603-0243,CUST-292,ali qureshi,0388-1053012,ali.qureshi292@gmail.com,Store,BASMATI RICE 5KG,Groceries,Multan,3,1583,"Rs. 4,749"
+S-0804,27/03/2026,ORD-202603-0162,CUST-309,bilal khan,0329-7781541,bilal.khan309@gmail.com,Online,HAIR OIL,Beauty & Care,Lahore,1,911,Rs. 911
+S-0805,20/06/2026,ORD-202606-0439,CUST-023,fatima ansari,0379-2432728,fatima.ansari23@gmail.com,WhatsApp,HAIR OIL,Beauty & Care,Lahore,2,1003,"Rs. 2,006"
+S-0806,21/02/2026,ORD-202602-0136,CUST-338,ali butt,0340-5653181,ali.butt338@gmail.com,Store,basmati rice 5kg,Groceries,Multan,2,1572,"Rs. 3,144"
+S-0807,23/03/2026,ORD-202603-0187,CUST-143,danish abbasi,0379-3538360,danish.abbasi143@gmail.com,Store,Sofa  Cover  Set,Home & Kitchen,Faisalabad,1,4771,"Rs. 4,771"
+S-0808,19/04/2026,ORD-202604-0295,CUST-302,nadia ali,0312-5672464,nadia.ali302@gmail.com,Online,HAIR OIL,Beauty & Care,Multan,1,908,Rs. 908
+S-0809,23/04/2026,ORD-202604-0266,CUST-174,faisal awan,0327-6762128,faisal.awan174@gmail.com,Store,DINNER SET 32PC,Home & Kitchen,Multan,1,11520,"Rs. 11,520"
+S-0810,22/02/2026,ORD-202602-0153,CUST-299,faisal hussain,0360-4679489,faisal.hussain299@gmail.com,Store,BASMATI RICE 5KG,Groceries,Multan,3,1627,"Rs. 4,881"

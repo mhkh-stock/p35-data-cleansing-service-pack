@@ -1,0 +1,132 @@
+{
+  "client": "Indus Traders, Multan (SAMPLE \u2014 fictional general store)",
+  "period": "Jan\u2013Jun 2026",
+  "service": "P35 Data Cleansing Service Pack \u2014 the repeatable service: send a messy file, get a clean one back.",
+  "companion": "P2 cleaned a file once; P13 audited one. P35 is the service pack the client reuses every month.",
+  "counts": {
+    "rows_in": 835,
+    "rows_clean": 790,
+    "rows_quarantined": 10,
+    "duplicates_removed": 35,
+    "exact_duplicate": 25,
+    "fuzzy_duplicate": 10,
+    "total_defects": 323,
+    "defects_by_class": {
+      "amount_as_text": 35,
+      "category_variant": 30,
+      "city_variant": 25,
+      "date_format": 30,
+      "email_invalid": 15,
+      "exact_duplicate": 25,
+      "fuzzy_duplicate": 10,
+      "missing_qty_price": 10,
+      "negative_qty_return": 8,
+      "phone_format": 35,
+      "product_variant": 40,
+      "qty_as_text": 30,
+      "whitespace": 30
+    },
+    "field_defect_rows": 288,
+    "returns_kept": 8,
+    "dictionary_rows": 153
+  },
+  "revenue": {
+    "revenue_before_pkr": 8157367.0,
+    "revenue_after_pkr": 7896159.0,
+    "duplicate_revenue_pkr": 261208.0,
+    "revenue_removed_pct": 3.2
+  },
+  "data_quality": {
+    "completeness": {
+      "before_pct": 99.79,
+      "after_pct": 99.86
+    },
+    "validity": {
+      "before_pct": 97.11,
+      "after_pct": 100.0
+    },
+    "consistency": {
+      "before_pct": 95.96,
+      "after_pct": 100.0
+    },
+    "uniqueness": {
+      "before_pct": 95.81,
+      "after_pct": 100.0
+    }
+  },
+  "data_quality_overall": {
+    "before_pct": 97.17,
+    "after_pct": 99.97
+  },
+  "monthly": [
+    {
+      "month": "2026-01",
+      "rows_before": 141,
+      "rows_after": 132,
+      "revenue_before_pkr": 1756852.0,
+      "revenue_after_pkr": 1655159.0,
+      "revenue_removed_pkr": 101693.0,
+      "revenue_removed_pct": 5.79
+    },
+    {
+      "month": "2026-02",
+      "rows_before": 137,
+      "rows_after": 132,
+      "revenue_before_pkr": 1232577.0,
+      "revenue_after_pkr": 1212634.0,
+      "revenue_removed_pkr": 19943.0,
+      "revenue_removed_pct": 1.62
+    },
+    {
+      "month": "2026-03",
+      "rows_before": 137,
+      "rows_after": 132,
+      "revenue_before_pkr": 1280092.0,
+      "revenue_after_pkr": 1260663.0,
+      "revenue_removed_pkr": 19429.0,
+      "revenue_removed_pct": 1.52
+    },
+    {
+      "month": "2026-04",
+      "rows_before": 134,
+      "rows_after": 129,
+      "revenue_before_pkr": 1346537.0,
+      "revenue_after_pkr": 1307502.0,
+      "revenue_removed_pkr": 39035.0,
+      "revenue_removed_pct": 2.9
+    },
+    {
+      "month": "2026-05",
+      "rows_before": 137,
+      "rows_after": 131,
+      "revenue_before_pkr": 1189247.0,
+      "revenue_after_pkr": 1144597.0,
+      "revenue_removed_pkr": 44650.0,
+      "revenue_removed_pct": 3.75
+    },
+    {
+      "month": "2026-06",
+      "rows_before": 139,
+      "rows_after": 134,
+      "revenue_before_pkr": 1352062.0,
+      "revenue_after_pkr": 1315604.0,
+      "revenue_removed_pkr": 36458.0,
+      "revenue_removed_pct": 2.7
+    },
+    {
+      "month": "TOTAL",
+      "rows_before": 835,
+      "rows_after": 790,
+      "revenue_before_pkr": 8157367.0,
+      "revenue_after_pkr": 7896159.0,
+      "revenue_removed_pkr": 261208.0,
+      "revenue_removed_pct": 3.2
+    }
+  ],
+  "next_steps": [
+    "Confirm the 10 quarantined rows against the paper bills \u2014 send the missing qty/price and the pack re-cleans them.",
+    "Re-send the 15 blank emails (the pack never invents one) so the next file is complete.",
+    "Keep sending the monthly file in the same columns \u2014 the dictionary and the rules run unchanged next month.",
+    "Re-run this pack on the next file and compare its before/after scores with this delivery."
+  ]
+}
