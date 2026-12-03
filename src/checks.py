@@ -105,6 +105,7 @@ def main():
     # ================= 1. Files exist =================
     expected = [
         "README.md", "PACKAGE-NOTE.md", "requirements.txt", ".gitignore",
+        "LICENSE",
         "data/README.md", "data/schema.sql",
         "data/standardisation_dictionary.csv",
         "data/raw/messy_sales_SAMPLE.csv", "data/raw/data_manifest.json",
@@ -127,6 +128,24 @@ def main():
     ]
     for rel in expected:
         check(f"file exists: {rel}", (ROOT / rel).exists())
+
+    # ================= 1b. Pins + docs (regression: Dec 2026 review)
+    req = (ROOT / "requirements.txt").read_text()
+    check("requirements: matplotlib==3.8.4 pinned (3.6.3 has no 3.12 "
+          "wheel — a fresh clone could not install)",
+          "matplotlib==3.8.4" in req and "matplotlib==3.6.3" not in req)
+    readme0 = (ROOT / "README.md").read_text()
+    check("README reproduce block has the pip install step",
+          "pip install -r requirements.txt" in readme0)
+    intake = (ROOT / "docs" / "intake_spec.md").read_text()
+    check("intake spec: 9 required columns (the table lists 9 'yes')",
+          "9 required columns" in intake
+          and "7 required columns" not in intake)
+    stddoc = (ROOT / "docs" / "standardisation_dictionary.md").read_text()
+    check("dictionary doc headings: Categories / Cities (not "
+          "Categorys / Citys)",
+          "## Categories" in stddoc and "## Cities" in stddoc
+          and "Categorys" not in stddoc and "Citys" not in stddoc)
 
     raw = read_csv(ROOT / "data" / "raw" / "messy_sales_SAMPLE.csv")
     manifest = json.loads(
@@ -382,6 +401,36 @@ def main():
     check("db: summary monthly == db monthly",
           [m["month"] for m in summary["monthly"] if m["month"] != "TOTAL"]
           == [m["month"] for m in monthly])
+    # SQL audit tables (sql/01-03, built by load_data.py — the suite
+    # never checked them before the Dec 2026 review).
+    check("db: duplicate_candidates_exact 25 groups / 50 rows",
+          tuple(con.execute("SELECT COUNT(*), SUM(occurrences) FROM "
+                            "duplicate_candidates_exact").fetchone())
+          == (25, 50))
+    check("db: duplicate_candidates_fuzzy 35 groups / 70 rows",
+          tuple(con.execute("SELECT COUNT(*), SUM(occurrences) FROM "
+                            "duplicate_candidates_fuzzy").fetchone())
+          == (35, 70))
+    comp = {r["column_name"]: dict(r) for r in con.execute(
+        "SELECT * FROM completeness")}
+    check("db: completeness blanks email 5 / qty 10 / amount 10",
+          comp["email"]["blanks"] == 5
+          and comp["qty"]["blanks"] == 10
+          and comp["line_amount_pkr"]["blanks"] == 10,
+          str({k: comp[k]["blanks"] for k in
+               ("email", "qty", "line_amount_pkr")}))
+    audit = {r["field"]: dict(r) for r in con.execute(
+        "SELECT * FROM standardisation_audit")}
+    # Audit counts run over the whole raw file INCLUDING the duplicate
+    # rows, so they are higher than the defect-register counts:
+    # product 40 + 10 dup rows = 50, date 30 + 10 fuzzy (DD/MM/YYYY)
+    # = 40, amount 35 + 10 fuzzy ("Rs." text) = 45.
+    check("db: standardisation audit product 50 / date 40 / amount 45 "
+          "(raw-file scope, duplicates included)",
+          audit["product"]["rows_non_canonical"] == 50
+          and audit["sale_date (not ISO)"]["rows_non_canonical"] == 40
+          and audit["line_amount_pkr (as text)"]["rows_non_canonical"]
+          == 45)
     con.close()
 
     # ================= 6. Summary JSON =================
@@ -453,6 +502,38 @@ def main():
     quar = wb2["Quarantine"]
     check("recalc: Quarantine B13 = 10", quar["B13"].value == 10,
           f"got {quar['B13'].value}")
+    # Data Dictionary cell refs (regression: Dec 2026 review — the
+    # shipped sheet pointed worst/best at the DQ cells C14/C15 and
+    # the average at C16; the KPIs live at C16/C17/C18).
+    wdd = wb2["Data Dictionary"]
+    dd_refs = {}
+    for row in wdd.iter_rows(values_only=True):
+        if row and row[0] and isinstance(row[0], str) \
+                and row[0].startswith("KPI"):
+            dd_refs[row[0]] = row[1]
+    check("workbook: Data Dictionary worst/best -> Summary C16 / C17",
+          dd_refs.get("KPI — worst / best month") == "Summary C16 / C17",
+          str(dd_refs.get("KPI — worst / best month")))
+    check("workbook: Data Dictionary average -> Summary C18",
+          dd_refs.get("KPI — average removed %") == "Summary C18",
+          str(dd_refs.get("KPI — average removed %")))
+    # Quarantine month labels must be the parsed month of each row's
+    # raw sale date (regression: the old code sliced the raw string,
+    # which prints "02/01/2" for a DD/MM/YYYY date).
+    month_names = {"01": "Jan", "02": "Feb", "03": "Mar", "04": "Apr",
+                   "05": "May", "06": "Jun"}
+    raw_by_id = {r["sale_id"]: r for r in raw}
+    quar_ok, quar_bad = True, ""
+    for r in range(3, 13):
+        sid = quar.cell(row=r, column=1).value
+        iso, _m, _f = parse_date(raw_by_id[sid]["sale_date"])
+        want = f"{month_names[iso[5:7]]} {iso[:4]}"
+        if quar.cell(row=r, column=2).value != want:
+            quar_ok = False
+            quar_bad = f"{sid}: got {quar.cell(row=r, column=2).value!r} want {want!r}"
+            break
+    check("workbook: Quarantine month labels are parsed months",
+          quar_ok, quar_bad)
     shutil.rmtree(recalc_dir)
 
     # ================= 8. Report PDF =================
@@ -469,7 +550,8 @@ def main():
                        text=True)
     text = r.stdout
     for needle in ["8,157,367", "7,896,159", "261,208", "323",
-                   "97.17", "99.97", "Indus Traders"]:
+                   "97.17", "99.97", "Indus Traders", "5.79", "1.52",
+                   "138,760"]:
         check(f"pdf text contains {needle}", needle in text)
 
     # ================= 9. Charts =================

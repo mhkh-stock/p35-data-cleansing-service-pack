@@ -28,6 +28,7 @@ Usage:  python3 src/build_workbook.py
 import json
 import math
 import sqlite3
+from datetime import datetime
 from pathlib import Path
 
 from openpyxl import Workbook
@@ -78,6 +79,24 @@ CLASS_ROWS = [
     ("missing_qty_price", "Missing qty / price — quarantined"),
     ("negative_qty_return", "Negative qty — returns kept"),
 ]
+
+
+def quarantine_month(raw):
+    """Month label for a quarantined row, from its raw sale date.
+
+    The raw date may be in any of the three accepted forms (ISO,
+    DD/MM/YYYY, "12 Jan 2026") — slicing [5:7]/[:4] only works for
+    ISO, and the old fallback [:7] printed "02/01/2" for a
+    DD/MM/YYYY date. Parse properly; fall back to the raw string
+    only when no accepted form parses.
+    """
+    for fmt in ("%Y-%m-%d", "%d/%m/%Y", "%d %b %Y"):
+        try:
+            d = datetime.strptime((raw or "").strip(), fmt)
+            return f"{MONTH_NAMES[d.strftime('%m')]} {d.year}"
+        except ValueError:
+            continue
+    return raw or ""
 
 
 def money(n):
@@ -346,12 +365,7 @@ def main():
     for i, q in enumerate(quarantine):
         r = i + 3
         wq.cell(row=r, column=1, value=q["sale_id"])
-        wq.cell(row=r, column=2,
-               value=f"{MONTH_NAMES[q['sale_date_raw'][5:7]]} "
-                     f"{q['sale_date_raw'][:4]}"
-               if len(q["sale_date_raw"]) == 10
-               and q["sale_date_raw"][4] == "-"
-               else q["sale_date_raw"][:7])
+        wq.cell(row=r, column=2, value=quarantine_month(q["sale_date_raw"]))
         wq.cell(row=r, column=3, value=q["reason"])
         wq.cell(row=r, column=4, value=q["product_raw"])
         wq.cell(row=r, column=5, value=q["qty_raw"])
@@ -399,7 +413,9 @@ def main():
          "or '12 Jan 2026'. All three parse to the same day."),
         ("data/raw/messy_sales_SAMPLE.csv", "order_id / customer_id",
          "Order number and customer code (CUST-nnn, 400-customer pool). "
-         "An order holds 1–3 lines, each a different product."),
+         "An order holds 1–3 lines, each a different product; a "
+         "duplicate copy can make a raw order show a 4th line of the "
+         "same product."),
         ("data/raw/messy_sales_SAMPLE.csv", "customer_name / phone / email",
          "Customer name (may carry leading/trailing spaces), phone in "
          "mixed formats, email (15 invalid or blank)."),
@@ -433,11 +449,12 @@ def main():
          "Overall 97.17% before, 99.97% after. Completeness 99.79% → "
          "99.86% (the 15 blank emails stay blank); validity 97.11% → "
          "100%; consistency 95.96% → 100%; uniqueness 95.81% → 100%."),
-        ("KPI — worst / best month", "Summary C14 / C15",
-         "MINIFS / MAXIFS over the monthly removed-% column, written "
-         "with the _xlfn. prefix so LibreOffice recalculates them. "
+        ("KPI — worst / best month", "Summary C16 / C17",
+         "MINIFS (best, C16) / MAXIFS (worst, C17) over the monthly "
+         "removed-% column, written with the _xlfn. prefix so "
+         "LibreOffice recalculates them. "
          "Worst: January, 5.79%. Best: March, 1.52%."),
-        ("KPI — average removed %", "Summary C16",
+        ("KPI — average removed %", "Summary C18",
          "AGGREGATE(1, 6, …) — average ignoring errors — also "
          "_xlfn.-prefixed."),
         ("Cleaning rule — dedupe", "src/clean.py",

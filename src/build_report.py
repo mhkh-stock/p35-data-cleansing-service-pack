@@ -9,6 +9,7 @@ comes from the DB via src/clean.py) — nothing is typed here.
 
 Usage:  python3 src/build_report.py
 """
+import csv
 import json
 from pathlib import Path
 
@@ -30,6 +31,13 @@ GREEN_BG = colors.HexColor("#D9EAD3")
 
 MONTH_NAMES = {"01": "Jan", "02": "Feb", "03": "Mar", "04": "Apr",
                "05": "May", "06": "Jun"}
+# Full names for prose ("January lost the most…", not "Jan").
+MONTH_FULL = {"01": "January", "02": "February", "03": "March",
+              "04": "April", "05": "May", "06": "June"}
+# Small counts read as words in prose ("Eight lines…", not "8 lines").
+NUMWORDS = {0: "Zero", 1: "One", 2: "Two", 3: "Three", 4: "Four",
+            5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine",
+            10: "Ten", 11: "Eleven", 12: "Twelve"}
 
 
 def money(n):
@@ -42,6 +50,31 @@ def main():
     rev = s["revenue"]
     dq = s["data_quality"]
     overall = s["data_quality_overall"]
+    monthly = [m for m in s["monthly"] if m["month"] != "TOTAL"]
+    worst_m = max(monthly, key=lambda m: m["revenue_removed_pct"])
+    best_m = min(monthly, key=lambda m: m["revenue_removed_pct"])
+    worst_name = MONTH_FULL[worst_m["month"][5:]]
+    best_name = MONTH_FULL[best_m["month"][5:]]
+    # The worst-% month is also the month with the most duplicate
+    # lines removed (rows_before − rows_after per month) — say so
+    # only when that is actually true for this file.
+    dup_most = max(monthly,
+                   key=lambda m: m["rows_before"] - m["rows_after"])
+    worst_note = (" — the month with the most re-typed sales"
+                  if dup_most["month"] == worst_m["month"] else "")
+    # Returns total is not in the summary JSON — sum the negative
+    # amounts in the clean file itself (never typed, never guessed).
+    returns_total = 0.0
+    returns_n = 0
+    with open(ROOT / "outputs" / "cleaned_sales_SAMPLE.csv",
+              newline="") as f:
+        for r in csv.DictReader(f):
+            if float(r["line_amount_pkr"]) < 0:
+                returns_total += float(r["line_amount_pkr"])
+                returns_n += 1
+    # Largest defect class, for the chart caption.
+    largest_cls, largest_n = max(
+        counts["defects_by_class"].items(), key=lambda kv: kv[1])
 
     styles = {
         "title": ParagraphStyle("title", fontName="Helvetica-Bold",
@@ -117,13 +150,15 @@ def main():
         styles["body"]))
     story.append(Paragraph(
         "What this is and is not: Indus Traders, the customers and the "
-        "835 sale lines are synthetic SAMPLE data, generated with a fixed "
+        f"{counts['rows_in']} sale lines are synthetic SAMPLE data, "
+        "generated with a fixed "
         "seed — not a real shop's books. What is real is the service: the "
         "same intake spec, the same dedupe rules, the same dictionary and "
         "the same before/after report run unchanged on the client's real "
-        "file. The 323 defects in the sample were planted on purpose so "
+        f"file. The {counts['total_defects']} defects in the sample were "
+        "planted on purpose so "
         "the cleaner could be proven against them — it re-found exactly "
-        "those 323, no more, no fewer.",
+        f"those {counts['total_defects']}, no more, no fewer.",
         styles["body"]))
 
     story.append(Paragraph("Before vs after, by month", styles["h"]))
@@ -153,13 +188,18 @@ def main():
         "The bridge closes to the rupee: revenue before "
         f"{money(rev['revenue_before_pkr'])} − duplicates "
         f"{money(rev['duplicate_revenue_pkr'])} = revenue after "
-        f"{money(rev['revenue_after_pkr'])}. January lost the most "
-        "(5.79% — the month with the most re-typed sales); March the "
-        "least (1.52%). Note on the row counts: the monthly “rows before” "
-        "add to 825, not 835 — the 10 quarantined rows carry no amount, "
+        f"{money(rev['revenue_after_pkr'])}. {worst_name} lost the most "
+        f"({worst_m['revenue_removed_pct']:.2f}%{worst_note}); "
+        f"{best_name} the "
+        f"least ({best_m['revenue_removed_pct']:.2f}%). Note on the row "
+        "counts: the monthly “rows before” "
+        f"add to {sum(m['rows_before'] for m in monthly):,}, not "
+        f"{counts['rows_in']:,} — the {counts['rows_quarantined']} "
+        "quarantined rows carry no amount, "
         "so they sit outside the monthly rows and are counted in the "
-        "TOTAL row only (825 + 10 = 835). They contribute nothing to "
-        "either revenue column.",
+        f"TOTAL row only ({sum(m['rows_before'] for m in monthly):,} + "
+        f"{counts['rows_quarantined']} = {counts['rows_in']:,}). They "
+        "contribute nothing to either revenue column.",
         styles["body"]))
 
     story.append(Paragraph("What was wrong — the 323 defects by class", styles["h"]))
@@ -199,9 +239,15 @@ def main():
         styles["body"]))
     story.append(Image(str(ROOT / "outputs" / "defect_breakdown.png"),
                        width=440, height=220))
-    story.append(Paragraph("Defects by class — product spellings are the "
-                           "largest class (40), duplicates the most "
-                           "expensive (PKR 261,208).", styles["foot"]))
+    largest_label = {
+        "product_variant": "product spellings",
+        "amount_as_text": "amounts as text",
+        "phone_format": "phone formats",
+    }.get(largest_cls, largest_cls.replace("_", " "))
+    story.append(Paragraph(
+        f"Defects by class — {largest_label} are the largest class "
+        f"({largest_n}), duplicates the most expensive "
+        f"({money(rev['duplicate_revenue_pkr'])}).", styles["foot"]))
 
     story.append(Paragraph("Data-quality score, before and after", styles["h"]))
     qrows = [["Dimension", "Before", "After", "What it means"]]
@@ -249,14 +295,17 @@ def main():
         "values; the pack re-cleans them.",
         styles["body"]))
     story.append(Paragraph(
-        f"<b>{counts['returns_kept']} returns kept.</b> Eight lines have "
+        f"<b>{counts['returns_kept']} returns kept.</b> "
+        f"{NUMWORDS.get(counts['returns_kept'], counts['returns_kept'])} "
+        "lines have "
         "a negative quantity — a customer sent goods back. They stay in "
         "the clean file with return_flag = 1 and a negative amount "
-        "(PKR −138,760 in total), never deleted: deleting a return would "
-        "overstate revenue.",
+        f"({money(returns_total).replace('-', '−')} in total), never "
+        "deleted: deleting a return would overstate revenue.",
         styles["body"]))
     story.append(Paragraph(
-        "The dictionary is the reusable part: 153 rows mapping every "
+        f"The dictionary is the reusable part: "
+        f"{counts['dictionary_rows']} rows mapping every "
         "messy spelling the file contained to its canonical value "
         "(data/standardisation_dictionary.csv). Next month's file runs "
         "through the same dictionary unchanged — new spellings get added "

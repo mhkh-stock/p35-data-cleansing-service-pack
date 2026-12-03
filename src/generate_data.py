@@ -538,8 +538,13 @@ def main():
         "is quarantined, never guessed.",
         "",
     ]
+    # "Categorys" / "Citys" is what naive title()+"s" gives — use the
+    # real plurals, so the generated headings read "Categories" /
+    # "Cities" ("Products" is the only regular one of the three).
+    FIELD_PLURALS = {"product": "Products", "category": "Categories",
+                     "city": "Cities"}
     for field in ("product", "category", "city"):
-        doc_lines.append(f"## {field.title()}s")
+        doc_lines.append(f"## {FIELD_PLURALS[field]}")
         doc_lines.append("")
         doc_lines.append("| Canonical | Accepted variants |")
         doc_lines.append("|---|---|")

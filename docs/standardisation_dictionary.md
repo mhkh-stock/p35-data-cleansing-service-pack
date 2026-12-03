@@ -42,7 +42,7 @@ is quarantined, never guessed.
 | Tea 500g | `TEA 500G`; `Tea  500g`; `Tea 500 G`; `tea 500g` |
 | Winter Shawl | `WINTER SHAWL`; `Winter  Shawl`; `winter shawl` |
 
-## Categorys
+## Categories
 
 | Canonical | Accepted variants |
 |---|---|
@@ -52,7 +52,7 @@ is quarantined, never guessed.
 | Groceries | `GROCERIES`; `Groceries `; `groceries` |
 | Home & Kitchen | `HOME & KITCHEN`; `Home & Kitchen `; `Home and Kitchen`; `home & kitchen` |
 
-## Citys
+## Cities
 
 | Canonical | Accepted variants |
 |---|---|

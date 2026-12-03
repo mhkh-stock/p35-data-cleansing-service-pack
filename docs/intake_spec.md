@@ -70,7 +70,7 @@ guesses a missing column.
 
 ## The intake checklist (before the clock starts)
 
-- [ ] The file opens and has the 7 required columns
+- [ ] The file opens and has the 9 required columns
 - [ ] One row per sale line (headers in row 1, no totals row at the bottom)
 - [ ] The client confirms which column is the sale key (`sale_id`)
 - [ ] The client confirms the period the file covers
