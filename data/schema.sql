@@ -12,6 +12,7 @@
 -- (or via src/load_data.py, which runs the schema + sql/01–03).
 
 DROP TABLE IF EXISTS staging_messy;
+DROP TABLE IF EXISTS extra_columns;
 DROP TABLE IF EXISTS messy_sales;
 DROP TABLE IF EXISTS std_dictionary;
 DROP TABLE IF EXISTS clean_sales;
@@ -41,6 +42,14 @@ CREATE TABLE staging_messy (
     qty             TEXT,
     unit_price_pkr  TEXT,
     line_amount_pkr TEXT
+);
+
+-- Extra client columns beyond the 14 known ones, carried through
+-- untouched per the intake spec (listed as "not cleaned").
+CREATE TABLE extra_columns (
+    row_no      INTEGER NOT NULL,
+    column_name TEXT NOT NULL,
+    value       TEXT
 );
 
 -- ---------- the standardisation dictionary (machine-readable) ----------
@@ -105,8 +114,8 @@ CREATE TABLE clean_sales (
 
 -- ---------- quarantine: rows that must never be invented ----------
 CREATE TABLE quarantine (
-    sale_id         TEXT PRIMARY KEY,
-    row_no          INTEGER NOT NULL,
+    sale_id         TEXT,
+    row_no          INTEGER PRIMARY KEY,
     reason          TEXT NOT NULL,
     sale_date_raw   TEXT,
     order_id        TEXT,

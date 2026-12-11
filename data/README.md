@@ -59,8 +59,8 @@ pack re-finds exactly those 323, no more, no fewer.
   before dedupe); `line_amount_pkr` = qty × unit_price on every row
   that has both values.
 - The 10 quarantined rows have a unit price but no qty and no amount
-  — that is why they carry no revenue and sit outside the monthly
-  rows in the workbook (counted in the TOTAL row only: 825 + 10 = 835).
+  — they carry no revenue, and the monthly rows-before counts include
+  them in their month (835 in total).
 - The 25 exact-duplicate rows are whole-row copies appended in the
   file; the 10 fuzzy duplicates share the order, product, qty, price,
   amount and customer of an earlier row but differ in casing/spacing.

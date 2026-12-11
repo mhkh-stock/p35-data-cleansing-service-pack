@@ -9,8 +9,10 @@ comes from the DB via src/clean.py) — nothing is typed here.
 
 Usage:  python3 src/build_report.py
 """
+import calendar
 import csv
 import json
+import sys
 from pathlib import Path
 
 from reportlab.lib import colors
@@ -29,11 +31,12 @@ GREY = colors.HexColor("#404040")
 LIGHT = colors.HexColor("#E8EDF3")
 GREEN_BG = colors.HexColor("#D9EAD3")
 
-MONTH_NAMES = {"01": "Jan", "02": "Feb", "03": "Mar", "04": "Apr",
-               "05": "May", "06": "Jun"}
-# Full names for prose ("January lost the most…", not "Jan").
-MONTH_FULL = {"01": "January", "02": "February", "03": "March",
-              "04": "April", "05": "May", "06": "June"}
+def month_abbr(month):
+    return calendar.month_abbr[int(month[5:])]
+
+
+def month_full(month):
+    return calendar.month_name[int(month[5:])]
 # Small counts read as words in prose ("Eight lines…", not "8 lines").
 NUMWORDS = {0: "Zero", 1: "One", 2: "Two", 3: "Three", 4: "Four",
             5: "Five", 6: "Six", 7: "Seven", 8: "Eight", 9: "Nine",
@@ -45,7 +48,16 @@ def money(n):
 
 
 def main():
-    s = json.loads((ROOT / "outputs" / "before_after_summary.json").read_text())
+    needed = [ROOT / "outputs" / "before_after_summary.json",
+              ROOT / "outputs" / "cleaned_sales_SAMPLE.csv",
+              ROOT / "outputs" / "defect_breakdown.png",
+              ROOT / "outputs" / "dq_before_after.png"]
+    missing = [str(q) for q in needed if not q.exists()]
+    if missing:
+        print("FAIL: missing " + ", ".join(missing)
+              + " — run load_data, clean and build_charts first")
+        return 1
+    s = json.loads(needed[0].read_text())
     counts = s["counts"]
     rev = s["revenue"]
     dq = s["data_quality"]
@@ -53,8 +65,8 @@ def main():
     monthly = [m for m in s["monthly"] if m["month"] != "TOTAL"]
     worst_m = max(monthly, key=lambda m: m["revenue_removed_pct"])
     best_m = min(monthly, key=lambda m: m["revenue_removed_pct"])
-    worst_name = MONTH_FULL[worst_m["month"][5:]]
-    best_name = MONTH_FULL[best_m["month"][5:]]
+    worst_name = month_full(worst_m["month"])
+    best_name = month_full(best_m["month"])
     # The worst-% month is also the month with the most duplicate
     # lines removed (rows_before − rows_after per month) — say so
     # only when that is actually true for this file.
@@ -123,7 +135,7 @@ def main():
     story.append(Paragraph("Indus Traders — Data Cleansing Service Pack",
                            styles["title"]))
     story.append(Paragraph(
-        "Before / after report &nbsp;·&nbsp; January–June 2026 &nbsp;·&nbsp; "
+        f"Before / after report &nbsp;·&nbsp; {s['period']} &nbsp;·&nbsp; "
         "SAMPLE delivery on synthetic data — the method is the deliverable",
         styles["sub"]))
     story.append(Spacer(1, 4 * mm))
@@ -131,7 +143,7 @@ def main():
     story.append(Paragraph("The result, in one paragraph", styles["h"]))
     story.append(Paragraph(
         f"Indus Traders sent one messy sales file of "
-        f"<b>{counts['rows_in']} sale lines</b> covering January–June 2026. "
+        f"<b>{counts['rows_in']} sale lines</b> covering {s['period']}. "
         f"The pack found <b>{counts['total_defects']} defects</b> in "
         f"{len(counts['defects_by_class'])} classes, removed "
         f"<b>{counts['duplicates_removed']} duplicate lines</b> "
@@ -140,9 +152,11 @@ def main():
         f"standardised every product, category and city spelling against "
         f"the dictionary, and returned a clean file of "
         f"<b>{counts['rows_clean']} lines</b>. "
-        f"<b>{counts['rows_quarantined']} lines are quarantined</b> — they "
-        f"are missing a quantity or a price, and the pack never invents "
-        f"one. Revenue as stated was {money(rev['revenue_before_pkr'])}; "
+        f"<b>{counts['rows_quarantined']} lines are quarantined</b> — "
+        f"they cannot be cleaned honestly (missing values, unknown "
+        f"spellings or a wrong amount), and the pack never invents "
+        f"or guesses. Revenue as stated was "
+        f"{money(rev['revenue_before_pkr'])}; "
         f"the clean file totals {money(rev['revenue_after_pkr'])} — "
         f"{money(rev['duplicate_revenue_pkr'])} ({rev['revenue_removed_pct']:.2f}%) "
         f"was the same sales counted twice. The data-quality score rose "
@@ -166,7 +180,7 @@ def main():
              "Revenue after", "Removed", "Removed %"]]
     for m in s["monthly"]:
         label = ("TOTAL" if m["month"] == "TOTAL"
-                 else MONTH_NAMES[m["month"].split("-")[1]] + " 2026")
+                 else month_abbr(m["month"]) + " " + m["month"][:4])
         rows.append(num_row([
             label, f"{m['rows_before']:,}", f"{m['rows_after']:,}",
             money(m["revenue_before_pkr"]), money(m["revenue_after_pkr"]),
@@ -192,17 +206,15 @@ def main():
         f"({worst_m['revenue_removed_pct']:.2f}%{worst_note}); "
         f"{best_name} the "
         f"least ({best_m['revenue_removed_pct']:.2f}%). Note on the row "
-        "counts: the monthly “rows before” "
-        f"add to {sum(m['rows_before'] for m in monthly):,}, not "
-        f"{counts['rows_in']:,} — the {counts['rows_quarantined']} "
-        "quarantined rows carry no amount, "
-        "so they sit outside the monthly rows and are counted in the "
-        f"TOTAL row only ({sum(m['rows_before'] for m in monthly):,} + "
-        f"{counts['rows_quarantined']} = {counts['rows_in']:,}). They "
-        "contribute nothing to either revenue column.",
+        "counts: monthly “rows before” counts every row received "
+        "that month, including quarantined rows; revenue removed is "
+        "duplicate revenue plus any quarantined revenue held back "
+        f"({money(rev.get('quarantined_revenue_pkr', 0))} here).",
         styles["body"]))
 
-    story.append(Paragraph("What was wrong — the 323 defects by class", styles["h"]))
+    story.append(Paragraph(
+        f"What was wrong — the {counts['total_defects']} defects by class",
+        styles["h"]))
     drows = [["Defect class", "Count", "What the cleaner did"]]
     actions = {
         "amount_as_text": "parsed to a plain number (value unchanged)",
@@ -218,6 +230,11 @@ def main():
         "product_variant": "rewritten to the canonical product",
         "qty_as_text": "parsed to a plain number (value unchanged)",
         "whitespace": "trimmed (leading / trailing spaces)",
+        "unknown_value": "quarantined — spelling not in the dictionary",
+        "bad_date": "quarantined — date in no accepted form",
+        "amount_mismatch": "quarantined — amount != qty x price",
+        "missing_required": "quarantined — required field blank",
+        "duplicate_sale_id": "quarantined — sale_id already kept",
     }
     for cls, n in sorted(counts["defects_by_class"].items(),
                          key=lambda kv: -kv[1]):
@@ -252,7 +269,9 @@ def main():
     story.append(Paragraph("Data-quality score, before and after", styles["h"]))
     qrows = [["Dimension", "Before", "After", "What it means"]]
     meanings = {
-        "completeness": "fields filled in (the 15 blank emails stay blank)",
+        "completeness": f"fields filled in (the "
+                        f"{counts.get('blank_emails', 0)} blank emails "
+                        f"stay blank)",
         "validity": "values in a valid format (dates, amounts, emails)",
         "consistency": "same thing spelled the same way (products, cities)",
         "uniqueness": "no sale counted twice",
@@ -281,14 +300,15 @@ def main():
     story.append(Image(str(ROOT / "outputs" / "dq_before_after.png"),
                        width=440, height=220))
     story.append(Paragraph(
-        "Completeness stops at 99.86% on purpose: the 15 blank emails "
+        f"Completeness stops at {dq['completeness']['after_pct']:.2f}% "
+        f"on purpose: the {counts.get('blank_emails', 0)} blank emails "
         "are left blank — the pack never invents a customer's email.",
         styles["body"]))
 
     story.append(Paragraph("Quarantine and returns — what was NOT fixed", styles["h"]))
     story.append(Paragraph(
         f"<b>{counts['rows_quarantined']} rows quarantined.</b> Each one "
-        "is missing a quantity or a price. The pack lists them in the "
+        "cannot be cleaned honestly. The pack lists them in the "
         "workbook's Quarantine sheet with the reason each one is held, "
         "and never fills the gap — a made-up quantity would be a made-up "
         "sale. Confirm them against the paper bills and send the missing "
@@ -318,7 +338,7 @@ def main():
     story.append(Spacer(1, 6 * mm))
     story.append(Paragraph(
         "P35 — Data Cleansing Service Pack · Indus Traders (SAMPLE) · "
-        "January–June 2026 · Seed 35 · Reproducible: python3 "
+        f"{s['period']} · Seed 35 · Reproducible: python3 "
         "src/generate_data.py → src/load_data.py → src/clean.py → "
         "src/build_charts.py → src/build_workbook.py → src/build_report.py "
         "→ src/checks.py",
@@ -328,10 +348,11 @@ def main():
                             leftMargin=18 * mm, rightMargin=18 * mm,
                             topMargin=16 * mm, bottomMargin=16 * mm,
                             title="P35 — Data Cleansing Before/After Report (SAMPLE)",
-                            author="P35 Data Cleansing Service Pack")
+                            author="Muhammad Hashir")
     doc.build(story)
     print(f"wrote {OUT.name}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

@@ -31,8 +31,8 @@ exact_duplicate,S-0103,2026-01,(whole row),identical copy of the same sale_id,re
 exact_duplicate,S-0131,2026-01,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,1770.0
 fuzzy_duplicate,S-0801,2026-01,(whole row),"same sale as S-0125 (order ORD-202601-0067), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,17670.0
 fuzzy_duplicate,S-0802,2026-01,(whole row),"same sale as S-0025 (order ORD-202601-0044), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,11916.0
-missing_qty_price,S-0013,2026-01,qty / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
-missing_qty_price,S-0061,2026-01,qty / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
+missing_qty_price,S-0013,2026-01,qty / unit_price_pkr / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
+missing_qty_price,S-0061,2026-01,qty / unit_price_pkr / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
 phone_format,S-0011,2026-01,phone,03269001800,0326-9001800,reformatted to 03XX-XXXXXXX,0.0
 phone_format,S-0031,2026-01,phone,0319 1376164,0319-1376164,reformatted to 03XX-XXXXXXX,0.0
 phone_format,S-0046,2026-01,phone,0396.7403522,0396-7403522,reformatted to 03XX-XXXXXXX,0.0
@@ -137,8 +137,8 @@ exact_duplicate,S-0382,2026-03,(whole row),identical copy of the same sale_id,re
 fuzzy_duplicate,S-0803,2026-03,(whole row),"same sale as S-0315 (order ORD-202603-0243), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,4749.0
 fuzzy_duplicate,S-0804,2026-03,(whole row),"same sale as S-0380 (order ORD-202603-0162), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,911.0
 fuzzy_duplicate,S-0807,2026-03,(whole row),"same sale as S-0357 (order ORD-202603-0187), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,4771.0
-missing_qty_price,S-0273,2026-03,qty / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
-missing_qty_price,S-0385,2026-03,qty / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
+missing_qty_price,S-0273,2026-03,qty / unit_price_pkr / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
+missing_qty_price,S-0385,2026-03,qty / unit_price_pkr / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
 negative_qty_return,S-0304,2026-03,qty,-2,-2,"kept as a return, flagged return_flag=1",0.0
 negative_qty_return,S-0395,2026-03,qty,-2,-2,"kept as a return, flagged return_flag=1",0.0
 phone_format,S-0267,2026-03,phone,0339 9428470,0339-9428470,reformatted to 03XX-XXXXXXX,0.0
@@ -190,9 +190,9 @@ exact_duplicate,S-0411,2026-04,(whole row),identical copy of the same sale_id,re
 exact_duplicate,S-0521,2026-04,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,5673.0
 fuzzy_duplicate,S-0808,2026-04,(whole row),"same sale as S-0489 (order ORD-202604-0295), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,908.0
 fuzzy_duplicate,S-0809,2026-04,(whole row),"same sale as S-0502 (order ORD-202604-0266), different casing/spacing",removed — first occurrence kept,removed — first occurrence kept,11520.0
-missing_qty_price,S-0418,2026-04,qty / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
-missing_qty_price,S-0467,2026-04,qty / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
-missing_qty_price,S-0506,2026-04,qty / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
+missing_qty_price,S-0418,2026-04,qty / unit_price_pkr / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
+missing_qty_price,S-0467,2026-04,qty / unit_price_pkr / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
+missing_qty_price,S-0506,2026-04,qty / unit_price_pkr / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
 phone_format,S-0413,2026-04,phone,03687202961,0368-7202961,reformatted to 03XX-XXXXXXX,0.0
 phone_format,S-0470,2026-04,phone,03674844794,0367-4844794,reformatted to 03XX-XXXXXXX,0.0
 phone_format,S-0482,2026-04,phone,0350 4478158,0350-4478158,reformatted to 03XX-XXXXXXX,0.0
@@ -247,9 +247,9 @@ exact_duplicate,S-0590,2026-05,(whole row),identical copy of the same sale_id,re
 exact_duplicate,S-0602,2026-05,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,7162.0
 exact_duplicate,S-0630,2026-05,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,2154.0
 exact_duplicate,S-0661,2026-05,(whole row),identical copy of the same sale_id,removed — first occurrence kept,removed — first occurrence kept,2112.0
-missing_qty_price,S-0610,2026-05,qty / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
-missing_qty_price,S-0645,2026-05,qty / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
-missing_qty_price,S-0656,2026-05,qty / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
+missing_qty_price,S-0610,2026-05,qty / unit_price_pkr / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
+missing_qty_price,S-0645,2026-05,qty / unit_price_pkr / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
+missing_qty_price,S-0656,2026-05,qty / unit_price_pkr / line_amount_pkr,qty blank; line_amount_pkr blank,quarantined — never invented,quarantined — never invented,0.0
 phone_format,S-0548,2026-05,phone,0334.4006170,0334-4006170,reformatted to 03XX-XXXXXXX,0.0
 phone_format,S-0557,2026-05,phone,03321074696,0332-1074696,reformatted to 03XX-XXXXXXX,0.0
 phone_format,S-0564,2026-05,phone,03504152136,0350-4152136,reformatted to 03XX-XXXXXXX,0.0

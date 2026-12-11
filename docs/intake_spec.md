@@ -51,9 +51,12 @@ guesses a missing column.
 7. **Returns** — a negative quantity is a return: kept, flagged
    `return_flag = 1`, amount negative. Never deleted — deleting a
    return would overstate revenue.
-8. **Quarantine** — a row missing a quantity or an amount is held
-   back, listed with its reason, and never filled in. Send the
-   missing values and the pack re-cleans them.
+8. **Quarantine** — a row that cannot be cleaned honestly (missing
+   or unparseable qty/price/amount, a date in no accepted form, a
+   spelling the dictionary does not know, or an amount that is not
+   qty × price) is held back, listed with its reason, and never
+   filled in or guessed. Send the corrected values and the pack
+   re-cleans them.
 
 ## What the client gets back
 

@@ -7,6 +7,9 @@
     "rows_in": 835,
     "rows_clean": 790,
     "rows_quarantined": 10,
+    "blank_emails": 15,
+    "returns_total_pkr": -138760.0,
+    "not_cleaned_columns": [],
     "duplicates_removed": 35,
     "exact_duplicate": 25,
     "fuzzy_duplicate": 10,
@@ -34,6 +37,7 @@
     "revenue_before_pkr": 8157367.0,
     "revenue_after_pkr": 7896159.0,
     "duplicate_revenue_pkr": 261208.0,
+    "quarantined_revenue_pkr": 0.0,
     "revenue_removed_pct": 3.2
   },
   "data_quality": {
@@ -61,7 +65,7 @@
   "monthly": [
     {
       "month": "2026-01",
-      "rows_before": 141,
+      "rows_before": 143,
       "rows_after": 132,
       "revenue_before_pkr": 1756852.0,
       "revenue_after_pkr": 1655159.0,
@@ -79,7 +83,7 @@
     },
     {
       "month": "2026-03",
-      "rows_before": 137,
+      "rows_before": 139,
       "rows_after": 132,
       "revenue_before_pkr": 1280092.0,
       "revenue_after_pkr": 1260663.0,
@@ -88,7 +92,7 @@
     },
     {
       "month": "2026-04",
-      "rows_before": 134,
+      "rows_before": 137,
       "rows_after": 129,
       "revenue_before_pkr": 1346537.0,
       "revenue_after_pkr": 1307502.0,
@@ -97,7 +101,7 @@
     },
     {
       "month": "2026-05",
-      "rows_before": 137,
+      "rows_before": 140,
       "rows_after": 131,
       "revenue_before_pkr": 1189247.0,
       "revenue_after_pkr": 1144597.0,
@@ -124,7 +128,7 @@
     }
   ],
   "next_steps": [
-    "Confirm the 10 quarantined rows against the paper bills \u2014 send the missing qty/price and the pack re-cleans them.",
+    "Confirm the 10 quarantined rows against the paper bills \u2014 send the missing or corrected values and the pack re-cleans them.",
     "Re-send the 15 blank emails (the pack never invents one) so the next file is complete.",
     "Keep sending the monthly file in the same columns \u2014 the dictionary and the rules run unchanged next month.",
     "Re-run this pack on the next file and compare its before/after scores with this delivery."

@@ -65,4 +65,4 @@ with the PKR 261,208 bridge closing to the rupee, DQ score 97.17% →
 verified 3-page before/after PDF, a workbook whose formulas were
 recalculated in LibreOffice with zero error values (including the
 MAXIFS/MINIFS/AGGREGATE lookups), and a full verification suite
-passing.
+passing (216 checks).

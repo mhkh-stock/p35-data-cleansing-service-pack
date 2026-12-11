@@ -9,11 +9,11 @@ Sheets:
                         _xlfn.MAXIFS, average via _xlfn.AGGREGATE.
   Before vs After     — monthly rows + revenue before vs after (live
                         derived columns) + the data-quality score table
-  Defect Register     — the full 323-defect register (one row per
+  Defect Register     — the full defect register (one row per
                         defect, named by sale_id; impact column sums
                         to the revenue removed with the duplicates)
-  Dictionary          — the standardisation dictionary (153 rows)
-  Quarantine          — the 10 quarantined rows + the reason each one
+  Dictionary          — the standardisation dictionary
+  Quarantine          — the quarantined rows + the reason each one
                         is held (never invented)
   Data Dictionary     — every column, every KPI, the cleaning rules
 
@@ -25,8 +25,10 @@ LibreOffice and compares every one of those values with an
 independent recompute.
 Usage:  python3 src/build_workbook.py
 """
+import calendar
 import json
 import math
+import sys
 import sqlite3
 from datetime import datetime
 from pathlib import Path
@@ -58,8 +60,8 @@ BOX = Border(left=THIN, right=THIN, top=THIN, bottom=THIN)
 PKR_FMT = '#,##0'
 PCT_FMT = '0.00%'
 
-MONTH_NAMES = {"01": "Jan", "02": "Feb", "03": "Mar", "04": "Apr",
-               "05": "May", "06": "Jun"}
+def month_label(month):
+    return f"{calendar.month_abbr[int(month[5:])]} {month[:4]}"
 DIM_LABELS = [("completeness", "Completeness"),
               ("validity", "Validity"),
               ("consistency", "Consistency"),
@@ -78,6 +80,11 @@ CLASS_ROWS = [
     ("whitespace", "Whitespace padding"),
     ("missing_qty_price", "Missing qty / price — quarantined"),
     ("negative_qty_return", "Negative qty — returns kept"),
+    ("unknown_value", "Unknown spelling — quarantined"),
+    ("bad_date", "Unparseable date — quarantined"),
+    ("amount_mismatch", "Amount != qty x price — quarantined"),
+    ("missing_required", "Missing required field — quarantined"),
+    ("duplicate_sale_id", "Duplicate sale_id — quarantined"),
 ]
 
 
@@ -93,7 +100,7 @@ def quarantine_month(raw):
     for fmt in ("%Y-%m-%d", "%d/%m/%Y", "%d %b %Y"):
         try:
             d = datetime.strptime((raw or "").strip(), fmt)
-            return f"{MONTH_NAMES[d.strftime('%m')]} {d.year}"
+            return f"{calendar.month_abbr[d.month]} {d.year}"
         except ValueError:
             continue
     return raw or ""
@@ -122,6 +129,14 @@ def section_head(ws, row, text, ncols=6):
 
 
 def main():
+    needed = [DB, ROOT / "outputs" / "before_after_summary.json",
+              ROOT / "outputs" / "monthly_revenue_before_after.png",
+              ROOT / "outputs" / "dq_before_after.png"]
+    missing = [str(q) for q in needed if not q.exists()]
+    if missing:
+        print("FAIL: missing " + ", ".join(missing)
+              + " — run load_data, clean and build_charts first")
+        return 1
     conn = sqlite3.connect(DB)
     conn.row_factory = sqlite3.Row
     monthly = [dict(r) for r in conn.execute(
@@ -137,6 +152,19 @@ def main():
         "raw_variant")]
     quarantine = [dict(r) for r in conn.execute(
         "SELECT * FROM quarantine ORDER BY sale_id")]
+    facts = {
+        "products": [r[0] for r in conn.execute(
+            "SELECT DISTINCT product FROM clean_sales ORDER BY product")],
+        "categories": [r[0] for r in conn.execute(
+            "SELECT DISTINCT category FROM clean_sales ORDER BY category")],
+        "cities": [r[0] for r in conn.execute(
+            "SELECT DISTINCT city FROM clean_sales ORDER BY city")],
+        "channels": [r[0] for r in conn.execute(
+            "SELECT DISTINCT channel FROM clean_sales ORDER BY channel")],
+        "customers": conn.execute(
+            "SELECT COUNT(DISTINCT customer_id) FROM staging_messy"
+        ).fetchone()[0],
+    }
     conn.close()
     summary = json.loads((ROOT / "outputs" / "before_after_summary.json").read_text())
     n_defects = len(defects)
@@ -161,7 +189,7 @@ def main():
     for i, m in enumerate(monthly):
         r = i + 2
         ws.cell(row=r, column=1,
-               value=f"{MONTH_NAMES[m['month'][5:]]} {m['month'][:4]}")
+               value=month_label(m["month"]))
         ws.cell(row=r, column=2, value=m["rows_before"])
         ws.cell(row=r, column=3, value=m["rows_after"])
         ws.cell(row=r, column=4, value=f"=B{r}-C{r}")
@@ -177,35 +205,42 @@ def main():
         for c in range(1, len(headers) + 1):
             ws.cell(row=r, column=c).border = BOX
             ws.cell(row=r, column=c).font = BODY_FONT
-    r = 8
+    r = 2 + len(monthly)
+    monthly_total_row = r
+    last_month_row = r - 1
     ws.cell(row=r, column=1, value="TOTAL").font = Font(bold=True, size=11)
-    # Rows before: the monthly rows count only rows WITH an amount; the
-    # 10 quarantined rows carry no amount, so they sit outside the
-    # monthly rows and are added back here from the Quarantine sheet —
-    # TOTAL = 825 monthly + 10 quarantined = 835, the file as received.
-    # Rows removed: the monthly column counts duplicates removed that
-    # month, so the TOTAL is their sum (35), not B8-C8 (45, which would
-    # mix duplicates with quarantined rows).
-    for c, f in ((2, "=SUM(B2:B7)+'Quarantine'!B13"), (3, "=SUM(C2:C7)"),
-                 (4, "=SUM(D2:D7)"),
-                 (5, "=SUM(E2:E7)"), (6, "=SUM(F2:F7)"), (7, "=E8-F8")):
+    # Monthly rows_before counts every row received that month
+    # (duplicates + quarantined included), so TOTAL is their sum.
+    # Rows removed = rows_before - rows_after per month.
+    for c, f in ((2, f"=SUM(B2:B{last_month_row})"),
+                 (3, f"=SUM(C2:C{last_month_row})"),
+                 (4, f"=SUM(D2:D{last_month_row})"),
+                 (5, f"=SUM(E2:E{last_month_row})"),
+                 (6, f"=SUM(F2:F{last_month_row})"),
+                 (7, f"=E{r}-F{r}")):
         ws.cell(row=r, column=c, value=f).font = Font(bold=True, size=11)
         ws.cell(row=r, column=c).number_format = '#,##0' if c <= 4 else PKR_FMT
-    ws.cell(row=r, column=8, value="=IF(E8=0,\"\",G8/E8)").number_format = PCT_FMT
+    ws.cell(row=r, column=8,
+            value=f"=IF(E{r}=0,\"\",G{r}/E{r})").number_format = PCT_FMT
     ws.cell(row=r, column=8).font = Font(bold=True, size=11)
     for c in range(1, len(headers) + 1):
         ws.cell(row=r, column=c).border = BOX
         ws.cell(row=r, column=c).fill = LIGHT_FILL
-    ws.merge_cells("A9:H9")
-    ws.cell(row=9, column=1, value=(
-        "Note: the 10 quarantined rows carry no amount, so they sit "
-        "outside the monthly rows — they are counted in the TOTAL row "
-        "only (825 + 10 = 835). Rows removed per month = duplicates "
-        "removed that month (35 in total); the 10 quarantined rows are "
-        "listed on the Quarantine sheet.")).font = SMALL_FONT
-    ws.cell(row=9, column=1).alignment = Alignment(wrap_text=True,
-                                                   vertical="top")
-    ws.row_dimensions[9].height = 28
+    note_row = r + 1
+    ws.merge_cells(f"A{note_row}:H{note_row}")
+    ws.cell(row=note_row, column=1, value=(
+        f"Note: rows before counts every row received that month, "
+        f"including the {summary['counts']['rows_quarantined']} "
+        f"quarantined rows (listed on the Quarantine sheet). Rows "
+        f"removed = duplicates removed + quarantined rows. Revenue "
+        f"removed = duplicate revenue "
+        f"{money(summary['revenue']['duplicate_revenue_pkr'])} + "
+        f"quarantined revenue held back "
+        f"{money(summary['revenue'].get('quarantined_revenue_pkr', 0))}."
+    )).font = SMALL_FONT
+    ws.cell(row=note_row, column=1).alignment = Alignment(
+        wrap_text=True, vertical="top")
+    ws.row_dimensions[note_row].height = 28
     for i, w in enumerate([14, 13, 13, 13, 20, 20, 20, 12], start=1):
         ws.column_dimensions[get_column_letter(i)].width = w
     ws.freeze_panes = "A2"
@@ -215,16 +250,17 @@ def main():
     ws.page_setup.fitToHeight = 1
 
     # ---- data-quality block on the same sheet ----
-    section_head(ws, 10, "DATA-QUALITY SCORE BY DIMENSION", ncols=4)
+    dq_head_row = monthly_total_row + 3
+    section_head(ws, dq_head_row, "DATA-QUALITY SCORE BY DIMENSION", ncols=4)
     for c, h in enumerate(["Dimension", "Before %", "After %", "Change (pp)"],
                           start=1):
-        cell = ws.cell(row=11, column=c, value=h)
+        cell = ws.cell(row=dq_head_row + 1, column=c, value=h)
         cell.fill = NAVY_FILL
         cell.font = HEAD_FONT
         cell.border = BOX
         cell.alignment = Alignment(horizontal="center", vertical="center")
     for i, (dim, label) in enumerate(DIM_LABELS):
-        r = 12 + i
+        r = dq_head_row + 2 + i
         ws.cell(row=r, column=1, value=label).font = BODY_FONT
         ws.cell(row=r, column=1).border = BOX
         ws.cell(row=r, column=2, value=dq[dim]["before_pct"] / 100)
@@ -239,28 +275,33 @@ def main():
         ws.cell(row=r, column=4).number_format = PCT_FMT
         ws.cell(row=r, column=4).font = BODY_FONT
         ws.cell(row=r, column=4).border = BOX
-    r = 16
+    r = dq_head_row + 6
+    dq_overall_row = r
     ws.cell(row=r, column=1, value="Overall").font = Font(bold=True, size=11)
     ws.cell(row=r, column=1).border = BOX
     ws.cell(row=r, column=1).fill = LIGHT_FILL
-    for c, f in ((2, "=AVERAGE(B12:B15)"), (3, "=AVERAGE(C12:C15)"),
-                 (4, "=C16-B16")):
+    for c, f in ((2, f"=AVERAGE(B{dq_head_row + 2}:B{r - 1})"),
+                 (3, f"=AVERAGE(C{dq_head_row + 2}:C{r - 1})"),
+                 (4, f"=C{r}-B{r}")):
         ws.cell(row=r, column=c, value=f).font = Font(bold=True, size=11)
         ws.cell(row=r, column=c).number_format = PCT_FMT
         ws.cell(row=r, column=c).border = BOX
         ws.cell(row=r, column=c).fill = LIGHT_FILL
-    ws.merge_cells("A18:D18")
-    ws.cell(row=18, column=1, value=(
+    def_row = dq_overall_row + 2
+    ws.merge_cells(f"A{def_row}:D{def_row}")
+    ws.cell(row=def_row, column=1, value=(
         "Definitions: completeness = 1 − blank fields / all fields; "
         "validity = 1 − values failing their strict format / values "
         "checked; consistency = 1 − values differing from canonical / "
         "values checked; uniqueness = 1 − duplicate rows / all rows. "
         "Overall = the mean of the four. After-scores are measured on "
-        "the clean file (790 rows): completeness stays under 100% "
-        "because the 15 blank emails are never invented.")).font = SMALL_FONT
-    ws.cell(row=18, column=1).alignment = Alignment(wrap_text=True,
-                                                    vertical="top")
-    ws.row_dimensions[18].height = 45
+        f"the clean file ({summary['counts']['rows_clean']} rows): "
+        "completeness stays under 100% because the "
+        f"{summary['counts'].get('blank_emails', 0)} blank emails are "
+        "never invented.")).font = SMALL_FONT
+    ws.cell(row=def_row, column=1).alignment = Alignment(
+        wrap_text=True, vertical="top")
+    ws.row_dimensions[def_row].height = 45
 
     # ================= Defect Register =================
     wd = wb.create_sheet("Defect Register")
@@ -283,7 +324,7 @@ def main():
         wd.cell(row=r, column=1, value=d["defect_type"])
         wd.cell(row=r, column=2, value=d["sale_id"])
         wd.cell(row=r, column=3,
-               value=f"{MONTH_NAMES[d['month'][5:]]} {d['month'][:4]}")
+               value=month_label(d["month"]) if d["month"] else "(no month)")
         wd.cell(row=r, column=4, value=d["field_name"])
         wd.cell(row=r, column=5, value=d["raw_value"])
         wd.cell(row=r, column=6, value=d["clean_value"])
@@ -298,7 +339,8 @@ def main():
     r = defect_total_row
     wd.cell(row=r, column=1, value="TOTAL").font = Font(bold=True, size=11)
     wd.cell(row=r, column=8,
-           value=f"=SUM(H3:H{defect_last})").font = Font(bold=True, size=11)
+           value=f"=SUM(H3:H{defect_last})" if n_defects else 0
+           ).font = Font(bold=True, size=11)
     wd.cell(row=r, column=8).number_format = PKR_FMT
     wd.cell(row=r, column=7,
            value="Revenue impact = money removed with duplicate rows; "
@@ -348,9 +390,10 @@ def main():
     # ================= Quarantine =================
     wq = wb.create_sheet("Quarantine")
     wq.merge_cells("A1:G1")
-    wq["A1"] = (f"QUARANTINE — rows held back because qty or price is "
-                f"missing ({n_quar} rows). Nothing here is invented; "
-                f"send the missing values and the pack re-cleans them.")
+    wq["A1"] = (f"QUARANTINE — rows held back because they cannot be "
+                f"cleaned honestly ({n_quar} rows). Nothing here is "
+                f"invented; send the corrected values and the pack "
+                f"re-cleans them.")
     wq["A1"].font = Font(color="FFFFFF", bold=True, size=11)
     wq["A1"].fill = NAVY_FILL
     qheaders = ["Sale ID", "Month", "Reason", "Product (as stored)",
@@ -380,7 +423,8 @@ def main():
     wq.cell(row=r, column=1, value="TOTAL QUARANTINED").font = Font(
         bold=True, size=11)
     wq.cell(row=r, column=2,
-           value=f"=COUNTA(A3:A{quar_last})").font = Font(bold=True, size=11)
+           value=f"=COUNTA(A3:A{quar_last})" if n_quar else 0
+           ).font = Font(bold=True, size=11)
     wq.cell(row=r, column=3,
            value="confirm against the paper bills").font = BODY_FONT
     for c in range(1, 8):
@@ -402,58 +446,86 @@ def main():
     wdd.merge_cells("A1:C1")
     wdd["A1"] = "Data dictionary — Indus Traders SAMPLE data"
     wdd["A1"].font = TITLE_FONT
+    counts_dd = summary["counts"]
+    rev_dd = summary["revenue"]
+    dq_dd = summary["data_quality"]
+    monthly_only = [m for m in summary["monthly"]
+                    if m["month"] != "TOTAL"]
+    worst_m = max(monthly_only, key=lambda m: m["revenue_removed_pct"])
+    best_m = min(monthly_only, key=lambda m: m["revenue_removed_pct"])
     rows = [
         ("FILE / TABLE", "COLUMN", "MEANING"),
         ("data/raw/messy_sales_SAMPLE.csv", "sale_id",
-         "Sale-line key, S-nnnn (835 lines in the file as received, "
-         "Jan–Jun 2026). 25 exact copies share a sale_id with their "
-         "original; 10 fuzzy copies carry a new sale_id."),
+         f"Sale-line key ({counts_dd['rows_in']} lines in the file as "
+         f"received, {summary['period']}). "
+         f"{counts_dd['exact_duplicate']} exact copies share a sale_id "
+         f"with their original; {counts_dd['fuzzy_duplicate']} fuzzy "
+         f"copies carry a new sale_id."),
         ("data/raw/messy_sales_SAMPLE.csv", "sale_date",
          "Date of the sale — in the file as ISO YYYY-MM-DD, DD/MM/YYYY "
-         "or '12 Jan 2026'. All three parse to the same day."),
+         "or '12 Jan 2026'. All three parse to the same day; a date in "
+         "no accepted form is quarantined."),
         ("data/raw/messy_sales_SAMPLE.csv", "order_id / customer_id",
-         "Order number and customer code (CUST-nnn, 400-customer pool). "
-         "An order holds 1–3 lines, each a different product; a "
-         "duplicate copy can make a raw order show a 4th line of the "
-         "same product."),
+         f"Order number and customer code "
+         f"({facts['customers']} customers in the file)."),
         ("data/raw/messy_sales_SAMPLE.csv", "customer_name / phone / email",
          "Customer name (may carry leading/trailing spaces), phone in "
-         "mixed formats, email (15 invalid or blank)."),
+         f"mixed formats, email ({counts_dd.get('blank_emails', 0)} "
+         "blank in the clean file — never invented)."),
         ("data/raw/messy_sales_SAMPLE.csv", "channel",
-         "Store, Online or WhatsApp."),
+         f"{', '.join(facts['channels'])}."),
         ("data/raw/messy_sales_SAMPLE.csv", "product / category / city",
-         "25 products in 5 categories; 5 cities (Multan, Lahore, "
-         "Faisalabad, Rawalpindi, Karachi). Spellings vary — see the "
+         f"{len(facts['products'])} products in "
+         f"{len(facts['categories'])} categories; "
+         f"{len(facts['cities'])} cities "
+         f"({', '.join(facts['cities'])}). Spellings vary — see the "
          "Dictionary sheet for every accepted variant."),
         ("data/raw/messy_sales_SAMPLE.csv", "qty / unit_price_pkr",
          "Quantity (may be '2 pcs' text, or negative for a return) and "
          "selling price per unit."),
         ("data/raw/messy_sales_SAMPLE.csv", "line_amount_pkr",
          "qty x unit_price — in the file as 'Rs. 1,500', '1,500' or a "
-         "plain number. Blank on the 10 quarantined rows."),
+         f"plain number. Blank or wrong on quarantined rows "
+         f"({counts_dd['rows_quarantined']} held back)."),
         ("data/raw/data_manifest.json", "planted_defects",
          "The planted-defect list (counts + sale_ids) the checks verify "
-         "against: 323 defects in 13 classes."),
+         f"against: {counts_dd['total_defects']} defects in "
+         f"{len(counts_dd['defects_by_class'])} classes."),
         ("data/standardisation_dictionary.csv", "field / raw_variant / "
          "canonical_value",
-         "153 rows: every canonical value and every messy spelling the "
-         "cleaner accepts. A value in none of the lists is quarantined, "
-         "never guessed."),
+         f"{counts_dd['dictionary_rows']} rows: every canonical value "
+         "and every messy spelling the cleaner accepts. A value in "
+         "none of the lists is quarantined, never guessed."),
         ("KPI — rows", "before_after_summary",
-         "835 rows in, 790 clean, 10 quarantined, 35 duplicates removed."),
+         f"{counts_dd['rows_in']} rows in, {counts_dd['rows_clean']} "
+         f"clean, {counts_dd['rows_quarantined']} quarantined, "
+         f"{counts_dd['duplicates_removed']} duplicates removed."),
         ("KPI — revenue", "before_after_summary",
-         "Before PKR 8,157,367, after PKR 7,896,159 — PKR 261,208 "
-         "removed with the duplicates (3.20%). The bridge closes: "
-         "before − duplicates = after, to the rupee."),
+         f"Before {money(rev_dd['revenue_before_pkr'])}, after "
+         f"{money(rev_dd['revenue_after_pkr'])} — "
+         f"{money(rev_dd['duplicate_revenue_pkr'])} removed with the "
+         f"duplicates ({rev_dd['revenue_removed_pct']:.2f}%) and "
+         f"{money(rev_dd.get('quarantined_revenue_pkr', 0))} held in "
+         "quarantine. The bridge closes to the rupee."),
         ("KPI — DQ score", "dq_scores",
-         "Overall 97.17% before, 99.97% after. Completeness 99.79% → "
-         "99.86% (the 15 blank emails stay blank); validity 97.11% → "
-         "100%; consistency 95.96% → 100%; uniqueness 95.81% → 100%."),
+         f"Overall {summary['data_quality_overall']['before_pct']:.2f}% "
+         f"before, {summary['data_quality_overall']['after_pct']:.2f}% "
+         f"after. Completeness {dq_dd['completeness']['before_pct']:.2f}% "
+         f"→ {dq_dd['completeness']['after_pct']:.2f}%; validity "
+         f"{dq_dd['validity']['before_pct']:.2f}% → "
+         f"{dq_dd['validity']['after_pct']:.2f}%; consistency "
+         f"{dq_dd['consistency']['before_pct']:.2f}% → "
+         f"{dq_dd['consistency']['after_pct']:.2f}%; uniqueness "
+         f"{dq_dd['uniqueness']['before_pct']:.2f}% → "
+         f"{dq_dd['uniqueness']['after_pct']:.2f}%."),
         ("KPI — worst / best month", "Summary C16 / C17",
          "MINIFS (best, C16) / MAXIFS (worst, C17) over the monthly "
          "removed-% column, written with the _xlfn. prefix so "
          "LibreOffice recalculates them. "
-         "Worst: January, 5.79%. Best: March, 1.52%."),
+         f"Worst: {month_label(worst_m['month'])}, "
+         f"{worst_m['revenue_removed_pct']:.2f}%. Best: "
+         f"{month_label(best_m['month'])}, "
+         f"{best_m['revenue_removed_pct']:.2f}%."),
         ("KPI — average removed %", "Summary C18",
          "AGGREGATE(1, 6, …) — average ignoring errors — also "
          "_xlfn.-prefixed."),
@@ -462,13 +534,16 @@ def main():
          "copies (same order + canonical product + qty + price + "
          "amount + customer). First occurrence kept, rest removed."),
         ("Cleaning rule — quarantine", "src/clean.py",
-         "A row with a blank qty or blank amount is quarantined, never "
-         "filled in. A blank or invalid email stays blank in the clean "
+         "A row that cannot be cleaned honestly (blank/unparseable "
+         "qty, price or amount; unparseable date; unknown spelling; "
+         "amount != qty x price) is quarantined, never filled in or "
+         "guessed. A blank or invalid email stays blank in the clean "
          "file — an email is never invented."),
         ("Cleaning rule — returns", "src/clean.py",
          "Negative qty is a return: kept in the clean file with "
          "return_flag = 1 and a negative amount, never deleted. "
-         "8 returns in this file, PKR −138,760."),
+         f"{counts_dd['returns_kept']} returns in this file, "
+         f"{money(counts_dd.get('returns_total_pkr', 0))}."),
         ("DATABASE", "data/processed/indus.db",
          "SQLite (staging_messy, messy_sales, std_dictionary, "
          "clean_sales, quarantine, cleaning_decisions, dq_scores, "
@@ -506,13 +581,13 @@ def main():
     cov["A1"] = "Indus Traders — Data Cleansing Service Pack"
     cov["A1"].font = TITLE_FONT
     cov.merge_cells("A2:F2")
-    cov["A2"] = ("January–June 2026  ·  Send us your messy file, get a "
-                 "clean one back  ·  SAMPLE data — fictional general "
+    cov["A2"] = (f"{summary['period']}  ·  Send us your messy file, get "
+                 "a clean one back  ·  SAMPLE data — fictional general "
                  "store, Multan")
     cov["A2"].font = SUB_FONT
     cov.merge_cells("A3:F3")
-    cov["A3"] = ("Every number below is a live formula on the Before vs "
-                 "After, Defect Register and Quarantine sheets")
+    cov["A3"] = ("The KPI values below are live formulas on the Before "
+                 "vs After, Defect Register and Quarantine sheets")
     cov["A3"].font = SMALL_FONT
 
     section_head(cov, 4, "THE RESULT — ONE MESSY FILE, CLEANED")
@@ -520,42 +595,50 @@ def main():
     counts = summary["counts"]
     dq_overall = summary["data_quality_overall"]
     cards = [
-        ("Rows received", "='Before vs After'!B8", "num",
-         "835 lines in the file as sent"),
-        ("Rows clean", "='Before vs After'!C8", "num",
-         "the file the client receives"),
-        ("Rows quarantined", "='Quarantine'!B13", "num",
-         "missing qty / price — never invented"),
+        ("Rows received", f"='Before vs After'!B{monthly_total_row}",
+         "num", f"{counts['rows_in']} lines in the file as sent"),
+        ("Rows clean", f"='Before vs After'!C{monthly_total_row}",
+         "num", "the file the client receives"),
+        ("Rows quarantined", f"='Quarantine'!B{quar_total_row}",
+         "num", "cannot clean honestly — never invented"),
         ("Duplicates removed",
          f"=COUNTIF('Defect Register'!A3:A{defect_last},"
          f"\"exact_duplicate\")+COUNTIF('Defect Register'!A3:A{defect_last},"
-         f"\"fuzzy_duplicate\")", "num",
-         "25 exact copies + 10 same-sale re-typed"),
-        ("Revenue before (PKR)", "='Before vs After'!E8", "PKR",
+         f"\"fuzzy_duplicate\")" if n_defects else 0, "num",
+         f"{counts['exact_duplicate']} exact copies + "
+         f"{counts['fuzzy_duplicate']} same-sale re-typed"),
+        ("Revenue before (PKR)",
+         f"='Before vs After'!E{monthly_total_row}", "PKR",
          "as the file states it, duplicates included"),
-        ("Revenue after (PKR)", "='Before vs After'!F8", "PKR",
+        ("Revenue after (PKR)",
+         f"='Before vs After'!F{monthly_total_row}", "PKR",
          "the clean file — no sale counted twice"),
-        ("Revenue removed (PKR)", "='Before vs After'!G8", "PKR",
-         f"{rev['revenue_removed_pct']:.2f}% of revenue before"),
-        ("DQ score before", "='Before vs After'!B16", "pct",
-         "measured on the file as received"),
-        ("DQ score after", "='Before vs After'!C16", "pct",
-         "measured on the clean file"),
+        ("Revenue removed (PKR)",
+         f"='Before vs After'!G{monthly_total_row}", "PKR",
+         f"{rev['revenue_removed_pct']:.2f}% of revenue before was "
+         "duplicates"),
+        ("DQ score before", f"='Before vs After'!B{dq_overall_row}",
+         "pct", "measured on the file as received"),
+        ("DQ score after", f"='Before vs After'!C{dq_overall_row}",
+         "pct", "measured on the clean file"),
         ("Best month removed % (MINIFS)",
-         "=_xlfn.MINIFS('Before vs After'!H2:H7,"
-         "'Before vs After'!H2:H7,\">0\")", "pct",
-         "=\"Best month: \"&INDEX('Before vs After'!A2:A7,"
-         "MATCH(_xlfn.MINIFS('Before vs After'!H2:H7,"
-         "'Before vs After'!H2:H7,\">0\"),'Before vs After'!H2:H7,0))"),
+         f"=_xlfn.MINIFS('Before vs After'!H2:H{last_month_row},"
+         f"'Before vs After'!H2:H{last_month_row},\">-100\")", "pct",
+         f"=\"Best month: \"&INDEX('Before vs After'!A2:A{last_month_row},"
+         f"MATCH(_xlfn.MINIFS('Before vs After'!H2:H{last_month_row},"
+         f"'Before vs After'!H2:H{last_month_row},\">-100\"),"
+         f"'Before vs After'!H2:H{last_month_row},0))"),
         ("Worst month removed % (MAXIFS)",
-         "=_xlfn.MAXIFS('Before vs After'!H2:H7,"
-         "'Before vs After'!H2:H7,\">0\")", "pct",
-         "=\"Worst month: \"&INDEX('Before vs After'!A2:A7,"
-         "MATCH(_xlfn.MAXIFS('Before vs After'!H2:H7,"
-         "'Before vs After'!H2:H7,\">0\"),'Before vs After'!H2:H7,0))"),
+         f"=_xlfn.MAXIFS('Before vs After'!H2:H{last_month_row},"
+         f"'Before vs After'!H2:H{last_month_row},\">-100\")", "pct",
+         f"=\"Worst month: \"&INDEX('Before vs After'!A2:A{last_month_row},"
+         f"MATCH(_xlfn.MAXIFS('Before vs After'!H2:H{last_month_row},"
+         f"'Before vs After'!H2:H{last_month_row},\">-100\"),"
+         f"'Before vs After'!H2:H{last_month_row},0))"),
         ("Average monthly removed % (AGGREGATE)",
-         "=_xlfn.AGGREGATE(1,6,'Before vs After'!H2:H7)", "pct",
-         "average of the 6 monthly removed % values"),
+         f"=_xlfn.AGGREGATE(1,6,'Before vs After'!H2:H{last_month_row})",
+         "pct",
+         f"average of the {len(monthly)} monthly removed % values"),
     ]
     cov.merge_cells("A6:B6") if False else None
     # header row for the KPI block
@@ -594,16 +677,18 @@ def main():
         n.value = note
     # fix the first card's label row: row 5 holds the verdict-style line
     cov.merge_cells("A5:F5")
-    cov["A5"] = (f"835 rows in → 790 clean · 10 quarantined · "
-                 f"35 duplicates removed · {counts['total_defects']} "
-                 f"defects fixed · DQ {dq_overall['before_pct']}% → "
+    cov["A5"] = (f"{counts['rows_in']} rows in → {counts['rows_clean']} "
+                 f"clean · {counts['rows_quarantined']} quarantined · "
+                 f"{counts['duplicates_removed']} duplicates removed · "
+                 f"{counts['total_defects']} defects fixed · DQ "
+                 f"{dq_overall['before_pct']}% → "
                  f"{dq_overall['after_pct']}%")
     cov["A5"].font = Font(bold=True, size=12, color="1F7A3A")
     cov["A5"].fill = GREEN_FILL
     cov["A5"].alignment = Alignment(horizontal="center", vertical="center")
     cov.row_dimensions[5].height = 24
 
-    sr = 20
+    sr = 7 + len(cards) + 2
     section_head(cov, sr, "DEFECTS BY CLASS — LIVE COUNTS FROM THE DEFECT REGISTER")
     sr += 1
     cov.merge_cells(f"A{sr}:B{sr}")
@@ -620,7 +705,12 @@ def main():
     cov.cell(row=sr, column=5).border = BOX
     sr += 1
     class_first = sr
-    for dtype, label in CLASS_ROWS:
+    present_classes = [(k, label) for k, label in CLASS_ROWS
+                       if counts["defects_by_class"].get(k)]
+    present_classes += [(k, k.replace("_", " ").title())
+                        for k in counts["defects_by_class"]
+                        if k not in dict(CLASS_ROWS)]
+    for dtype, label in present_classes:
         cov.merge_cells(f"A{sr}:B{sr}")
         cov.cell(row=sr, column=1, value=label).font = BODY_FONT
         cov.cell(row=sr, column=1).border = BOX
@@ -677,10 +767,11 @@ def main():
     foot_row = chart_row + 38
     cov.merge_cells(f"A{foot_row}:F{foot_row}")
     cov.cell(row=foot_row, column=1, value=(
-        "SAMPLE — Indus Traders is fictional; the 835 lines are "
-        "generated with seed 35, and the 323 defects were planted on "
-        "purpose so the cleaner could be proven against them. What is "
-        "real is the method: every number above is a live formula, "
+        f"SAMPLE — Indus Traders is fictional; the {counts['rows_in']} "
+        f"lines are generated with seed 35, and the "
+        f"{counts['total_defects']} defects were planted on purpose so "
+        "the cleaner could be proven against them. What is real is "
+        "the method: the KPI values above are live formulas, "
         "recomputed from the loaded file. Best/worst month use "
         "MINIFS/MAXIFS and the average month uses AGGREGATE, written "
         "with the _xlfn. prefix so LibreOffice recalculates them. "
@@ -697,7 +788,8 @@ def main():
     print(f"wrote {OUT.name} — sheets: {wb.sheetnames} "
           f"(defects {n_defects}, dictionary {n_dict}, "
           f"quarantine {n_quar})")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

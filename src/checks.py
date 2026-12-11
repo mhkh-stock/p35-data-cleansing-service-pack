@@ -128,6 +128,14 @@ def main():
     ]
     for rel in expected:
         check(f"file exists: {rel}", (ROOT / rel).exists())
+    if [rel for rel in expected if not (ROOT / rel).exists()]:
+        print(f"\n{CHECKS - len(FAILURES)}/{CHECKS} checks passed, "
+              f"{len(FAILURES)} failed")
+        for f in FAILURES:
+            print(f"  FAILED: {f}")
+        print("Rebuild first: generate_data -> load_data -> clean "
+              "-> build_charts -> build_workbook -> build_report")
+        sys.exit(1)
 
     # ================= 1b. Pins + docs (regression: Dec 2026 review)
     req = (ROOT / "requirements.txt").read_text()
@@ -376,9 +384,9 @@ def main():
         "SELECT * FROM before_after_summary WHERE month != 'TOTAL' "
         "ORDER BY month")]
     check("db: 6 monthly rows", len(monthly) == 6)
-    check("db: monthly rows_before + quarantined = 835",
-          sum(m["rows_before"] for m in monthly) + 10 == 835,
-          f"{sum(m['rows_before'] for m in monthly)} + 10")
+    check("db: monthly rows_before sum to 835 (quarantined included)",
+          sum(m["rows_before"] for m in monthly) == 835,
+          f"{sum(m['rows_before'] for m in monthly)}")
     check("db: monthly revenue_before sums to total",
           close(sum(m["revenue_before_pkr"] for m in monthly),
                 total["revenue_before_pkr"]))
@@ -451,11 +459,18 @@ def main():
     if recalc_dir.exists():
         shutil.rmtree(recalc_dir)
     recalc_dir.mkdir()
+    if shutil.which("soffice") is None:
+        check("libreoffice recalc ran", False, "soffice not on PATH")
+        print(f"\n{CHECKS - len(FAILURES)}/{CHECKS} checks passed")
+        sys.exit(1)
     r = subprocess.run(["soffice", "--headless", "--calc", "--convert-to",
                         "xlsx", "--outdir", str(recalc_dir), str(XLSX)],
                        capture_output=True, text=True, timeout=180)
     check("libreoffice recalc ran", r.returncode == 0,
           r.stderr.strip()[:200])
+    if r.returncode != 0 or not (recalc_dir / XLSX.name).exists():
+        print(f"\n{CHECKS - len(FAILURES)}/{CHECKS} checks passed")
+        sys.exit(1)
     wb2 = load_workbook(recalc_dir / XLSX.name, data_only=True)
     errors = []
     for ws in wb2.worksheets:
@@ -485,8 +500,8 @@ def main():
           bva["B8"].value == 835, f"got {bva['B8'].value}")
     check("recalc: Before vs After C8 rows after = 790",
           bva["C8"].value == 790)
-    check("recalc: Before vs After D8 duplicates removed = 35",
-          bva["D8"].value == 35, f"got {bva['D8'].value}")
+    check("recalc: Before vs After D8 rows removed = 45 (35 dup + 10 quar)",
+          bva["D8"].value == 45, f"got {bva['D8'].value}")
     check("recalc: Before vs After G8 revenue removed = 261208",
           close(bva["G8"].value, 261208.0), f"got {bva['G8'].value}")
     check("recalc: Before vs After H8 removed % = 3.20%",
@@ -537,6 +552,11 @@ def main():
     shutil.rmtree(recalc_dir)
 
     # ================= 8. Report PDF =================
+    if shutil.which("pdfinfo") is None or shutil.which("pdftotext") is None:
+        check("pdf tools available (pdfinfo/pdftotext)", False,
+              "poppler tools not on PATH")
+        print(f"\n{CHECKS - len(FAILURES)}/{CHECKS} checks passed")
+        sys.exit(1)
     r = subprocess.run(["pdfinfo", str(PDF)], capture_output=True,
                        text=True)
     pages = None
@@ -571,6 +591,52 @@ def main():
     for needle in ["835", "790", "323", "8,157,367", "7,896,159",
                    "261,208", "97.17", "99.97", "$20", "$65", "$140"]:
         check(f"PACKAGE-NOTE contains {needle}", needle in note)
+
+    # ================= 11. Round-2 regression locks =================
+    check("regression: requirements pin numpy (build_charts imports it)",
+          "numpy==" in req)
+    check("regression: period computed from the months",
+          summary["period"] == "Jan–Jun 2026", summary["period"])
+    check("regression: summary blank emails = 15",
+          summary["counts"].get("blank_emails") == 15)
+    check("regression: summary returns total = -138,760",
+          close(summary["counts"].get("returns_total_pkr", 0), -138760.0),
+          str(summary["counts"].get("returns_total_pkr")))
+    check("regression: no extra columns in the sample",
+          summary["counts"].get("not_cleaned_columns") == [])
+    check("regression: bridge closes incl. quarantined revenue",
+          close(summary["revenue"]["revenue_before_pkr"]
+                - summary["revenue"]["duplicate_revenue_pkr"]
+                - summary["revenue"].get("quarantined_revenue_pkr", 0),
+                summary["revenue"]["revenue_after_pkr"]))
+    check("regression: next steps name this run's counts",
+          "10 quarantined" in summary["next_steps"][0]
+          and "15 blank emails" in summary["next_steps"][1],
+          str(summary["next_steps"][:2]))
+    for fname, lits in (
+            ("src/build_charts.py",
+             ('"Jan", "Feb"', "Jan–Jun 2026")),
+            ("src/build_report.py",
+             ("January–June 2026", "the 323 defects", "15 blank emails",
+              "99.86% on purpose")),
+            ("src/build_workbook.py",
+             ("January–June 2026", "835 rows in", "average of the 6",
+              "Every number below is a live formula", "H2:H7",
+              "Worst: January")),
+            ("src/clean.py",
+             ('"period": "Jan–Jun 2026"', "Confirm the 10 quarantined",
+              "Re-send the 15 blank"))):
+        src_text = (ROOT / fname).read_text()
+        for lit in lits:
+            check(f"regression: {fname} has no typed {lit!r}",
+                  lit not in src_text)
+    clean_src = (ROOT / "src" / "clean.py").read_text()
+    for cls in ("unknown_value", "bad_date", "amount_mismatch"):
+        check(f"regression: clean.py quarantines {cls}",
+              cls in clean_src)
+    intake_text = (ROOT / "docs" / "intake_spec.md").read_text()
+    check("regression: intake unknown-spelling rule matches clean.py",
+          "quarantined, never" in intake_text)
 
     failed = [f for f in FAILURES]
     print(f"\n{CHECKS - len(failed)}/{CHECKS} checks passed, "

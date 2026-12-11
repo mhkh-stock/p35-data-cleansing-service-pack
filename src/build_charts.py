@@ -1,6 +1,6 @@
 """P35 — the three service-pack charts (matplotlib renders, not screenshots).
 
-  defect_breakdown.png           — the 323 defects by class
+  defect_breakdown.png           — the defects by class
   dq_before_after.png            — data-quality score by dimension,
                                    before vs after cleaning
   monthly_revenue_before_after.png — revenue before vs after, by month,
@@ -10,7 +10,9 @@ Every number comes from outputs/before_after_summary.json (which
 comes from the DB) — nothing is typed here.
 Usage:  python3 src/build_charts.py
 """
+import calendar
 import json
+import sys
 from pathlib import Path
 
 import matplotlib
@@ -54,6 +56,11 @@ CLASS_LABELS = [
     ("whitespace", "Whitespace padding"),
     ("missing_qty_price", "Missing qty / price"),
     ("negative_qty_return", "Negative qty (returns)"),
+    ("unknown_value", "Unknown spelling (quarantined)"),
+    ("bad_date", "Unparseable date (quarantined)"),
+    ("amount_mismatch", "Amount != qty x price (quarantined)"),
+    ("missing_required", "Missing required field (quarantined)"),
+    ("duplicate_sale_id", "Duplicate sale_id (quarantined)"),
 ]
 
 
@@ -64,19 +71,32 @@ def pkr_m(x, _pos=None):
 
 
 def main():
-    s = json.loads((ROOT / "outputs" / "before_after_summary.json").read_text())
+    summary_path = ROOT / "outputs" / "before_after_summary.json"
+    if not summary_path.exists():
+        print("FAIL: outputs/before_after_summary.json not found — "
+              "run load_data and clean first")
+        return 1
+    s = json.loads(summary_path.read_text())
     monthly = [m for m in s["monthly"] if m["month"] != "TOTAL"]
     total = [m for m in s["monthly"] if m["month"] == "TOTAL"][0]
-    labels = ["Jan", "Feb", "Mar", "Apr", "May", "Jun"]
-    short = [m["month"][5:] + "/26" for m in monthly]
+    if not monthly:
+        print("FAIL: summary has no monthly rows to chart")
+        return 1
+    labels = [calendar.month_abbr[int(m["month"][5:])] for m in monthly]
+    short = [m["month"][5:] + "/" + m["month"][2:4] for m in monthly]
+    period = s.get("period", "")
     dq = s["data_quality"]
     counts = s["counts"]
 
-    # ---- 1. defect breakdown (13 classes) ----
+    # ---- 1. defect breakdown (classes present in this file) ----
     import numpy as np
     by_class = s["counts"]["defects_by_class"]
-    names = [label for _k, label in CLASS_LABELS]
-    vals = [by_class.get(k, 0) for k, _l in CLASS_LABELS]
+    present = [(k, label) for k, label in CLASS_LABELS
+               if by_class.get(k)]
+    present += [(k, k.replace("_", " ").title()) for k in by_class
+                if k not in dict(CLASS_LABELS)]
+    names = [label for _k, label in present]
+    vals = [by_class.get(k, 0) for k, _l in present]
     fig, ax = plt.subplots(figsize=(10, 5.6))
     y = range(len(names))
     ax.barh(list(y), vals, color=TEAL, height=0.55)
@@ -84,9 +104,9 @@ def main():
     ax.set_yticklabels(names)
     ax.invert_yaxis()
     ax.set_xlabel("Defects found")
-    ax.set_xlim(0, max(vals) * 1.25)
-    ax.set_title(f"{counts['total_defects']} defects found in one messy "
-                 f"file — every one named by sale_id (SAMPLE, Jan–Jun 2026)")
+    ax.set_xlim(0, max(max(vals) * 1.25, 1))
+    ax.set_title(f"{counts['total_defects']} defects found — every one "
+                 f"named by sale_id (SAMPLE, {period})")
     ax.grid(axis="x", color=LIGHT, lw=0.8)
     ax.set_axisbelow(True)
     for sp in ("top", "right"):
@@ -113,7 +133,7 @@ def main():
     ax.set_xticks(x)
     ax.set_xticklabels([l for _d, l in dims])
     ax.set_ylabel("Score %")
-    ax.set_ylim(90, 101)
+    ax.set_ylim(max(0, min(before + after) - 3), 101)
     ax.set_title(f"Data-quality score: {s['data_quality_overall']['before_pct']}% "
                  f"→ {s['data_quality_overall']['after_pct']}% "
                  f"(SAMPLE, Indus Traders)")
@@ -146,7 +166,7 @@ def main():
     ax.set_ylabel("Revenue")
     ax.set_ylim(0, max(before_rev) * 1.18)
     ax.set_title("Indus Traders — revenue before vs after cleaning, by month "
-                 "(SAMPLE, Jan–Jun 2026)")
+                 f"(SAMPLE, {period})")
     ax.grid(axis="y", color=LIGHT, lw=0.8)
     ax.set_axisbelow(True)
     for sp in ("top", "right"):
@@ -156,8 +176,7 @@ def main():
                 f"−{v:.2f}%", ha="center", fontsize=9, color=RED,
                 fontweight="bold")
     worst = max(monthly, key=lambda m: m["revenue_removed_pct"])
-    worst_label = ["Jan", "Feb", "Mar", "Apr", "May", "Jun"][
-        int(worst["month"][5:]) - 1]
+    worst_label = calendar.month_abbr[int(worst["month"][5:])]
     ax.text(0.01, 0.94,
             f"{worst_label} is worst: −{worst['revenue_removed_pct']:.2f}% "
             f"(PKR {worst['revenue_removed_pkr']:,.0f} counted twice). "
@@ -173,7 +192,8 @@ def main():
     for name in ("defect_breakdown.png", "dq_before_after.png",
                  "monthly_revenue_before_after.png"):
         print(f"wrote {name}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

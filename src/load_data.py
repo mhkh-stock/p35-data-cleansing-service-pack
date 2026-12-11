@@ -88,26 +88,68 @@ def canonical_phone(text):
     return (text or "").strip()
 
 
+COLUMNS = ["sale_id", "sale_date", "order_id", "customer_id",
+           "customer_name", "phone", "email", "channel", "product",
+           "category", "city", "qty", "unit_price_pkr",
+           "line_amount_pkr"]
+REQUIRED = ["sale_id", "sale_date", "order_id", "customer_id",
+            "product", "category", "qty", "unit_price_pkr",
+            "line_amount_pkr"]
+
+
 def main():
+    messy_path = ROOT / "data" / "raw" / "messy_sales_SAMPLE.csv"
+    dict_path = ROOT / "data" / "standardisation_dictionary.csv"
+    for path, label in ((messy_path, "messy file"),
+                        (dict_path, "dictionary")):
+        if not path.exists():
+            print(f"FAIL: {label} not found: {path}")
+            return 1
+    with open(messy_path, newline="") as f:
+        reader = csv.DictReader(f)
+        header = reader.fieldnames or []
+        rows = list(reader)
+    missing = [c for c in REQUIRED if c not in header]
+    if missing:
+        print("FAIL: intake stopped — required column(s) missing: "
+              + ", ".join(missing)
+              + " (the pack never guesses a missing column)")
+        return 1
+    if not rows:
+        print(f"FAIL: messy file has no data rows: {messy_path}")
+        return 1
+    # Optional columns may be absent (treated as blank); extra
+    # columns are carried through untouched, per the intake spec.
+    extra_cols = [c for c in header if c not in COLUMNS]
+    for r in rows:
+        for c in COLUMNS:
+            if r.get(c) is None:
+                r[c] = ""
+    with open(dict_path, newline="") as f:
+        dictionary = list(csv.DictReader(f))
+    if not dictionary:
+        print(f"FAIL: dictionary has no rows: {dict_path}")
+        return 1
     DB.parent.mkdir(parents=True, exist_ok=True)
-    if DB.exists():
-        DB.unlink()
-    conn = sqlite3.connect(DB)
+    tmp_db = DB.with_suffix(".db.tmp")
+    if tmp_db.exists():
+        tmp_db.unlink()
+    conn = sqlite3.connect(tmp_db)
     try:
         run_sql_file(conn, ROOT / "data" / "schema.sql")
-        with open(ROOT / "data" / "raw" / "messy_sales_SAMPLE.csv",
-                  newline="") as f:
-            rows = list(csv.DictReader(f))
-        cols = list(rows[0])
-        placeholders = ", ".join("?" * (len(cols) + 1))
+        placeholders = ", ".join("?" * (len(COLUMNS) + 1))
         conn.executemany(
-            f"INSERT INTO staging_messy (row_no, {', '.join(cols)}) "
+            f"INSERT INTO staging_messy (row_no, {', '.join(COLUMNS)}) "
             f"VALUES ({placeholders})",
-            [(i + 1, *[r[c] for c in cols]) for i, r in enumerate(rows)],
+            [(i + 1, *[r[c] for c in COLUMNS])
+             for i, r in enumerate(rows)],
         )
-        with open(ROOT / "data" / "standardisation_dictionary.csv",
-                  newline="") as f:
-            dictionary = list(csv.DictReader(f))
+        conn.executemany(
+            "INSERT INTO extra_columns (row_no, column_name, value) "
+            "VALUES (?, ?, ?)",
+            [(i + 1, c, r.get(c, ""))
+             for i, r in enumerate(rows) for c in extra_cols],
+        )
         conn.executemany(
             "INSERT INTO std_dictionary (field, raw_variant, "
             "canonical_value) VALUES (?, ?, ?)",
@@ -158,15 +200,22 @@ def main():
                          "03_completeness.sql"):
             run_sql_file(conn, ROOT / "sql" / sql_file)
         conn.commit()
-    except Exception:
+    except Exception as exc:
         conn.rollback()
-        raise
-    finally:
         conn.close()
+        tmp_db.unlink(missing_ok=True)
+        print(f"FAIL: could not build {DB.name}: {exc}")
+        return 1
+    conn.close()
+    tmp_db.replace(DB)
 
     print(f"loaded: {len(rows)} messy rows -> {DB.name}")
     print(f"dictionary: {len(dictionary)} rows; "
           f"unparseable dates: {n_bad_date}")
+    if extra_cols:
+        print("extra columns carried through untouched: "
+              + ", ".join(extra_cols))
+    return 0
 
 
 if __name__ == "__main__":

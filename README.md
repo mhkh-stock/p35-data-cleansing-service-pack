@@ -58,8 +58,10 @@ intake checklist that runs before the clock starts.
 product + qty + price + amount + customer, re-typed), standardisation
 against the 153-row dictionary (product / category / city), date and
 amount parsing, phone reformatting, email blanking — and quarantines
-anything it cannot fix: a row missing a quantity or an amount is held
-back, listed with its reason, and never filled in.
+anything it cannot fix honestly: a row with a missing or unparseable
+quantity, price or amount, an unparseable date, a spelling the
+dictionary does not know, or an amount that is not qty × price is
+held back, listed with its reason, and never filled in or guessed.
 
 **Prove:** four SQL audit queries the client keeps
 (`01_duplicate_candidates.sql`, `02_standardisation_audit.sql`,
@@ -116,5 +118,5 @@ python3 src/clean.py           # dedupe + standardise + quarantine + outputs
 python3 src/build_charts.py    # 3 charts
 python3 src/build_workbook.py  # live-formula workbook
 python3 src/build_report.py    # 3-page before/after PDF
-python3 src/checks.py          # verification suite — must be 0 failures
+python3 src/checks.py          # verification suite — 216 checks, must be 0 failures
 ```
